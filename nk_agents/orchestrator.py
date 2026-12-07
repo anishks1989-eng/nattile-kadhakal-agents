@@ -72,7 +72,8 @@ def publish(job: Job) -> Job:
 
 
 def produce(clips_root: Path, now: datetime | None = None) -> list[Job]:
-    """Cloud evening run: finish and publish every job whose publish time has come."""
+    """Runs when clips arrive (render, then schedule FB/YT for publish_at) and again at
+    publish time (post whatever could not be scheduled, e.g. Instagram)."""
     now = now or datetime.now(IST)
     done = []
     for job in all_jobs():
@@ -94,8 +95,8 @@ def produce(clips_root: Path, now: datetime | None = None) -> list[Job]:
                 ingest(job, folder)
             if job.stage == "clips_ready":
                 render(job)          # early run: catches bad clips hours before posting
-            if due and job.stage == "video_ok" and not job.blocked:
-                publish(job)
+            if job.stage == "video_ok" and not job.blocked:
+                publisher.run(job, now)   # schedules early; posts the rest when due
         except Exception as e:  # never let one job stop the others
             job.block(f"{type(e).__name__}: {e}"[:500])
         done.append(job)

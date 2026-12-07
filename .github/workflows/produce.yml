@@ -2,7 +2,7 @@ name: 2-produce (ingest clips, final mix, guardrail, publish)
 
 on:
   schedule:
-    - cron: "40 13 * * *"       # 19:10 IST: publishes any job due by now
+    - cron: "20 13 * * *"       # 18:50 IST: posts what could not be scheduled (Instagram)
   push:
     branches: [media]           # also run as soon as the Flow clips arrive
   workflow_dispatch:

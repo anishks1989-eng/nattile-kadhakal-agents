@@ -67,3 +67,27 @@ def test_end_to_end_render_dry_run(tmp_path, monkeypatch):
     assert out[0].stage == "video_ok", out[0].blocked   # dry run keeps it at video_ok
     assert out[0].published == {"facebook": "DRY_RUN", "instagram": "DRY_RUN"}
     assert Path(job.dir / "final.mp4").exists()
+
+
+def test_publisher_schedules_early_and_waits_for_instagram(tmp_path, monkeypatch):
+    """Ready at 13:30 for a 19:00 slot: FB + YT get native scheduled posts, IG waits."""
+    from nk_agents.agents import publisher
+    from nk_agents.config import SETTINGS
+    job = _job(tmp_path, monkeypatch)
+    job.stage = "video_ok"; job.final = "final.mp4"
+    job.script.update(caption_full="c", yt_title="t", yt_full_title="t", yt_description="d", question_ml="q")
+    job.publish_at = datetime(2026, 12, 8, 19, 0, tzinfo=IST).isoformat(); job.save()
+    monkeypatch.setattr(SETTINGS, "dry_run", False)
+    monkeypatch.setattr(SETTINGS, "targets", ["facebook", "instagram", "youtube"])
+    calls = []
+    monkeypatch.setattr(publisher, "publish_facebook", lambda v, c, t, at=None: calls.append(("fb", at)) or "FB1")
+    monkeypatch.setattr(publisher, "publish_youtube", lambda *a: calls.append(("yt", a[5])) or "YT1")
+    monkeypatch.setattr(publisher, "publish_instagram", lambda v, c: calls.append(("ig", None)) or "IG1")
+    publisher.run(job, now=datetime(2026, 12, 8, 13, 30, tzinfo=IST))
+    assert [c[0] for c in calls] == ["fb", "yt"] and all(c[1] for c in calls)
+    assert job.published["facebook"].startswith("SCHEDULED FB1")
+    assert job.published["instagram"].startswith("WAIT")
+    assert job.stage == "video_ok"
+    publisher.run(job, now=datetime(2026, 12, 8, 18, 50, tzinfo=IST))   # evening run
+    assert calls[-1] == ("ig", None) and job.published["instagram"] == "IG1"
+    assert job.stage == "published"
