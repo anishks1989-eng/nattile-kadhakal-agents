@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+media/
+jobs/*/tmp/
+jobs/*/clips/
+jobs/*/final.mp4

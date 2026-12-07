@@ -1,0 +1,69 @@
+"""Offline tests: no API keys needed. Run with `python -m pytest -q`."""
+import subprocess
+from datetime import datetime
+from pathlib import Path
+
+from nk_agents import orchestrator
+from nk_agents.agents import guardrailer
+from nk_agents.config import BRAND
+from nk_agents.job import IST, Job
+
+LINES = ["ഫ്രിഡ്ജിൽ ഒരു വലിയ ഐസ്ക്രീം ബോക്സ്!", "തുറന്നപ്പോൾ… മീൻകറി!", "അമ്മയുടെ പാത്രങ്ങൾ!",
+         "ഒരു ഐഡിയ!", "ഇപ്പോൾ എന്റെ ഐസ്ക്രീം ആരും തൊടില്ല!"]
+
+
+def _script(**over):
+    sc = {"hook_text": "ഫ്രിഡ്ജിൽ ഐസ്ക്രീം!",
+          "scenes": [{"id": f"S{i+1}", "purpose": "x", "image_prompt": "a kitchen", "video_prompt": "gentle",
+                      "line_ml": l} for i, l in enumerate(LINES)],
+          "yt_title": "ടെസ്റ്റ്", "caption_ml": "ടെസ്റ്റ്", "question_ml": "എന്താ? 👇", "hashtags": [], "tags": [],
+          "caption_full": BRAND.ai_disclosure, "yt_description": BRAND.ai_disclosure, "yt_full_title": "t"}
+    sc.update(over)
+    return sc
+
+
+def _job(tmp_path, monkeypatch, **over):
+    monkeypatch.setattr("nk_agents.job.JOBS_DIR", tmp_path / "jobs")
+    job = Job.create(datetime(2026, 12, 8, 19, 0, tzinfo=IST))
+    job.story = {"title_en": "t", "characters": []}
+    job.script = _script(**over)
+    job.stage = "scripted"
+    return job
+
+
+def test_script_gate_passes_clean_script(tmp_path, monkeypatch):
+    ok, problems = guardrailer.check_script(_job(tmp_path, monkeypatch), use_llm=False)
+    assert ok, problems
+
+
+def test_script_gate_blocks_violence_and_religion(tmp_path, monkeypatch):
+    job = _job(tmp_path, monkeypatch)
+    job.script["scenes"][0]["video_prompt"] = "the father chasing the boy with a stick near the temple"
+    ok, problems = guardrailer.check_script(job, use_llm=False)
+    assert not ok and any("temple" in p for p in problems) and any("chas" in p for p in problems)
+
+
+def test_script_gate_requires_disclosure(tmp_path, monkeypatch):
+    job = _job(tmp_path, monkeypatch, caption_full="no label here")
+    ok, problems = guardrailer.check_script(job, use_llm=False)
+    assert not ok and any("disclosure" in p for p in problems)
+
+
+def test_end_to_end_render_dry_run(tmp_path, monkeypatch):
+    job = _job(tmp_path, monkeypatch)
+    job.stage = "script_ok"
+    for i in range(5):  # synthetic narration (tone) and synthetic 8 s clips
+        wav = job.path("vo", f"S{i+1}.wav")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "sine=f=300:d=4", str(wav)], check=True)
+        job.voice[f"S{i+1}"] = {"file": f"vo/S{i+1}.wav", "duration": 4.0}
+    job.stage = "awaiting_clips"; job.save()
+    clips = tmp_path / "media" / job.job_id / "clips"; clips.mkdir(parents=True)
+    for i in range(5):
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "testsrc=s=720x1280:d=8:r=24",
+                        "-f", "lavfi", "-i", "anoisesrc=d=8:a=0.05", "-shortest", "-c:v", "libx264",
+                        "-pix_fmt", "yuv420p", "-c:a", "aac", str(clips / f"S{i+1}.mp4")], check=True)
+    monkeypatch.setattr("nk_agents.orchestrator.all_jobs", lambda: [job])
+    out = orchestrator.produce(tmp_path / "media", now=datetime(2026, 12, 8, 18, 55, tzinfo=IST))
+    assert out[0].stage == "video_ok", out[0].blocked   # dry run keeps it at video_ok
+    assert out[0].published == {"facebook": "DRY_RUN", "instagram": "DRY_RUN"}
+    assert Path(job.dir / "final.mp4").exists()

@@ -1,0 +1,52 @@
+name: 1-plan (story, script, guardrail, voice, Flow handoff)
+
+on:
+  schedule:
+    - cron: "30 3 * * *"        # 09:00 IST every day
+  workflow_dispatch:
+    inputs:
+      publish_at:
+        description: "Publish time in IST, e.g. 2026-12-08T19:00 (blank = next 7 PM)"
+        required: false
+      idea:
+        description: "Optional story idea to start from"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nk-pipeline
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 > /dev/null
+          pip install -q -r requirements.txt
+      - name: Plan today's reel
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL }}
+          GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.publish_at }}" ]; then ARGS="$ARGS --publish-at ${{ inputs.publish_at }}"; fi
+          if [ -n "${{ inputs.idea }}" ]; then ARGS="$ARGS --idea \"${{ inputs.idea }}\""; fi
+          eval python -m nk_agents plan $ARGS
+      - name: Save job state
+        if: always()
+        run: |
+          git config user.name "nk-orchestrator"
+          git config user.email "nk-orchestrator@users.noreply.github.com"
+          git add jobs history.json
+          git commit -m "plan: new reel job" || echo "nothing to commit"
+          git push

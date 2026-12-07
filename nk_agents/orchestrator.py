@@ -1,0 +1,152 @@
+"""Agent 7 — Orchestrator.
+Moves each job through the stages, feeds guardrail feedback back to the writers,
+and decides what to do next. Commands (python -m nk_agents ...):
+
+  plan [--publish-at 2026-12-08T19:00] [--idea "..."]
+        Story -> Script -> Guardrail(script, with rewrites) -> Voice -> Flow handoff
+  ingest <job_id> <clips_folder>      validate + fit the Flow clips
+  render <job_id>                     Final mix -> Guardrail(video)
+  publish <job_id>                    publish to NK_TARGETS (dry-run unless NK_DRY_RUN=false)
+  produce [--clips-root DIR]          for every job due now: ingest -> render -> publish
+  status                              table of all jobs
+"""
+from __future__ import annotations
+
+import argparse
+import sys
+from datetime import datetime, timedelta
+from pathlib import Path
+
+from .agents import audio_mixer, final_mixer, guardrailer, publisher, script_writer, story_teller, video_creator
+from .job import IST, Job, all_jobs
+
+MAX_REWRITES = 3
+
+
+def plan(publish_at: datetime, idea: str | None = None) -> Job:
+    job = Job.create(publish_at)
+    story_teller.run(job, idea=idea)
+    feedback = ""
+    for attempt in range(MAX_REWRITES + 1):
+        script_writer.run(job, feedback=feedback) if attempt == 0 else _rewrite(job, feedback)
+        ok, problems = guardrailer.check_script(job)
+        if ok:
+            job.advance("script_ok")
+            break
+        feedback = "\n".join(f"- {p}" for p in problems)
+        job.note(f"script rejected (attempt {attempt + 1}): {len(problems)} problems")
+        job.save()
+    else:
+        job.block("script failed the guardrail after rewrites:\n" + feedback)
+        return job
+    audio_mixer.run(job)
+    video_creator.handoff(job)
+    return job
+
+
+def _rewrite(job: Job, feedback: str) -> None:
+    job.stage = "storied"   # allow the script writer to run again
+    script_writer.run(job, feedback=feedback)
+
+
+def ingest(job: Job, folder: Path) -> Job:
+    return video_creator.ingest(job, folder)
+
+
+def render(job: Job) -> Job:
+    final_mixer.run(job)
+    ok, problems = guardrailer.check_video(job)
+    if ok:
+        job.advance("video_ok")
+    else:
+        job.block("final video failed checks: " + "; ".join(problems))
+    return job
+
+
+def publish(job: Job) -> Job:
+    if job.blocked:
+        raise SystemExit(f"{job.job_id} is blocked: {job.blocked}")
+    if not job.at_least("video_ok"):
+        raise SystemExit(f"{job.job_id} is at stage {job.stage}, not ready to publish")
+    return publisher.run(job)
+
+
+def produce(clips_root: Path, now: datetime | None = None) -> list[Job]:
+    """Cloud evening run: finish and publish every job whose publish time has come."""
+    now = now or datetime.now(IST)
+    done = []
+    for job in all_jobs():
+        if job.blocked or job.stage == "published":
+            continue
+        due = datetime.fromisoformat(job.publish_at) <= now + timedelta(minutes=20)
+        folder = clips_root / job.job_id / "clips"
+        if not due and not (job.stage == "awaiting_clips" and folder.exists()):
+            continue   # not due yet and nothing new to check
+        # final.mp4 is not stored between cloud runs: rebuild it from the clips if needed
+        if job.at_least("clips_ready") and not (job.dir / "final.mp4").exists():
+            job.stage = "awaiting_clips"
+        try:
+            if job.stage == "awaiting_clips":
+                folder = clips_root / job.job_id / "clips"
+                if not folder.exists():
+                    job.block(f"no Flow clips found in {folder} at publish time")
+                    continue
+                ingest(job, folder)
+            if job.stage == "clips_ready":
+                render(job)          # early run: catches bad clips hours before posting
+            if due and job.stage == "video_ok" and not job.blocked:
+                publish(job)
+        except Exception as e:  # never let one job stop the others
+            job.block(f"{type(e).__name__}: {e}"[:500])
+        done.append(job)
+    return done
+
+
+def status() -> None:
+    print(f"{'job':<15} {'stage':<15} {'publish_at':<20} title / problem")
+    for j in all_jobs():
+        title = j.story.get("title_en", "")
+        print(f"{j.job_id:<15} {j.stage:<15} {j.publish_at[:16]:<20} {j.blocked[:60] or title}")
+
+
+def next_slot(hour: int = 19) -> datetime:
+    now = datetime.now(IST)
+    slot = now.replace(hour=hour, minute=0, second=0, microsecond=0)
+    return slot if slot > now + timedelta(hours=4) else slot + timedelta(days=1)
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="nk_agents")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("plan"); p.add_argument("--publish-at"); p.add_argument("--idea")
+    p = sub.add_parser("ingest"); p.add_argument("job_id"); p.add_argument("folder")
+    p = sub.add_parser("render"); p.add_argument("job_id")
+    p = sub.add_parser("publish"); p.add_argument("job_id")
+    p = sub.add_parser("produce"); p.add_argument("--clips-root", default="media/jobs")
+    sub.add_parser("status")
+    a = ap.parse_args(argv)
+
+    if a.cmd == "plan":
+        when = datetime.fromisoformat(a.publish_at).replace(tzinfo=IST) if a.publish_at else next_slot()
+        job = plan(when, a.idea)
+        print(job.job_id, job.stage, job.blocked or job.story.get("title_en"))
+        return 1 if job.blocked else 0
+    if a.cmd == "ingest":
+        print(ingest(Job.load(a.job_id), Path(a.folder)).stage)
+    elif a.cmd == "render":
+        j = render(Job.load(a.job_id)); print(j.stage, j.blocked)
+        return 1 if j.blocked else 0
+    elif a.cmd == "publish":
+        j = publish(Job.load(a.job_id)); print(j.stage, j.published)
+    elif a.cmd == "produce":
+        jobs = produce(Path(a.clips_root))
+        for j in jobs:
+            print(j.job_id, j.stage, j.published, j.blocked)
+        return 1 if any(j.blocked for j in jobs) else 0
+    elif a.cmd == "status":
+        status()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

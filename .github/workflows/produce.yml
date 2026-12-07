@@ -1,0 +1,66 @@
+name: 2-produce (ingest clips, final mix, guardrail, publish)
+
+on:
+  schedule:
+    - cron: "40 13 * * *"       # 19:10 IST: publishes any job due by now
+  push:
+    branches: [media]           # also run as soon as the Flow clips arrive
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nk-pipeline
+  cancel-in-progress: false
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fetch Flow clips (media branch)
+        run: |
+          if git ls-remote --exit-code --heads origin media > /dev/null; then
+            git fetch -q --depth 1 origin media
+            mkdir -p media && git --work-tree=media checkout origin/media -- jobs 2>/dev/null || true
+            git reset -q
+          fi
+          find media -type f | head -50 || true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 > /dev/null
+          pip install -q -r requirements.txt
+      - name: Produce and publish due reels
+        env:
+          NK_DRY_RUN: ${{ vars.NK_DRY_RUN || 'true' }}
+          NK_TARGETS: ${{ vars.NK_TARGETS || 'facebook,instagram' }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -m nk_agents produce --clips-root media/jobs
+      - name: Keep the final videos for 14 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: final-videos
+          path: jobs/*/final.mp4
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Save job state
+        if: always()
+        run: |
+          git config user.name "nk-orchestrator"
+          git config user.email "nk-orchestrator@users.noreply.github.com"
+          git add jobs
+          git commit -m "produce: update job state" || echo "nothing to commit"
+          git pull --rebase -q && git push
