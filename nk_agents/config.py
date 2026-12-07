@@ -61,8 +61,12 @@ class Brand:
 @dataclass
 class Settings:
     gemini_api_key: str | None = env("GEMINI_API_KEY")
-    text_model: str = env("GEMINI_TEXT_MODEL", "gemini-2.5-flash")
-    tts_model: str = env("GEMINI_TTS_MODEL", "gemini-2.5-flash-preview-tts")
+    # First model that works is used; Google retires names often, so keep fallbacks.
+    text_models: list[str] = field(default_factory=lambda: [m.strip() for m in (env(
+        "GEMINI_TEXT_MODEL", "gemini-3.5-flash,gemini-3.5-flash-lite") or "").split(",") if m.strip()])
+    tts_models: list[str] = field(default_factory=lambda: [m.strip() for m in (env(
+        "GEMINI_TTS_MODEL", "gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts,gemini-3.1-flash-tts-preview")
+        or "").split(",") if m.strip()])
 
     # Meta Graph API (Facebook Page + linked Instagram professional account)
     graph_version: str = env("META_GRAPH_VERSION", "v26.0")

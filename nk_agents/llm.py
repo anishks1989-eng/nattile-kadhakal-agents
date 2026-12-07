@@ -19,6 +19,20 @@ class LLMError(RuntimeError):
     pass
 
 
+def _post_any(models: list[str], body: dict) -> dict:
+    """Try each model in order; skip ones Google has retired (404) or not enabled (403)."""
+    last = None
+    for m in models:
+        try:
+            return _post(m, body)
+        except LLMError as e:
+            last = e
+            if " HTTP 404" in str(e) or " HTTP 403" in str(e) or " HTTP 400" in str(e) and "model" in str(e).lower():
+                continue
+            raise
+    raise last or LLMError("no model available")
+
+
 def _post(model: str, body: dict, retries: int = 4) -> dict:
     if not SETTINGS.gemini_api_key:
         raise LLMError("GEMINI_API_KEY is not set")
@@ -48,9 +62,10 @@ def generate_json(system: str, prompt: str, schema: dict, temperature: float = 0
             "responseSchema": schema,
         },
     }
-    data = _post(SETTINGS.text_model, body)
+    data = _post_any(SETTINGS.text_models, body)
     try:
-        text = data["candidates"][0]["content"]["parts"][0]["text"]
+        text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"]
+                       if not p.get("thought"))
     except (KeyError, IndexError) as e:
         raise LLMError(f"Unexpected Gemini response: {json.dumps(data)[:500]}") from e
     return json.loads(text)
@@ -58,23 +73,45 @@ def generate_json(system: str, prompt: str, schema: dict, temperature: float = 0
 
 def tts(text: str, out_wav: Path, voice: str, style: str) -> Path:
     """Synthesize one line of narration to a 24 kHz mono WAV."""
-    body = {
-        "contents": [{"parts": [{"text": f"{style}\n\n{text}"}]}],
-        "generationConfig": {
-            "responseModalities": ["AUDIO"],
-            "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}},
-        },
-    }
-    data = _post(SETTINGS.tts_model, body)
+    gen = {"responseModalities": ["AUDIO"],
+           "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}
+    data, last = None, None
+    for model in SETTINGS.tts_models:
+        # Gemini 3.8 TTS reads text verbatim: style goes in speech_metadata.
+        # Older TTS models take the style as a spoken-instruction prefix.
+        if "3.8" in model:
+            part = {"text": text, "speech_metadata": {"style": style}}
+        else:
+            part = {"text": f"{style}\n\n{text}"}
+        try:
+            data = _post(model, {"contents": [{"parts": [part]}], "generationConfig": gen})
+            break
+        except LLMError as e:
+            last = e
+            if any(c in str(e) for c in (" HTTP 404", " HTTP 403", " HTTP 400")):
+                continue
+            raise
+    if data is None:
+        raise last or LLMError("no TTS model available")
     try:
-        b64 = data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]
-    except (KeyError, IndexError) as e:
+        inline = next(p["inlineData"] for p in data["candidates"][0]["content"]["parts"] if "inlineData" in p)
+    except (KeyError, IndexError, StopIteration) as e:
         raise LLMError(f"No audio in TTS response: {json.dumps(data)[:300]}") from e
-    pcm = base64.b64decode(b64)
+    raw = base64.b64decode(inline["data"])
     out_wav.parent.mkdir(parents=True, exist_ok=True)
+    if raw[:4] == b"RIFF":                      # already a WAV file
+        out_wav.write_bytes(raw)
+        return out_wav
+    mime = inline.get("mimeType", "")
+    rate = 24000
+    for piece in mime.split(";"):
+        if piece.strip().startswith("rate="):
+            rate = int(piece.split("=")[1])
+    if "l16" in mime.lower():                   # big-endian PCM per RFC 2586
+        raw = bytes(b for i in range(0, len(raw) - 1, 2) for b in (raw[i + 1], raw[i]))
     with wave.open(str(out_wav), "wb") as w:
         w.setnchannels(1)
         w.setsampwidth(2)
-        w.setframerate(24000)
-        w.writeframes(pcm)
+        w.setframerate(rate)
+        w.writeframes(raw)
     return out_wav
