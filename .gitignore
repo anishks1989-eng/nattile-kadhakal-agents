@@ -5,3 +5,4 @@ media/
 jobs/*/tmp/
 jobs/*/clips/
 jobs/*/final.mp4
+.pytest_cache/
