@@ -1,0 +1,40 @@
+{
+  "job_id": "20261209-2130",
+  "stage": "storied",
+  "publish_at": "2026-12-09T21:30:00+05:30",
+  "story": {
+    "title_en": "The Missing Tupperware",
+    "title_ml": "അമ്മയുടെ ടപ്പർവെയർ",
+    "premise": "When Amma discovers her prized green Tupperware container is missing, she immediately launches a full investigation and blames the next-door neighbour. Just as she prepares for war, the neighbour walks in holding the missing box with a sweet surprise.",
+    "universal_truth": "Losing a piece of Amma's Tupperware set is treated like a national crisis in every Malayali household.",
+    "hook": "Amma dramatically holding an empty lid screaming, 'Where is my green Tupperware box?!'",
+    "twist": "The neighbour brings back the container filled with hot Payasam, making Amma instantly switch from angry to praising her as the best neighbour ever.",
+    "characters": [
+      {
+        "name": "Amma (Sujatha)",
+        "look": "45-year-old Kerala homemaker with dark hair in a bun, wearing a floral printed cotton nighty."
+      },
+      {
+        "name": "Appu",
+        "look": "10-year-old Malayali boy with short curly black hair, wearing a striped t-shirt and shorts."
+      },
+      {
+        "name": "Radhamani Aunty",
+        "look": "50-year-old cheerful neighbour with reading glasses, wearing a simple Kerala cotton saree."
+      }
+    ],
+    "why_it_works": "Every middle-class Malayali kid knows the sheer horror of losing Amma's plastic container, and the instant mood shift when free Payasam arrives.",
+    "source_idea": "Amma's lost Tupperware: war with the neighbour, then it returns full of payasam"
+  },
+  "script": {},
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-08T13:38:24+05:30 created",
+    "2026-12-08T13:39:37+05:30 stage -> storied"
+  ]
+}
