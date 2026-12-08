@@ -2,7 +2,8 @@ name: 2-produce (ingest clips, final mix, guardrail, publish)
 
 on:
   schedule:
-    - cron: "20 13 * * *"       # 18:50 IST: posts what could not be scheduled (Instagram)
+    - cron: "20 13 * * *"       # 18:50 IST: posts the 7 PM Instagram reel (no API scheduling)
+    - cron: "50 15 * * *"       # 21:20 IST: posts the 9:30 PM Instagram reel
   push:
     branches: [media]           # also run as soon as the Flow clips arrive
   workflow_dispatch:
@@ -39,6 +40,7 @@ jobs:
           pip install -q -r requirements.txt
       - name: Produce and publish due reels
         env:
+          NK_SLOTS: ${{ vars.NK_SLOTS }}
           NK_DRY_RUN: ${{ vars.NK_DRY_RUN || 'true' }}
           NK_TARGETS: ${{ vars.NK_TARGETS || 'facebook,instagram' }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}

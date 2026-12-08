@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       publish_at:
-        description: "Publish time in IST, e.g. 2026-12-08T19:00 (blank = next 7 PM)"
+        description: "Publish time in IST, e.g. 2026-12-08T19:00 (blank = the next day of slots, 7 PM and 9:30 PM)"
         required: false
       idea:
         description: "Optional story idea to start from"
@@ -32,9 +32,10 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 > /dev/null
           pip install -q -r requirements.txt
-      - name: Plan today's reel
+      - name: Plan the next reels (one per slot)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NK_SLOTS: ${{ vars.NK_SLOTS }}
           GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL }}
           GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
         run: |

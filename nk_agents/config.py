@@ -84,6 +84,9 @@ class Settings:
     targets: list[str] = field(default_factory=lambda: [
         t.strip() for t in (env("NK_TARGETS", "facebook,instagram") or "").split(",") if t.strip()])
     scenes: int = int(env("NK_SCENES", "5"))
+    # daily posting slots, IST (comma separated HH:MM). Default: 2 reels a day.
+    slots: list[str] = field(default_factory=lambda: [
+        x.strip() for x in env("NK_SLOTS", "19:00,21:30").split(",") if x.strip()])
     min_seconds: float = float(env("NK_MIN_SECONDS", "18"))
     max_seconds: float = float(env("NK_MAX_SECONDS", "45"))
 

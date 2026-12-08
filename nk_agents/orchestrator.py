@@ -118,27 +118,42 @@ def status() -> None:
         print(f"{j.job_id:<15} {j.stage:<15} {j.publish_at[:16]:<20} {j.blocked[:60] or title}")
 
 
-def next_slot(hour: int = 19) -> datetime:
-    """First 7 PM slot at least 4 h away that has no finished plan yet."""
-    now = datetime.now(IST)
-    slot = now.replace(hour=hour, minute=0, second=0, microsecond=0)
-    if slot <= now + timedelta(hours=4):
-        slot += timedelta(days=1)
+def _free(slot: datetime) -> bool:
+    try:
+        j = Job.load(slot.strftime("%Y%m%d-%H%M"))
+    except FileNotFoundError:
+        return True
+    return not (j.at_least("awaiting_clips") or j.blocked)   # unfinished plan: resume it
+
+
+def next_slots(count: int | None = None, now: datetime | None = None) -> list[datetime]:
+    """The next `count` posting slots (NK_SLOTS, IST) at least 4 h away with no finished plan."""
+    from .config import SETTINGS
+    now = now or datetime.now(IST)
+    count = count or len(SETTINGS.slots)
+    out: list[datetime] = []
+    day = now.replace(hour=0, minute=0, second=0, microsecond=0)
     for _ in range(30):
-        try:
-            j = Job.load(slot.strftime("%Y%m%d-%H%M"))
-        except FileNotFoundError:
-            return slot
-        if not (j.at_least("awaiting_clips") or j.blocked):
-            return slot                # unfinished plan: resume it
-        slot += timedelta(days=1)
-    return slot
+        for hm in sorted(SETTINGS.slots):
+            h, m = (int(x) for x in hm.split(":"))
+            slot = day.replace(hour=h, minute=m)
+            if slot > now + timedelta(hours=4) and _free(slot):
+                out.append(slot)
+                if len(out) == count:
+                    return out
+        day += timedelta(days=1)
+    return out
+
+
+def next_slot(hour: int = 19) -> datetime:
+    return next_slots(1)[0]
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="nk_agents")
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("plan"); p.add_argument("--publish-at"); p.add_argument("--idea")
+    p.add_argument("--count", type=int, help="reels to plan (default: one per NK_SLOTS slot)")
     p = sub.add_parser("ingest"); p.add_argument("job_id"); p.add_argument("folder")
     p = sub.add_parser("render"); p.add_argument("job_id")
     p = sub.add_parser("publish"); p.add_argument("job_id")
@@ -147,10 +162,18 @@ def main(argv: list[str] | None = None) -> int:
     a = ap.parse_args(argv)
 
     if a.cmd == "plan":
-        when = datetime.fromisoformat(a.publish_at).replace(tzinfo=IST) if a.publish_at else next_slot()
-        job = plan(when, a.idea)
-        print(job.job_id, job.stage, job.blocked or job.story.get("title_en"))
-        return 1 if job.blocked else 0
+        whens = ([datetime.fromisoformat(a.publish_at).replace(tzinfo=IST)] if a.publish_at
+                 else next_slots(a.count))
+        failed = 0
+        for i, when in enumerate(whens):
+            try:
+                job = plan(when, a.idea if i == 0 else None)
+                print(job.job_id, job.stage, job.blocked or job.story.get("title_en"))
+                failed += bool(job.blocked)
+            except Exception as e:   # one bad slot must not stop the other
+                print(f"{when:%Y%m%d-%H%M} FAILED: {type(e).__name__}: {e}"[:600])
+                failed += 1
+        return 1 if failed else 0
     if a.cmd == "ingest":
         print(ingest(Job.load(a.job_id), Path(a.folder)).stage)
     elif a.cmd == "render":
