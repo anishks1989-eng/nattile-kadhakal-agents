@@ -64,6 +64,8 @@ class Job:
     @classmethod
     def create(cls, publish_at: datetime) -> "Job":
         job_id = publish_at.strftime("%Y%m%d-%H%M")
+        if (JOBS_DIR / job_id / "job.json").exists():
+            raise FileExistsError(f"job {job_id} already exists; refusing to overwrite it")
         job = cls(job_id=job_id, publish_at=publish_at.isoformat())
         job.note("created")
         job.save()

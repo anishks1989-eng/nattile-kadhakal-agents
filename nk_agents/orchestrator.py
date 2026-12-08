@@ -24,7 +24,15 @@ MAX_REWRITES = 3
 
 
 def plan(publish_at: datetime, idea: str | None = None) -> Job:
-    job = Job.create(publish_at)
+    job_id = publish_at.strftime("%Y%m%d-%H%M")
+    try:
+        job = Job.create(publish_at)
+    except FileExistsError:
+        job = Job.load(job_id)          # resume a plan that failed half-way
+        if job.at_least("awaiting_clips") or job.blocked:
+            raise SystemExit(f"{job_id} is already planned ({job.stage}); not touching it")
+        job.stage, job.story, job.script, job.voice = "new", {}, {}, {}
+        job.note("resuming an unfinished plan")
     story_teller.run(job, idea=idea)
     feedback = ""
     for attempt in range(MAX_REWRITES + 1):
@@ -111,9 +119,20 @@ def status() -> None:
 
 
 def next_slot(hour: int = 19) -> datetime:
+    """First 7 PM slot at least 4 h away that has no finished plan yet."""
     now = datetime.now(IST)
     slot = now.replace(hour=hour, minute=0, second=0, microsecond=0)
-    return slot if slot > now + timedelta(hours=4) else slot + timedelta(days=1)
+    if slot <= now + timedelta(hours=4):
+        slot += timedelta(days=1)
+    for _ in range(30):
+        try:
+            j = Job.load(slot.strftime("%Y%m%d-%H%M"))
+        except FileNotFoundError:
+            return slot
+        if not (j.at_least("awaiting_clips") or j.blocked):
+            return slot                # unfinished plan: resume it
+        slot += timedelta(days=1)
+    return slot
 
 
 def main(argv: list[str] | None = None) -> int:

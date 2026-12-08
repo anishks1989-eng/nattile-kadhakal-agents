@@ -27,13 +27,14 @@ def _post_any(models: list[str], body: dict) -> dict:
             return _post(m, body)
         except LLMError as e:
             last = e
-            if " HTTP 404" in str(e) or " HTTP 403" in str(e) or " HTTP 400" in str(e) and "model" in str(e).lower():
-                continue
+            msg = str(e)
+            if any(f" HTTP {c}" in msg for c in (404, 403, 429, 500, 503)) or (" HTTP 400" in msg and "model" in msg.lower()):
+                continue   # retired, not enabled, or still overloaded after retries: try the next model
             raise
     raise last or LLMError("no model available")
 
 
-def _post(model: str, body: dict, retries: int = 4) -> dict:
+def _post(model: str, body: dict, retries: int = 5) -> dict:
     if not SETTINGS.gemini_api_key:
         raise LLMError("GEMINI_API_KEY is not set")
     url = API.format(model=model)
