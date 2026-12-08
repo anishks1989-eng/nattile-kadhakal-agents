@@ -129,13 +129,14 @@
       }
     }
   ],
-  "blocked": "",
+  "blocked": "no Flow clips found in media/jobs/20261208-1900/clips at publish time",
   "log": [
     "2026-12-07T12:38:53+05:30 created",
     "2026-12-07T12:39:04+05:30 stage -> storied",
     "2026-12-07T12:39:21+05:30 stage -> scripted",
     "2026-12-07T12:39:25+05:30 stage -> script_ok",
     "2026-12-07T12:40:08+05:30 stage -> voiced",
-    "2026-12-07T12:40:08+05:30 stage -> awaiting_clips"
+    "2026-12-07T12:40:08+05:30 stage -> awaiting_clips",
+    "2026-12-08T20:06:38+05:30 BLOCKED: no Flow clips found in media/jobs/20261208-1900/clips at publish time"
   ]
 }
