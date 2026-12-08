@@ -1,141 +1,16 @@
 {
   "job_id": "20261208-1900",
-  "stage": "awaiting_clips",
+  "stage": "new",
   "publish_at": "2026-12-08T19:00:00+05:30",
-  "story": {
-    "title_en": "The Guest Cup Protocol",
-    "title_ml": "വിരുന്നുകാരന്റെ ചായക്കപ്പ്",
-    "premise": "10-year-old Unni has dreamed of drinking tea from the fancy ceramic cups locked inside Amma's showcase. When a neighbor unexpectedly drops by, Unni sees his golden opportunity to finally taste victory from the sacred cup.",
-    "universal_truth": "In every Malayali middle-class household, the beautiful china tea set is strictly reserved for guests while the family drinks tea from faded aluminium or steel glasses.",
-    "hook": "Unni sitting proudly like royalty holding the prized gold-bordered floral cup. On-screen text: വീട്ടുകാർക്ക് സ്റ്റീൽ ഗ്ലാസ്, വിരുന്നുകാരന് ഗോൾഡ് കപ്പ്!",
-    "twist": "The guest leaves without touching the tea. Before Unni can take a sip, Amma swiftly pours the hot tea back into his regular steel glass and locks the showcase cup away.",
-    "characters": [
-      {
-        "name": "Unni",
-        "look": "10-year-old Malayali boy with unruly curly black hair, wide eyes, wearing a faded yellow striped t-shirt and navy shorts."
-      },
-      {
-        "name": "Amma (Sujatha)",
-        "look": "38-year-old Malayali mother with long dark hair tied in a loose bun, wearing a traditional green cotton nighty and a kitchen towel over her shoulder."
-      },
-      {
-        "name": "Appukuttan (Neighbor)",
-        "look": "45-year-old friendly neighbor with salt-and-pepper hair, thick mustache, wearing a white half-sleeve shirt and a plain mundu."
-      }
-    ],
-    "why_it_works": "Taps directly into universal 90s nostalgia of showcase treasures that were strictly off-limits, with a quick-witted kid protagonist and an instant funny punchline that loops back to the opening shot.",
-    "source_idea": "Guest-only cups: Amma's showcase tea set comes out only for guests"
-  },
-  "script": {
-    "hook_text": "വിരുന്നുകാരന് ഗോൾഡ് കപ്പ്!",
-    "scenes": [
-      {
-        "id": "S1",
-        "purpose": "hook",
-        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Unni, a 10-year-old Malayali boy with unruly curly black hair, wide eyes, wearing a faded yellow striped t-shirt and navy shorts, sits proudly on a wooden chair like a king, holding a fancy gold-bordered floral ceramic cup close to his mouth with a victorious smile. vertical 9:16 composition.",
-        "video_prompt": "Unni brings the fancy ceramic cup closer to his mouth with a triumphant grin, gentle camera zoom in, warm cozy indoor ambient sounds, no dialogue. vertical 9:16 composition.",
-        "line_ml": "ഈ റോയൽ കപ്പിൽ ഒരുതവണ ചായ കുടിക്കാൻ ഞാൻ എത്ര കാലമായി കാത്തിരിക്കുന്നു!",
-        "on_screen_text": "വിരുന്നുകാരന് ഗോൾഡ് കപ്പ്!"
-      },
-      {
-        "id": "S2",
-        "purpose": "setup",
-        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Amma (Sujatha), a 38-year-old Malayali mother with long dark hair tied in a loose bun, wearing a traditional green cotton nighty and a kitchen towel over her shoulder, carefully cleans a set of fancy gold-bordered ceramic cups inside a wooden glass showcase. Unni, a 10-year-old Malayali boy with unruly curly black hair, wide eyes, wearing a faded yellow striped t-shirt and navy shorts, watches longingly from behind. vertical 9:16 composition.",
-        "video_prompt": "Amma carefully wipes a shiny ceramic cup and locks the showcase door, Unni sighs longingly in the background, camera tilts up slightly, warm living room ambient sound, no dialogue. vertical 9:16 composition.",
-        "line_ml": "അമ്മയുടെ ഈ ഷോക്കേസ് കപ്പ് വിരുന്നുകാർ വരുമ്പോൾ മാത്രമേ വെളിയിൽ വരൂ!",
-        "on_screen_text": ""
-      },
-      {
-        "id": "S3",
-        "purpose": "plan",
-        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Appukuttan, a 45-year-old friendly neighbor with salt-and-pepper hair, thick mustache, wearing a white half-sleeve shirt and a plain mundu, sits on the wooden sofa. Amma, a 38-year-old Malayali mother with long dark hair tied in a loose bun, wearing a traditional green cotton nighty, places a tray with tea in the fancy ceramic cup on the teapoy. Unni peeks from behind a door curtain with a hopeful smile. vertical 9:16 composition.",
-        "video_prompt": "Amma places the steaming tea cup on the table, Appukuttan uncle smiles while chatting, Unni peeks happily, gentle panning motion, soft tea room ambience, no dialogue. vertical 9:16 composition.",
-        "line_ml": "അപ്പോഴാണ് അപ്പുറത്തെ അപ്പുകുട്ടൻ അങ്കിൾ കയറി വന്നത്. എന്റെ ലോട്ടറി അടിച്ചു!",
-        "on_screen_text": ""
-      },
-      {
-        "id": "S4",
-        "purpose": "reveal",
-        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Appukuttan uncle stands up and walks towards the door, leaving the hot tea untouched. Unni, a 10-year-old Malayali boy with unruly curly black hair, wide eyes, wearing a yellow striped t-shirt, excitedly steps towards the teapoy, reaching out his hands for the fancy untouched cup with eager shining eyes. vertical 9:16 composition.",
-        "video_prompt": "Appukuttan uncle waves and steps away, Unni rapidly swoops towards the tea cup on the table with excited eyes, camera follows Unni's swift hand, no dialogue. vertical 9:16 composition.",
-        "line_ml": "അങ്കിൾ ചായ കുടിക്കാതെ പെട്ടെന്ന് പോയി! എന്റെ സ്വപ്നം ദാ എന്റെ കൈയെത്തും ദൂരത്ത്!",
-        "on_screen_text": ""
-      },
-      {
-        "id": "S5",
-        "purpose": "twist",
-        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Amma, a 38-year-old mother in a green nighty, swiftly tilts the fancy gold-bordered ceramic cup and pours the hot tea straight into Unni's old ordinary steel tumbler. Unni, a 10-year-old boy in yellow striped t-shirt, holds the steel glass with a hilariously disappointed, shocked face. vertical 9:16 composition.",
-        "video_prompt": "Amma smoothly pours tea from the gold cup into the steel tumbler, Unni blinks in total disbelief looking down at his steel cup, slow camera pull back, subtle tea pouring sound effect, no dialogue. vertical 9:16 composition.",
-        "line_ml": "പക്ഷെ അമ്മ അത് നേരെ എന്റെ പഴയ സ്റ്റീൽ ഗ്ലാസിലേക്ക് ഒറ്റ ഒഴി! സ്വപ്നം വീണ്ടും സ്റ്റീലായി!",
-        "on_screen_text": "നമുക്ക് എന്ന് എപ്പോഴും സ്റ്റീൽ ഗ്ലാസ്!"
-      }
-    ],
-    "yt_title": "അമ്മയുടെ റോയൽ ചായക്കപ്പും ഉണ്ണിയുടെ സ്വപ്നവും ☕😂",
-    "caption_ml": "വീട്ടിലെ ഷോക്കേസിലെ കപ്പിൽ ചായ കുടിക്കാൻ പ്രത്യേക ഭാഗ്യം വേണം! അപ്പുകുട്ടൻ അങ്കിൾ വന്നപ്പോൾ ഉണ്ണി വിചാരിച്ചത് നടക്കുമോ? ☕ വിഡിയോ മുഴുവൻ കാണൂ!\n\n(AI-generated video made for entertainment)",
-    "question_ml": "നിങ്ങളുടെ വീട്ടിലും ഉണ്ടോ വിരുന്നുകാർക്ക് മാത്രം എടുക്കുന്ന സ്പെഷ്യൽ കപ്പുകൾ? കമന്റ് ചെയ്യൂ! ☕👇",
-    "hashtags": [
-      "#NattileKadhakal",
-      "#MalayalamComedy",
-      "#KeralaNostalgia",
-      "#MiddleClassMemories",
-      "#MalayalamReels"
-    ],
-    "tags": [
-      "malayalam comedy",
-      "kerala middle class",
-      "malayalam nostalgia",
-      "guest cup protocol",
-      "funny malayalam reels",
-      "ai malayalam animation"
-    ],
-    "caption_full": "അമ്മയുടെ റോയൽ ചായക്കപ്പും ഉണ്ണിയുടെ സ്വപ്നവും ☕😂\n\nവീട്ടിലെ ഷോക്കേസിലെ കപ്പിൽ ചായ കുടിക്കാൻ പ്രത്യേക ഭാഗ്യം വേണം! അപ്പുകുട്ടൻ അങ്കിൾ വന്നപ്പോൾ ഉണ്ണി വിചാരിച്ചത് നടക്കുമോ? ☕ വിഡിയോ മുഴുവൻ കാണൂ!\n\n(AI-generated video made for entertainment)\n\n👉 നിങ്ങളുടെ വീട്ടിലും ഉണ്ടോ വിരുന്നുകാർക്ക് മാത്രം എടുക്കുന്ന സ്പെഷ്യൽ കപ്പുകൾ? കമന്റ് ചെയ്യൂ! ☕👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#NattileKadhakal #MalayalamComedy #KeralaNostalgia #MiddleClassMemories #MalayalamReels #malayalam #kerala #malayalamcomedy #nattilekadhakal #funny #reels",
-    "yt_description": "വീട്ടിലെ ഷോക്കേസിലെ കപ്പിൽ ചായ കുടിക്കാൻ പ്രത്യേക ഭാഗ്യം വേണം! അപ്പുകുട്ടൻ അങ്കിൾ വന്നപ്പോൾ ഉണ്ണി വിചാരിച്ചത് നടക്കുമോ? ☕ വിഡിയോ മുഴുവൻ കാണൂ!\n\n(AI-generated video made for entertainment)\n\nനിങ്ങളുടെ വീട്ടിലും ഉണ്ടോ വിരുന്നുകാർക്ക് മാത്രം എടുക്കുന്ന സ്പെഷ്യൽ കപ്പുകൾ? കമന്റ് ചെയ്യൂ! ☕👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\n\nAI-generated visuals and narration. Story is fiction.\n\n#NattileKadhakal #MalayalamComedy #KeralaNostalgia #MiddleClassMemories #MalayalamReels #malayalam #kerala #malayalamcomedy #nattilekadhakal #funny #shorts",
-    "yt_full_title": "അമ്മയുടെ റോയൽ ചായക്കപ്പും ഉണ്ണിയുടെ സ്വപ്നവും ☕😂 #shorts #malayalam #comedy"
-  },
-  "voice": {
-    "S1": {
-      "file": "vo/S1.wav",
-      "duration": 3.692
-    },
-    "S2": {
-      "file": "vo/S2.wav",
-      "duration": 3.583
-    },
-    "S3": {
-      "file": "vo/S3.wav",
-      "duration": 3.918
-    },
-    "S4": {
-      "file": "vo/S4.wav",
-      "duration": 5.199
-    },
-    "S5": {
-      "file": "vo/S5.wav",
-      "duration": 6.979
-    }
-  },
+  "story": {},
+  "script": {},
+  "voice": {},
   "clips": [],
   "final": "",
   "published": {},
-  "checks": [
-    {
-      "gate": "script",
-      "ok": true,
-      "problems": [],
-      "review": {
-        "approved": true,
-        "problems": [],
-        "hook_strength": 9
-      }
-    }
-  ],
+  "checks": [],
   "blocked": "",
   "log": [
-    "2026-12-07T12:38:53+05:30 created",
-    "2026-12-07T12:39:04+05:30 stage -> storied",
-    "2026-12-07T12:39:21+05:30 stage -> scripted",
-    "2026-12-07T12:39:25+05:30 stage -> script_ok",
-    "2026-12-07T12:40:08+05:30 stage -> voiced",
-    "2026-12-07T12:40:08+05:30 stage -> awaiting_clips"
+    "2026-12-08T10:07:20+05:30 created"
   ]
 }
