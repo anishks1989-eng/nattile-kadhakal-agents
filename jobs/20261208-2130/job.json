@@ -1,0 +1,141 @@
+{
+  "job_id": "20261208-2130",
+  "stage": "awaiting_clips",
+  "publish_at": "2026-12-08T21:30:00+05:30",
+  "story": {
+    "title_en": "The Fan Police",
+    "title_ml": "ഫാൻ പോലീസും കറന്റ് ബില്ലും",
+    "premise": "Achan roams the house like an electricity minister, switching off fans the exact second anyone leaves a room. But when a massive electricity bill arrives and he accuses the family of extravagance, Amma reveals the real power-guzzling culprit.",
+    "universal_truth": "Every middle-class father turning off lights and fans the instant you step out of a room for two seconds.",
+    "hook": "On-screen text: 'ഒരു സെക്കൻഡ് മാറിയാൽ ഫാൻ ഓഫ്!' with Achan's hand dramatically flicking off the switch while Appu is writing.",
+    "twist": "Amma reveals the ₹4,000 electricity bill was caused by Achan leaving his hot water heater running continuously for three days.",
+    "characters": [
+      {
+        "name": "Achan (Gopalan)",
+        "look": "52-year-old Malayali man with thick black-framed glasses, salt-and-pepper short hair, wearing a red checked shirt and white cotton mundu."
+      },
+      {
+        "name": "Appu",
+        "look": "11-year-old boy with messy curly black hair and bright expressive eyes, wearing a yellow round-neck T-shirt."
+      },
+      {
+        "name": "Amma (Radha)",
+        "look": "46-year-old Malayali woman with hair tied in a neat bun, wearing a light blue cotton saree."
+      }
+    ],
+    "why_it_works": "Taps into a universal middle-class Malayali household trigger (fathers guarding the electricity bill) with a satisfying, funny payback twist.",
+    "source_idea": "Achan the fan police: switches off every fan; the big electricity bill was his own water heater"
+  },
+  "script": {
+    "hook_text": "ഒരു സെക്കൻഡ് മാറിയാൽ ഫാൻ ഓഫ്!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu an 11-year-old boy with messy curly black hair and bright expressive eyes wearing a yellow round-neck T-shirt sitting at a wooden study table. Next to him, Achan a 52-year-old Malayali man with thick black-framed glasses, salt-and-pepper short hair, wearing a red checked shirt and white cotton mundu dramatically flicking off the wall fan switch with a serious expression. vertical 9:16 composition.",
+        "video_prompt": "Achan's hand switches off the light switch, the ceiling fan slows down, Appu looks up surprised, slow pan, warm indoor ambient sound, no dialogue.",
+        "line_ml": "ഒന്നൊന്ന് മാറിയാൽ മതി, അച്ഛൻ ഓടിവന്ന് ഫാൻ ഓഫ് ചെയ്യും!",
+        "on_screen_text": "ഒരു സെക്കൻഡ് മാറിയാൽ ഫാൻ ഓഫ്!"
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Achan a 52-year-old Malayali man with thick black-framed glasses, salt-and-pepper short hair, wearing a red checked shirt and white cotton mundu patrolling the living room, proudly inspecting every switchboard while holding a folded newspaper like an officer. vertical 9:16 composition.",
+        "video_prompt": "Achan walks proudly across the room checking switchboards, subtle background movement, gentle ambient house sounds, no dialogue.",
+        "line_ml": "വീടൊരു കറന്റ് ഓഫീസ് ആണെന്നാണ് അച്ഛന്റെ വിചാരം!",
+        "on_screen_text": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "reveal",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Achan a 52-year-old Malayali man with thick black-framed glasses, salt-and-pepper short hair, wearing a red checked shirt and white cotton mundu standing in the living room holding an electricity bill paper with a shocked expression, while Amma a 46-year-old Malayali woman with hair tied in a neat bun wearing a light blue cotton saree watches him. vertical 9:16 composition.",
+        "video_prompt": "Achan waves the electricity paper bill dramatically in shock, Amma watches with arms crossed, soft indoor ambiance sound, no dialogue.",
+        "line_ml": "അപ്പോഴാണ് നാലായിരം രൂപയുടെ കറന്റ് ബില്ല് വന്നത്!",
+        "on_screen_text": "₹4000 ബില്ല്!"
+      },
+      {
+        "id": "S4",
+        "purpose": "plan",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Achan a 52-year-old Malayali man with thick black-framed glasses, salt-and-pepper short hair, wearing a red checked shirt and white cotton mundu pointing his finger animatedly as he lectures Appu an 11-year-old boy with messy curly black hair wearing a yellow round-neck T-shirt about saving power. vertical 9:16 composition.",
+        "video_prompt": "Achan points his finger preaching humorously, Appu shrugs playfully, ambient ticking clock sound, no dialogue.",
+        "line_ml": "ആരും ഫാൻ ഇടരുത് എന്ന് പറഞ്ഞ് അച്ഛൻ വലിയ പ്രസംഗം!",
+        "on_screen_text": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Amma a 46-year-old Malayali woman with hair tied in a neat bun wearing a light blue saree pointing triumphantly at a glowing red bathroom heater switch, while Achan a 52-year-old Malayali man with thick black-framed glasses, salt-and-pepper short hair, red checked shirt, embarrassedly reaches to switch it off, mirroring the switch gesture in scene S1. vertical 9:16 composition.",
+        "video_prompt": "Amma points to the red glowing switch, Achan sheepishly reaches out to turn off the switch, light funny tone audio, no dialogue.",
+        "line_ml": "പക്ഷേ അച്ഛൻ മൂന്ന് ദിവസമായി വാട്ടർ ഹീറ്റർ ഓഫ് ചെയ്തിട്ടില്ലായിരുന്നു!",
+        "on_screen_text": ""
+      }
+    ],
+    "yt_title": "ഫാൻ പോലീസിന് പറ്റിയ അമളി! ⚡😂",
+    "caption_ml": "വീടുകളിലെ ഫാൻ പോലീസ് അച്ഛന്മാരുടെ കഥ! കറന്റ് ബില്ല് വന്നപ്പോ കണ്ടത് വേറൊന്ന്. (AI-generated video)",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ ഫാൻ ഓഫ് ചെയ്യുന്ന പോലീസുകാർ ഉണ്ടോ? 👇",
+    "hashtags": [
+      "#malayalamcomedy",
+      "#keralanostalgia",
+      "#malayalamreels",
+      "#relatablemalayalam",
+      "#aivideo"
+    ],
+    "tags": [
+      "malayalam comedy",
+      "kerala middle class",
+      "malayalam reels",
+      "funny malayalam audio",
+      "nattile kadhakal",
+      "ai malayalam"
+    ],
+    "caption_full": "ഫാൻ പോലീസിന് പറ്റിയ അമളി! ⚡😂\n\nവീടുകളിലെ ഫാൻ പോലീസ് അച്ഛന്മാരുടെ കഥ! കറന്റ് ബില്ല് വന്നപ്പോ കണ്ടത് വേറൊന്ന്. (AI-generated video)\n\n👉 നിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ ഫാൻ ഓഫ് ചെയ്യുന്ന പോലീസുകാർ ഉണ്ടോ? 👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalamcomedy #keralanostalgia #malayalamreels #relatablemalayalam #aivideo #malayalam #kerala #nattilekadhakal #funny #reels",
+    "yt_description": "വീടുകളിലെ ഫാൻ പോലീസ് അച്ഛന്മാരുടെ കഥ! കറന്റ് ബില്ല് വന്നപ്പോ കണ്ടത് വേറൊന്ന്. (AI-generated video)\n\nനിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ ഫാൻ ഓഫ് ചെയ്യുന്ന പോലീസുകാർ ഉണ്ടോ? 👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\n\nAI-generated visuals and narration. Story is fiction.\n\n#malayalamcomedy #keralanostalgia #malayalamreels #relatablemalayalam #aivideo #malayalam #kerala #nattilekadhakal #funny #shorts",
+    "yt_full_title": "ഫാൻ പോലീസിന് പറ്റിയ അമളി! ⚡😂 #shorts #malayalam #comedy"
+  },
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 3.514
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 2.84
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 2.383
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 3.517
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 3.195
+    }
+  },
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [
+    {
+      "gate": "script",
+      "ok": true,
+      "problems": [],
+      "review": {
+        "approved": true,
+        "problems": [],
+        "hook_strength": 9
+      }
+    }
+  ],
+  "blocked": "",
+  "log": [
+    "2026-12-08T12:10:53+05:30 created",
+    "2026-12-08T12:11:19+05:30 stage -> storied",
+    "2026-12-08T12:11:38+05:30 stage -> scripted",
+    "2026-12-08T12:11:44+05:30 stage -> script_ok",
+    "2026-12-08T12:12:27+05:30 stage -> voiced",
+    "2026-12-08T12:12:27+05:30 stage -> awaiting_clips"
+  ]
+}

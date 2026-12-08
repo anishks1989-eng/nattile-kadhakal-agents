@@ -1,0 +1,49 @@
+{
+  "job_id": "20261208-2130",
+  "flow": {
+    "aspect": "9:16",
+    "image_model": "Nano Banana",
+    "video_model": "Veo 3.1 - Lite",
+    "mode": "Frames",
+    "resolution": "720p",
+    "count": 1
+  },
+  "style": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, vertical 9:16 composition",
+  "scenes": [
+    {
+      "id": "S1",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu an 11-year-old boy with messy curly black hair and bright expressive eyes wearing a yellow round-neck T-shirt sitting at a wooden study table. Next to him, Achan a 52-year-old Malayali man with thick black-framed glasses, salt-and-pepper short hair, wearing a red checked shirt and white cotton mundu dramatically flicking off the wall fan switch with a serious expression. vertical 9:16 composition.",
+      "video_prompt": "Achan's hand switches off the light switch, the ceiling fan slows down, Appu looks up surprised, slow pan, warm indoor ambient sound, no dialogue.",
+      "needed_seconds": 4.21
+    },
+    {
+      "id": "S2",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Achan a 52-year-old Malayali man with thick black-framed glasses, salt-and-pepper short hair, wearing a red checked shirt and white cotton mundu patrolling the living room, proudly inspecting every switchboard while holding a folded newspaper like an officer. vertical 9:16 composition.",
+      "video_prompt": "Achan walks proudly across the room checking switchboards, subtle background movement, gentle ambient house sounds, no dialogue.",
+      "needed_seconds": 3.54
+    },
+    {
+      "id": "S3",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Achan a 52-year-old Malayali man with thick black-framed glasses, salt-and-pepper short hair, wearing a red checked shirt and white cotton mundu standing in the living room holding an electricity bill paper with a shocked expression, while Amma a 46-year-old Malayali woman with hair tied in a neat bun wearing a light blue cotton saree watches him. vertical 9:16 composition.",
+      "video_prompt": "Achan waves the electricity paper bill dramatically in shock, Amma watches with arms crossed, soft indoor ambiance sound, no dialogue.",
+      "needed_seconds": 3.2
+    },
+    {
+      "id": "S4",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Achan a 52-year-old Malayali man with thick black-framed glasses, salt-and-pepper short hair, wearing a red checked shirt and white cotton mundu pointing his finger animatedly as he lectures Appu an 11-year-old boy with messy curly black hair wearing a yellow round-neck T-shirt about saving power. vertical 9:16 composition.",
+      "video_prompt": "Achan points his finger preaching humorously, Appu shrugs playfully, ambient ticking clock sound, no dialogue.",
+      "needed_seconds": 4.22
+    },
+    {
+      "id": "S5",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Amma a 46-year-old Malayali woman with hair tied in a neat bun wearing a light blue saree pointing triumphantly at a glowing red bathroom heater switch, while Achan a 52-year-old Malayali man with thick black-framed glasses, salt-and-pepper short hair, red checked shirt, embarrassedly reaches to switch it off, mirroring the switch gesture in scene S1. vertical 9:16 composition.",
+      "video_prompt": "Amma points to the red glowing switch, Achan sheepishly reaches out to turn off the switch, light funny tone audio, no dialogue.",
+      "needed_seconds": 3.9
+    }
+  ],
+  "rules": [
+    "Generate all images first (free), check characters look consistent, then animate each in Frames mode.",
+    "If a clip is blocked by the safety filter, retry once with gentler wording; if still blocked, download the start image instead (the mixer animates stills with a slow push-in).",
+    "Save files as S1.mp4 ... S5.mp4 (or S3.png for a still) and upload to the media branch under jobs/<id>/clips/."
+  ]
+}
