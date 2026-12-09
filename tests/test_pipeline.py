@@ -91,3 +91,30 @@ def test_publisher_schedules_early_and_waits_for_instagram(tmp_path, monkeypatch
     publisher.run(job, now=datetime(2026, 12, 8, 18, 50, tzinfo=IST))   # evening run
     assert calls[-1] == ("ig", None) and job.published["instagram"] == "IG1"
     assert job.stage == "published"
+
+
+def test_cloud_pictures_when_mac_sends_nothing(tmp_path, monkeypatch):
+    """No Flow clips 5 h before the slot: pictures are made in the cloud and the reel is built."""
+    from nk_agents import llm
+    job = _job(tmp_path, monkeypatch)
+    job.stage = "script_ok"
+    for i in range(5):
+        wav = job.path("vo", f"S{i+1}.wav")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "sine=f=300:d=4", str(wav)], check=True)
+        job.voice[f"S{i+1}"] = {"file": f"vo/S{i+1}.wav", "duration": 4.0}
+    job.stage = "awaiting_clips"
+    job.publish_at = datetime(2026, 12, 9, 19, 0, tzinfo=IST).isoformat(); job.save()
+    refs_seen = []
+
+    def fake_image(prompt, out, refs=None, aspect="9:16"):
+        refs_seen.append(bool(refs))
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "testsrc=s=768x1344:d=1",
+                        "-frames:v", "1", "-f", "image2", "-c:v", "png", str(out)], check=True)
+        return out
+    monkeypatch.setattr(llm, "image", fake_image)
+    monkeypatch.setattr("nk_agents.orchestrator.all_jobs", lambda: [job])
+    out = orchestrator.produce(tmp_path / "media", now=datetime(2026, 12, 9, 13, 30, tzinfo=IST))
+    assert out and out[0].stage == "video_ok", out[0].blocked if out else "not processed"
+    assert refs_seen == [False, True, True, True, True]          # S1 is the reference for the rest
+    assert (job.dir / "stills" / "S3.jpg").exists() and (job.dir / "final.mp4").exists()
+    assert out[0].published["facebook"].startswith("DRY_RUN scheduled")

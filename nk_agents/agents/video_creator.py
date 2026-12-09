@@ -86,14 +86,45 @@ def _fit_clip(src: Path, out: Path, seconds: float) -> None:
         "-c:a", "aac", "-ar", "48000", "-ac", "2", str(out)], check=True)
 
 
-def ingest(job: Job, folder: Path) -> Job:
+def has_all(job: Job, folder: Path) -> bool:
+    folder = Path(folder)
+    return all(any((folder / f"{sc['id']}{ext}").exists() for ext in (".mp4", ".mov", ".png", ".jpg"))
+               for sc in job.script["scenes"])
+
+
+def make_stills(job: Job) -> Path:
+    """Cloud fallback for the Mac/Flow step: one Nano Banana picture per scene via the Gemini
+    API, saved as jobs/<id>/stills/S1.jpg ... Scene 1 is the reference for the others so the
+    characters keep the same look. Pictures already made on an earlier run are reused."""
+    from .. import llm
+    folder = job.dir / "stills"
+    folder.mkdir(parents=True, exist_ok=True)
+    ref = None
+    for sc in job.script["scenes"]:
+        sid = sc["id"]
+        jpg = folder / f"{sid}.jpg"
+        if not jpg.exists():
+            raw = folder / f"{sid}.raw"
+            llm.image(sc["image_prompt"], raw, refs=[ref] if ref else None)
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-q:v", "3", str(jpg)], check=True)
+            raw.unlink()
+            job.note(f"cloud picture made for {sid}")
+        ref = ref or jpg
+    job.save()
+    return folder
+
+
+def ingest(job: Job, folder: Path, fallback: Path | None = None) -> Job:
+    """Flow clips/images in `folder` win; any scene missing there is taken from `fallback`
+    (the cloud stills)."""
     folder = Path(folder)
     lengths = shot_lengths(job)
     clips = []
     for sc in job.script["scenes"]:
         sid = sc["id"]
-        vid = next((p for p in [folder / f"{sid}.mp4", folder / f"{sid}.mov"] if p.exists()), None)
-        img = next((p for p in [folder / f"{sid}.png", folder / f"{sid}.jpg"] if p.exists()), None)
+        look = [folder] + ([Path(fallback)] if fallback else [])
+        vid = next((d / f"{sid}{e}" for d in look for e in (".mp4", ".mov") if (d / f"{sid}{e}").exists()), None)
+        img = next((d / f"{sid}{e}" for d in look for e in (".png", ".jpg") if (d / f"{sid}{e}").exists()), None)
         out = job.path("clips", f"{sid}_fit.mp4")
         if vid:
             if vid.resolve() != job.path("clips", vid.name).resolve():

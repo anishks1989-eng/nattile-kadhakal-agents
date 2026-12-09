@@ -83,6 +83,11 @@ class Settings:
     dry_run: bool = env_bool("NK_DRY_RUN", True)            # publish nothing until set to false
     targets: list[str] = field(default_factory=lambda: [
         t.strip() for t in (env("NK_TARGETS", "facebook,instagram") or "").split(",") if t.strip()])
+    image_models: list[str] = field(default_factory=lambda: [m.strip() for m in env(
+        "GEMINI_IMAGE_MODEL", "gemini-3.1-flash-image,gemini-3.1-flash-image-preview,gemini-3-pro-image-preview"
+    ).split(",") if m.strip()])
+    # make scene pictures in the cloud when the Mac has not delivered Flow clips
+    cloud_images: bool = env_bool("NK_CLOUD_IMAGES", True)
     scenes: int = int(env("NK_SCENES", "5"))
     # daily posting slots, IST (comma separated HH:MM). Default: 2 reels a day.
     slots: list[str] = field(default_factory=lambda: [

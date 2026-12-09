@@ -116,3 +116,29 @@ def tts(text: str, out_wav: Path, voice: str, style: str) -> Path:
         w.setframerate(rate)
         w.writeframes(raw)
     return out_wav
+
+
+def image(prompt: str, out_path: Path, refs: list[Path] | None = None, aspect: str = "9:16") -> Path:
+    """Nano Banana (Gemini image) -> PNG/JPG file. `refs` = earlier scene images to keep
+    characters looking the same."""
+    parts = []
+    for ref in refs or []:
+        mime = "image/png" if ref.suffix == ".png" else "image/jpeg"
+        parts.append({"inline_data": {"mime_type": mime, "data": base64.b64encode(ref.read_bytes()).decode()}})
+    if refs:
+        prompt = ("Keep every character exactly as they look in the reference image(s): same face, hair, "
+                  "clothes and colours, same art style. New scene: " + prompt)
+    parts.append({"text": prompt})
+    body = {"contents": [{"role": "user", "parts": parts}],
+            "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": aspect}}}
+    data = _post_any(SETTINGS.image_models, body)
+    for cand in data.get("candidates", []):
+        for p in cand.get("content", {}).get("parts", []):
+            blob = p.get("inlineData") or p.get("inline_data")
+            if blob and blob.get("data"):
+                out_path.parent.mkdir(parents=True, exist_ok=True)
+                out_path.write_bytes(base64.b64decode(blob["data"]))
+                return out_path
+    reason = (data.get("promptFeedback") or {}).get("blockReason") or \
+        [c.get("finishReason") for c in data.get("candidates", [])]
+    raise LLMError(f"no image returned ({reason})")

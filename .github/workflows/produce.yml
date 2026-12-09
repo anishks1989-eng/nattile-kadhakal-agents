@@ -2,6 +2,7 @@ name: 2-produce (ingest clips, final mix, guardrail, publish)
 
 on:
   schedule:
+    - cron: "0 8 * * *"         # 13:30 IST: makes cloud pictures if the Mac sent no clips, renders, schedules FB/YT
     - cron: "20 13 * * *"       # 18:50 IST: posts the 7 PM Instagram reel (no API scheduling)
     - cron: "50 15 * * *"       # 21:20 IST: posts the 9:30 PM Instagram reel
   push:
@@ -18,7 +19,7 @@ concurrency:
 jobs:
   produce:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,6 +42,7 @@ jobs:
       - name: Produce and publish due reels
         env:
           NK_SLOTS: ${{ vars.NK_SLOTS }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NK_DRY_RUN: ${{ vars.NK_DRY_RUN || 'true' }}
           NK_TARGETS: ${{ vars.NK_TARGETS || 'facebook,instagram' }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}

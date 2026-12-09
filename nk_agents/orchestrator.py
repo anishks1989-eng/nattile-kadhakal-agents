@@ -57,8 +57,8 @@ def _rewrite(job: Job, feedback: str) -> None:
     script_writer.run(job, feedback=feedback)
 
 
-def ingest(job: Job, folder: Path) -> Job:
-    return video_creator.ingest(job, folder)
+def ingest(job: Job, folder: Path, fallback: Path | None = None) -> Job:
+    return video_creator.ingest(job, folder, fallback)
 
 
 def render(job: Job) -> Job:
@@ -79,30 +79,43 @@ def publish(job: Job) -> Job:
     return publisher.run(job)
 
 
+CLOUD_PICTURES_WITHIN = timedelta(hours=6)   # Mac/Flow gets first chance until then
+
+
 def produce(clips_root: Path, now: datetime | None = None) -> list[Job]:
-    """Runs when clips arrive (render, then schedule FB/YT for publish_at) and again at
-    publish time (post whatever could not be scheduled, e.g. Instagram)."""
+    """Runs when clips arrive, at 13:30 and before each slot. For every job: take the Flow
+    clips if the Mac delivered them, otherwise (within 6 h of posting) make the pictures in
+    the cloud; render and check; schedule Facebook/YouTube; post the rest when due."""
+    from .config import SETTINGS
     now = now or datetime.now(IST)
     done = []
     for job in all_jobs():
         if job.blocked or job.stage == "published":
             continue
-        due = datetime.fromisoformat(job.publish_at) <= now + timedelta(minutes=20)
+        at = datetime.fromisoformat(job.publish_at)
+        if at < now - timedelta(hours=2):
+            continue   # slot long gone
+        due = at <= now + timedelta(minutes=20)
+        soon = at <= now + CLOUD_PICTURES_WITHIN
         folder = clips_root / job.job_id / "clips"
-        if not due and not (job.stage == "awaiting_clips" and folder.exists()):
-            continue   # not due yet and nothing new to check
-        # final.mp4 is not stored between cloud runs: rebuild it from the clips if needed
+        flow_ready = folder.exists() and video_creator.has_all(job, folder)
+        if not (due or soon or flow_ready):
+            continue
+        # final.mp4 is not stored between cloud runs: rebuild it if needed
         if job.at_least("clips_ready") and not (job.dir / "final.mp4").exists():
             job.stage = "awaiting_clips"
         try:
             if job.stage == "awaiting_clips":
-                folder = clips_root / job.job_id / "clips"
-                if not folder.exists():
-                    job.block(f"no Flow clips found in {folder} at publish time")
-                    continue
-                ingest(job, folder)
+                fallback = None
+                if not flow_ready:
+                    if not SETTINGS.cloud_images:
+                        if due:
+                            job.block(f"no Flow clips found in {folder} at publish time")
+                        continue
+                    fallback = video_creator.make_stills(job)
+                ingest(job, folder, fallback)
             if job.stage == "clips_ready":
-                render(job)          # early run: catches bad clips hours before posting
+                render(job)
             if job.stage == "video_ok" and not job.blocked:
                 publisher.run(job, now)   # schedules early; posts the rest when due
         except Exception as e:  # never let one job stop the others
