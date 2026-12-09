@@ -112,7 +112,13 @@ def produce(clips_root: Path, now: datetime | None = None) -> list[Job]:
                         if due:
                             job.block(f"no Flow clips found in {folder} at publish time")
                         continue
-                    fallback = video_creator.make_stills(job)
+                    try:
+                        fallback = video_creator.make_stills(job)
+                    except Exception as e:   # e.g. image quota: try again on the next run
+                        if due:
+                            raise
+                        job.note(f"cloud pictures failed, will retry: {e}"[:300]); job.save()
+                        continue
                 ingest(job, folder, fallback)
             if job.stage == "clips_ready":
                 render(job)
