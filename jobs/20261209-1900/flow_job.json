@@ -1,0 +1,49 @@
+{
+  "job_id": "20261209-1900",
+  "flow": {
+    "aspect": "9:16",
+    "image_model": "Nano Banana",
+    "video_model": "Veo 3.1 - Lite",
+    "mode": "Frames",
+    "resolution": "720p",
+    "count": 1
+  },
+  "style": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, vertical 9:16 composition",
+  "scenes": [
+    {
+      "id": "S1",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Achan (Suresh), a 45-year-old Malayali dad with short graying hair, thin mustache, wearing a faded blue printed lungi and a sleeveless white undershirt, lovingly polishing a yellowed plastic-wrapped TV remote control with the edge of his lungi like a precious diamond. Appu, a 10-year-old Malayali boy with curly black hair, large inquisitive eyes, wearing a bright yellow cotton t-shirt, stares in awe. vertical 9:16 composition.",
+      "video_prompt": "Achan gently polishes the plastic cover of the TV remote with his lungi edge, subtle light flickers in room, camera slowly zooms in, no dialogue.",
+      "needed_seconds": 4.32
+    },
+    {
+      "id": "S2",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Achan (Suresh), a 45-year-old Malayali dad with short graying hair, thin mustache, wearing a faded blue printed lungi and a sleeveless white undershirt, carefully pressing a button on the yellowed plastic-wrapped remote control while pointing it at an old CRT television set in a cozy Kerala living room. Appu watches curiously. vertical 9:16 composition.",
+      "video_prompt": "Achan carefully presses a button through the crinkly plastic wrap, glowing glow of CRT TV reflects on their faces, no dialogue.",
+      "needed_seconds": 3.85
+    },
+    {
+      "id": "S3",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Achan (Suresh) sleeping peacefully on a carved wooden sofa with a newspaper over his face. Appu, a 10-year-old Malayali boy with curly black hair, wearing a bright yellow cotton t-shirt, tip-toeing towards the wooden teapoy where the plastic-wrapped TV remote lies. vertical 9:16 composition.",
+      "video_prompt": "Appu slowly sneaks closer on tip-toe while Achan sleeps peacefully on the wooden sofa with gentle breathing motion, no dialogue.",
+      "needed_seconds": 4.63
+    },
+    {
+      "id": "S4",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, close-up of Appu's hands gently peeling away the edge of the old yellowed plastic film from the TV remote control, Appu's face in background with intense concentration and big eager eyes. vertical 9:16 composition.",
+      "video_prompt": "Hands slowly peeling off the old crinkly plastic film from the remote surface in smooth slow motion, no dialogue.",
+      "needed_seconds": 3.96
+    },
+    {
+      "id": "S5",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, extreme close-up of the TV remote, showing another brand new layer of shiny tight cling-wrap underneath the peeled outer layer! Appu, a 10-year-old Malayali boy with curly black hair, looking shocked with wide open eyes. vertical 9:16 composition.",
+      "video_prompt": "Appu pulls off the outer plastic cover only to reveal a second shiny plastic wrap underneath, Appu's mouth opens in comic shock, no dialogue.",
+      "needed_seconds": 4.7
+    }
+  ],
+  "rules": [
+    "Generate all images first (free), check characters look consistent, then animate each in Frames mode.",
+    "If a clip is blocked by the safety filter, retry once with gentler wording; if still blocked, download the start image instead (the mixer animates stills with a slow push-in).",
+    "Save files as S1.mp4 ... S5.mp4 (or S3.png for a still) and upload to the media branch under jobs/<id>/clips/."
+  ]
+}

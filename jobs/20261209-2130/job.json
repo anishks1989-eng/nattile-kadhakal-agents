@@ -1,40 +1,138 @@
 {
   "job_id": "20261209-2130",
-  "stage": "storied",
+  "stage": "awaiting_clips",
   "publish_at": "2026-12-09T21:30:00+05:30",
   "story": {
-    "title_en": "The Missing Tupperware",
-    "title_ml": "അമ്മയുടെ ടപ്പർവെയർ",
-    "premise": "When Amma discovers her prized green Tupperware container is missing, she immediately launches a full investigation and blames the next-door neighbour. Just as she prepares for war, the neighbour walks in holding the missing box with a sweet surprise.",
-    "universal_truth": "Losing a piece of Amma's Tupperware set is treated like a national crisis in every Malayali household.",
-    "hook": "Amma dramatically holding an empty lid screaming, 'Where is my green Tupperware box?!'",
-    "twist": "The neighbour brings back the container filled with hot Payasam, making Amma instantly switch from angry to praising her as the best neighbour ever.",
+    "title_en": "The Function Shirt",
+    "title_ml": "ഫങ്ഷൻ ഷർട്ട്",
+    "premise": "Two brothers fight over who gets to wear the family's single premium silk shirt to a cousin's wedding. Rahul wins the morning ceremony shift, but younger brother Rohit devises a sneaky plan during lunch to force a shirt swap.",
+    "universal_truth": "Every middle-class Kerala home had one designated 'good function shirt' that all brothers took turns wearing for weddings and special occasions.",
+    "hook": "Rohit proudly strutting into the wedding hall like a film star wearing the shiny silk shirt. On-screen text: വീട്ടിലെ ഒരേയൊരു ഫങ്ഷൻ ഷർട്ട്!",
+    "twist": "Rahul is stuck wearing Rohit's faded oversized t-shirt in the grand family photo, while Rohit poses in the function shirt—only for Amma to bring out an old album showing Achan wearing the exact same shirt 25 years ago.",
     "characters": [
       {
-        "name": "Amma (Sujatha)",
-        "look": "45-year-old Kerala homemaker with dark hair in a bun, wearing a floral printed cotton nighty."
+        "name": "Rahul",
+        "look": "22 years old, slim build, short combed black hair, expressive face."
       },
       {
-        "name": "Appu",
-        "look": "10-year-old Malayali boy with short curly black hair, wearing a striped t-shirt and shorts."
+        "name": "Rohit",
+        "look": "19 years old, mischievous eyes, curly black hair, lean build."
       },
       {
-        "name": "Radhamani Aunty",
-        "look": "50-year-old cheerful neighbour with reading glasses, wearing a simple Kerala cotton saree."
+        "name": "Amma",
+        "look": "48 years old, warm smile, traditional cotton saree, hair tied in a neat bun with jasmine flowers."
       }
     ],
-    "why_it_works": "Every middle-class Malayali kid knows the sheer horror of losing Amma's plastic container, and the instant mood shift when free Payasam arrives.",
-    "source_idea": "Amma's lost Tupperware: war with the neighbour, then it returns full of payasam"
+    "why_it_works": "It hits instant 90s/2000s middle-class nostalgia about shared occasion wear, features playful sibling rivalry with zero violence, and ends with a memorable visual punchline.",
+    "source_idea": "The one 'function shirt' every brother had to share"
   },
-  "script": {},
-  "voice": {},
+  "script": {
+    "hook_text": "വീട്ടിലെ ഒരേയൊരു ഫങ്ഷൻ ഷർട്ട്!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Rohit, a 19 years old male with mischievous eyes, curly black hair, lean build, proudly strutting into a decorated Kerala wedding hall like a movie hero, wearing a glowing premium cream silk shirt. Guests in traditional attire visible in background. Vertical 9:16 composition.",
+        "video_prompt": "Rohit walks slowly with extreme confidence while flashing a proud smile, camera slowly pans with him, gentle wedding hall ambiance sound, no dialogue.",
+        "line_ml": "വീട്ടിലെ ഒരേയൊരു ഫങ്ഷൻ ഷർട്ട് ഇട്ടു സിനിമ ഹീറോയെപ്പോലെ നടക്കുന്ന രോഹിത്!",
+        "on_screen_text": "വീട്ടിലെ ഒരേയൊരു ഫങ്ഷൻ ഷർട്ട്!"
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Rahul, a 22 years old male with slim build, short combed black hair, expressive face, happily adjusting the collar of the premium cream silk shirt in front of a mirror. In background, Rohit, 19 years old, curly hair, watches him slyly. Vertical 9:16 composition.",
+        "video_prompt": "Rahul adjusts collar admiring himself in mirror, Rohit behind him narrows his eyes plotting something, bedroom room ambiance sound, no dialogue.",
+        "line_ml": "രാവിലെ കല്യാണത്തിന് ഈ ഷർട്ട് ആദ്യം കൈക്കലാക്കിയത് മൂത്ത സഹോദരൻ രാഹുൽ ആയിരുന്നു."
+      },
+      {
+        "id": "S3",
+        "purpose": "plan",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Wedding lunch hall scene. Rohit, 19 years old, mischievous eyes, pretending to slip and spill payasam onto Rahul, 22 years old, who pulls back in shock holding his silk shirt sleeve. Vertical 9:16 composition.",
+        "video_prompt": "Rohit makes a fake clumsy spill motion with a small payasam bowl, Rahul gasps pulling sleeve away, crowded dining hall murmur, no dialogue.",
+        "line_ml": "പക്ഷേ സദ്യക്ക് ഇരുന്നപ്പോൾ പായസം മനപ്പൂർവ്വം വീഴ്ത്തി രോഹിത് ആ ഷർട്ട് ഊരിപ്പിച്ചു!"
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Wedding photo stage. Rohit, 19 years old, posing grandly in the cream silk shirt. Beside him, Rahul, 22 years old, looking annoyed while wearing a faded oversized red t-shirt. Vertical 9:16 composition.",
+        "video_prompt": "Camera flash effect lights up the scene, Rohit strikes a hero pose, Rahul stands with folded arms looking grumpy, wedding backdrop sound, no dialogue.",
+        "line_ml": "ഫോട്ടോ ഷൂട്ടിൽ പോസ് ചെയ്തപ്പോൾ രാഹുൽ പഴകിയ ടീഷർട്ടിൽ, രോഹിത് ഫുൾ മാസ്സിൽ!"
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Amma, 48 years old, warm smile, traditional cotton saree, hair tied in a neat bun with jasmine flowers, opening a 90s photo album showing young Achan wearing the exact same cream silk shirt 25 years ago. Both boys stare in disbelief. Vertical 9:16 composition.",
+        "video_prompt": "Amma proudly opens old photo album and points at the photograph, both boys bend over looking shocked, nostalgic playful background chime, no dialogue.",
+        "line_ml": "പക്ഷേ അമ്മ പഴയ ആൽബം കാട്ടിയപ്പോഴാണ് അറിഞ്ഞത്... 25 കൊല്ലം മുൻപ് അച്ഛന്റെയും ഷർട്ട് ഇതാണ്!"
+      }
+    ],
+    "yt_title": "വീട്ടിലെ ഒരേയൊരു ഫങ്ഷൻ ഷർട്ട്! 👔 വമ്പൻ ട്വിസ്റ്റ് 😂",
+    "caption_ml": "എല്ലാ മലയാളി വീടുകളിലുമുണ്ട് ഫങ്ഷനുകൾക്ക് മാത്രം പുറത്തെടുക്കുന്ന ആ ഒരേയൊരു പാരമ്പര്യം ഷർട്ട്! ആർക്ക് കിട്ടും ആ ഷർട്ട്? AI നിർമ്മിത വിനോദ വീഡിയോ.",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ ഒരു ഫങ്ഷൻ ഷർട്ട് ഉണ്ടായിരുന്നോ? കമന്റ് ചെയ്യൂ 👇",
+    "hashtags": [
+      "#NattileKadhakal",
+      "#KeralaComedy",
+      "#MalayalamReels",
+      "#Nostalgia",
+      "#MiddleClassKerala"
+    ],
+    "tags": [
+      "malayalam comedy",
+      "kerala nostalgic reels",
+      "function shirt malayalam",
+      "malayalam short film",
+      "middle class nostalgia"
+    ],
+    "caption_full": "വീട്ടിലെ ഒരേയൊരു ഫങ്ഷൻ ഷർട്ട്! 👔 വമ്പൻ ട്വിസ്റ്റ് 😂\n\nഎല്ലാ മലയാളി വീടുകളിലുമുണ്ട് ഫങ്ഷനുകൾക്ക് മാത്രം പുറത്തെടുക്കുന്ന ആ ഒരേയൊരു പാരമ്പര്യം ഷർട്ട്! ആർക്ക് കിട്ടും ആ ഷർട്ട്? AI നിർമ്മിത വിനോദ വീഡിയോ.\n\n👉 നിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ ഒരു ഫങ്ഷൻ ഷർട്ട് ഉണ്ടായിരുന്നോ? കമന്റ് ചെയ്യൂ 👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#NattileKadhakal #KeralaComedy #MalayalamReels #Nostalgia #MiddleClassKerala #malayalam #kerala #malayalamcomedy #nattilekadhakal #funny #reels",
+    "yt_description": "എല്ലാ മലയാളി വീടുകളിലുമുണ്ട് ഫങ്ഷനുകൾക്ക് മാത്രം പുറത്തെടുക്കുന്ന ആ ഒരേയൊരു പാരമ്പര്യം ഷർട്ട്! ആർക്ക് കിട്ടും ആ ഷർട്ട്? AI നിർമ്മിത വിനോദ വീഡിയോ.\n\nനിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ ഒരു ഫങ്ഷൻ ഷർട്ട് ഉണ്ടായിരുന്നോ? കമന്റ് ചെയ്യൂ 👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\n\nAI-generated visuals and narration. Story is fiction.\n\n#NattileKadhakal #KeralaComedy #MalayalamReels #Nostalgia #MiddleClassKerala #malayalam #kerala #malayalamcomedy #nattilekadhakal #funny #shorts",
+    "yt_full_title": "വീട്ടിലെ ഒരേയൊരു ഫങ്ഷൻ ഷർട്ട്! 👔 വമ്പൻ ട്വിസ്റ്റ് 😂 #shorts #malayalam #comedy"
+  },
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 4.035
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 5.159
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 4.5
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 5.19
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 4.94
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
-  "checks": [],
+  "checks": [
+    {
+      "gate": "script",
+      "ok": true,
+      "problems": [],
+      "review": {
+        "approved": true,
+        "problems": [],
+        "hook_strength": 9
+      }
+    }
+  ],
   "blocked": "",
   "log": [
     "2026-12-08T13:38:24+05:30 created",
-    "2026-12-08T13:39:37+05:30 stage -> storied"
+    "2026-12-08T13:39:37+05:30 stage -> storied",
+    "2026-12-09T10:33:20+05:30 resuming an unfinished plan",
+    "2026-12-09T10:33:28+05:30 stage -> storied",
+    "2026-12-09T10:33:44+05:30 stage -> scripted",
+    "2026-12-09T10:33:47+05:30 stage -> script_ok",
+    "2026-12-09T10:34:31+05:30 stage -> voiced",
+    "2026-12-09T10:34:31+05:30 stage -> awaiting_clips"
   ]
 }

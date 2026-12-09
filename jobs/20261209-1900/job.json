@@ -1,16 +1,135 @@
 {
   "job_id": "20261209-1900",
-  "stage": "new",
+  "stage": "awaiting_clips",
   "publish_at": "2026-12-09T19:00:00+05:30",
-  "story": {},
-  "script": {},
-  "voice": {},
+  "story": {
+    "title_en": "The Sealed Remote",
+    "title_ml": "കവറിലെ റിമോട്ട്",
+    "premise": "Achan strictly protects the family TV remote, which is still tightly wrapped in yellowed plastic film after ten years. When ten-year-old Appu schemes to finally peel off the plastic to press a soft button for once, he uncovers Achan's ultimate middle-class secret.",
+    "universal_truth": "Every Kerala household keeps TV remotes sealed in plastic covers forever so they stay brand new.",
+    "hook": "On-screen text in bold red Malayalam: '10 വർഷമായി ഈ കവർ തൊട്ടിട്ടില്ല!' showing Achan dramatically polishing a plastic-wrapped remote with his mundu edge like it is an expensive diamond.",
+    "twist": "Appu successfully peels off the dusty outer plastic cover while Achan sleeps, only to discover Achan had already wrapped another layer of fresh cling-wrap underneath!",
+    "characters": [
+      {
+        "name": "Achan (Suresh)",
+        "look": "45-year-old Malayali dad with short graying hair, thin mustache, wearing a faded blue printed lungi and a sleeveless white undershirt."
+      },
+      {
+        "name": "Appu",
+        "look": "10-year-old Malayali boy with curly black hair, large inquisitive eyes, wearing a bright yellow cotton t-shirt and blue shorts."
+      }
+    ],
+    "why_it_works": "The plastic-wrapped TV remote is an iconic 90s/2000s middle-class trope that triggers instant nostalgia and sparks hilarious arguments in the comment section about whose home still does this.",
+    "source_idea": "The TV remote still in its plastic cover after 10 years"
+  },
+  "script": {
+    "hook_text": "10 വർഷമായി ഈ കവർ തൊട്ടിട്ടില്ല!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Achan (Suresh), a 45-year-old Malayali dad with short graying hair, thin mustache, wearing a faded blue printed lungi and a sleeveless white undershirt, lovingly polishing a yellowed plastic-wrapped TV remote control with the edge of his lungi like a precious diamond. Appu, a 10-year-old Malayali boy with curly black hair, large inquisitive eyes, wearing a bright yellow cotton t-shirt, stares in awe. vertical 9:16 composition.",
+        "video_prompt": "Achan gently polishes the plastic cover of the TV remote with his lungi edge, subtle light flickers in room, camera slowly zooms in, no dialogue.",
+        "line_ml": "പത്ത് കൊല്ലമായി വീട്ടിലെ ടിവി റിമോട്ട് ഈ പ്ലാസ്റ്റിക് കവറിലാണ് ഇരിക്കുന്നത്!",
+        "on_screen_text": "10 വർഷമായി ഈ കവർ തൊട്ടിട്ടില്ല!"
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Achan (Suresh), a 45-year-old Malayali dad with short graying hair, thin mustache, wearing a faded blue printed lungi and a sleeveless white undershirt, carefully pressing a button on the yellowed plastic-wrapped remote control while pointing it at an old CRT television set in a cozy Kerala living room. Appu watches curiously. vertical 9:16 composition.",
+        "video_prompt": "Achan carefully presses a button through the crinkly plastic wrap, glowing glow of CRT TV reflects on their faces, no dialogue.",
+        "line_ml": "ബട്ടണിന്റെ മാർദ്ദവം എന്താണെന്ന് അപ്പുവിന് ഇതുവരെ അനുഭവിക്കാൻ പറ്റിയിട്ടില്ല."
+      },
+      {
+        "id": "S3",
+        "purpose": "plan",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Achan (Suresh) sleeping peacefully on a carved wooden sofa with a newspaper over his face. Appu, a 10-year-old Malayali boy with curly black hair, wearing a bright yellow cotton t-shirt, tip-toeing towards the wooden teapoy where the plastic-wrapped TV remote lies. vertical 9:16 composition.",
+        "video_prompt": "Appu slowly sneaks closer on tip-toe while Achan sleeps peacefully on the wooden sofa with gentle breathing motion, no dialogue.",
+        "line_ml": "ഉച്ചയ്ക്ക് അച്ഛൻ ഉറങ്ങിയപ്പോൾ അപ്പു ആ മഹത്തായ ദൗത്യത്തിന് ഇറങ്ങി!"
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, close-up of Appu's hands gently peeling away the edge of the old yellowed plastic film from the TV remote control, Appu's face in background with intense concentration and big eager eyes. vertical 9:16 composition.",
+        "video_prompt": "Hands slowly peeling off the old crinkly plastic film from the remote surface in smooth slow motion, no dialogue.",
+        "line_ml": "ആ പഴയ മഞ്ഞച്ച കവർ അപ്പു വളരെ കഷ്ടപ്പെട്ട് അഴിച്ചെടുത്തു..."
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, extreme close-up of the TV remote, showing another brand new layer of shiny tight cling-wrap underneath the peeled outer layer! Appu, a 10-year-old Malayali boy with curly black hair, looking shocked with wide open eyes. vertical 9:16 composition.",
+        "video_prompt": "Appu pulls off the outer plastic cover only to reveal a second shiny plastic wrap underneath, Appu's mouth opens in comic shock, no dialogue.",
+        "line_ml": "പക്ഷേ അകത്ത് ദാ കിടക്കുന്നു അച്ഛൻ നേരത്തെ തന്നെ ചുറ്റിവെച്ച അടുത്ത പ്ലാസ്റ്റിക് കവർ!",
+        "on_screen_text": "ഡബിൾ ലെയർ സെക്യൂരിറ്റി! 😂"
+      }
+    ],
+    "yt_title": "വീട്ടിലെ ടിവി റിമോട്ടിന്റെ രഹസ്യം! 📺😂",
+    "caption_ml": "നിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ പ്ലാസ്റ്റിക് കവറിലിട്ട റിമോട്ട് ഉണ്ടോ? അച്ഛന്റെ ഈ മാസ്റ്റർ പ്ലാൻ അപ്പു ഒരിക്കലും പ്രതീക്ഷിച്ചില്ല! 😂\n(Generated with AI)",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിലെ റിമോട്ടിനും പ്ലാസ്റ്റിക് കവർ ഉണ്ടോ? കമന്റ് ചെയ്യൂ! 👇",
+    "hashtags": [
+      "#KeralaNostalgia",
+      "#MalayalamComedy",
+      "#MiddleClassMemories",
+      "#NattileKadhakal",
+      "#MalayalamReels"
+    ],
+    "tags": [
+      "malayalam comedy",
+      "kerala nostalgia",
+      "malayalam shorts",
+      "middle class kerala",
+      "malayalam funny reels",
+      "tv remote plastic cover"
+    ],
+    "caption_full": "വീട്ടിലെ ടിവി റിമോട്ടിന്റെ രഹസ്യം! 📺😂\n\nനിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ പ്ലാസ്റ്റിക് കവറിലിട്ട റിമോട്ട് ഉണ്ടോ? അച്ഛന്റെ ഈ മാസ്റ്റർ പ്ലാൻ അപ്പു ഒരിക്കലും പ്രതീക്ഷിച്ചില്ല! 😂\n(Generated with AI)\n\n👉 നിങ്ങളുടെ വീട്ടിലെ റിമോട്ടിനും പ്ലാസ്റ്റിക് കവർ ഉണ്ടോ? കമന്റ് ചെയ്യൂ! 👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#KeralaNostalgia #MalayalamComedy #MiddleClassMemories #NattileKadhakal #MalayalamReels #malayalam #kerala #malayalamcomedy #nattilekadhakal #funny #reels",
+    "yt_description": "നിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ പ്ലാസ്റ്റിക് കവറിലിട്ട റിമോട്ട് ഉണ്ടോ? അച്ഛന്റെ ഈ മാസ്റ്റർ പ്ലാൻ അപ്പു ഒരിക്കലും പ്രതീക്ഷിച്ചില്ല! 😂\n(Generated with AI)\n\nനിങ്ങളുടെ വീട്ടിലെ റിമോട്ടിനും പ്ലാസ്റ്റിക് കവർ ഉണ്ടോ? കമന്റ് ചെയ്യൂ! 👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\n\nAI-generated visuals and narration. Story is fiction.\n\n#KeralaNostalgia #MalayalamComedy #MiddleClassMemories #NattileKadhakal #MalayalamReels #malayalam #kerala #malayalamcomedy #nattilekadhakal #funny #shorts",
+    "yt_full_title": "വീട്ടിലെ ടിവി റിമോട്ടിന്റെ രഹസ്യം! 📺😂 #shorts #malayalam #comedy"
+  },
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 3.62
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 3.15
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 3.93
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 3.256
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 4.0
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
-  "checks": [],
+  "checks": [
+    {
+      "gate": "script",
+      "ok": true,
+      "problems": [],
+      "review": {
+        "approved": true,
+        "problems": [],
+        "hook_strength": 9
+      }
+    }
+  ],
   "blocked": "",
   "log": [
-    "2026-12-08T13:35:24+05:30 created"
+    "2026-12-08T13:35:24+05:30 created",
+    "2026-12-09T10:32:12+05:30 resuming an unfinished plan",
+    "2026-12-09T10:32:18+05:30 stage -> storied",
+    "2026-12-09T10:32:31+05:30 stage -> scripted",
+    "2026-12-09T10:32:37+05:30 stage -> script_ok",
+    "2026-12-09T10:33:20+05:30 stage -> voiced",
+    "2026-12-09T10:33:20+05:30 stage -> awaiting_clips"
   ]
 }

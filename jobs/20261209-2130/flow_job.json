@@ -1,0 +1,49 @@
+{
+  "job_id": "20261209-2130",
+  "flow": {
+    "aspect": "9:16",
+    "image_model": "Nano Banana",
+    "video_model": "Veo 3.1 - Lite",
+    "mode": "Frames",
+    "resolution": "720p",
+    "count": 1
+  },
+  "style": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, vertical 9:16 composition",
+  "scenes": [
+    {
+      "id": "S1",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Rohit, a 19 years old male with mischievous eyes, curly black hair, lean build, proudly strutting into a decorated Kerala wedding hall like a movie hero, wearing a glowing premium cream silk shirt. Guests in traditional attire visible in background. Vertical 9:16 composition.",
+      "video_prompt": "Rohit walks slowly with extreme confidence while flashing a proud smile, camera slowly pans with him, gentle wedding hall ambiance sound, no dialogue.",
+      "needed_seconds": 4.74
+    },
+    {
+      "id": "S2",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Rahul, a 22 years old male with slim build, short combed black hair, expressive face, happily adjusting the collar of the premium cream silk shirt in front of a mirror. In background, Rohit, 19 years old, curly hair, watches him slyly. Vertical 9:16 composition.",
+      "video_prompt": "Rahul adjusts collar admiring himself in mirror, Rohit behind him narrows his eyes plotting something, bedroom room ambiance sound, no dialogue.",
+      "needed_seconds": 5.86
+    },
+    {
+      "id": "S3",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Wedding lunch hall scene. Rohit, 19 years old, mischievous eyes, pretending to slip and spill payasam onto Rahul, 22 years old, who pulls back in shock holding his silk shirt sleeve. Vertical 9:16 composition.",
+      "video_prompt": "Rohit makes a fake clumsy spill motion with a small payasam bowl, Rahul gasps pulling sleeve away, crowded dining hall murmur, no dialogue.",
+      "needed_seconds": 5.2
+    },
+    {
+      "id": "S4",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Wedding photo stage. Rohit, 19 years old, posing grandly in the cream silk shirt. Beside him, Rahul, 22 years old, looking annoyed while wearing a faded oversized red t-shirt. Vertical 9:16 composition.",
+      "video_prompt": "Camera flash effect lights up the scene, Rohit strikes a hero pose, Rahul stands with folded arms looking grumpy, wedding backdrop sound, no dialogue.",
+      "needed_seconds": 5.89
+    },
+    {
+      "id": "S5",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. Amma, 48 years old, warm smile, traditional cotton saree, hair tied in a neat bun with jasmine flowers, opening a 90s photo album showing young Achan wearing the exact same cream silk shirt 25 years ago. Both boys stare in disbelief. Vertical 9:16 composition.",
+      "video_prompt": "Amma proudly opens old photo album and points at the photograph, both boys bend over looking shocked, nostalgic playful background chime, no dialogue.",
+      "needed_seconds": 5.64
+    }
+  ],
+  "rules": [
+    "Generate all images first (free), check characters look consistent, then animate each in Frames mode.",
+    "If a clip is blocked by the safety filter, retry once with gentler wording; if still blocked, download the start image instead (the mixer animates stills with a slow push-in).",
+    "Save files as S1.mp4 ... S5.mp4 (or S3.png for a still) and upload to the media branch under jobs/<id>/clips/."
+  ]
+}
