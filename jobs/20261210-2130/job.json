@@ -1,0 +1,139 @@
+{
+  "job_id": "20261210-2130",
+  "stage": "awaiting_clips",
+  "publish_at": "2026-12-10T21:30:00+05:30",
+  "story": {
+    "title_en": "The Biscuit Tin Secret",
+    "title_ml": "ബിസ്കറ്റ് ടിന്നിലെ രഹസ്യം",
+    "premise": "10-year-old Appu sneaks into the kitchen craving fancy bakery cookies hidden in a shiny tin, only to face the ultimate middle-class trap. When he tries to pass the trick onto Achan, he discovers everyone in the house is already in on the secret.",
+    "universal_truth": "Every middle-class home uses decorative cookie tins exclusively to store sewing threads, buttons, and old needles instead of actual biscuits.",
+    "hook": "Appu excitedly opens a fancy shiny biscuit tin on the kitchen shelf, only to find colourful thread spools and a measuring tape inside. On-screen text: 'ബിസ്കറ്റ് എവിടെ?!' (Where is the biscuit?!)",
+    "twist": "Appu leaves the tin on the table to prank Achan, but Achan casually picks it up, opens it to grab a button for his shirt, and winks at Appu.",
+    "characters": [
+      {
+        "name": "Appu",
+        "look": "10-year-old Malayali boy with messy short black hair, wearing a bright blue striped t-shirt and cotton shorts."
+      },
+      {
+        "name": "Amma",
+        "look": "38-year-old Malayali woman with black hair tied in a loose bun, wearing a yellow floral print cotton nighty."
+      },
+      {
+        "name": "Achan",
+        "look": "42-year-old Malayali man with a thick black moustache, wearing a white sleeveless vest and maroon checked lungi."
+      }
+    ],
+    "why_it_works": "It taps instantly into a universally shared nostalgia of childhood disappointment, turning a relatable household trick into a fast, warm family moment that loops back naturally.",
+    "source_idea": ""
+  },
+  "script": {
+    "hook_text": "ബിസ്കറ്റ് എവിടെ?!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu, a 10-year-old Malayali boy with messy short black hair, wearing a bright blue striped t-shirt and cotton shorts, opens a shiny metal biscuit tin with wide excited eyes, only to reveal colorful thread spools, needles, and a tape measure inside, vertical 9:16 composition.",
+        "video_prompt": "Appu slowly opens the metal lid with excited anticipation, then his face suddenly drops into utter surprise as camera slowly zooms into the sewing items inside the tin, gentle ambient kitchen ambient sound, no dialogue.",
+        "line_ml": "ഫാൻസി ബിസ്കറ്റ് ടിന്ന് തുറന്ന അപ്പു ഞെട്ടി! ഉള്ളിൽ നൂലും സൂചിയും!",
+        "on_screen_text": "ബിസ്കറ്റ് എവിടെ?!"
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Amma, a 38-year-old Malayali woman with black hair tied in a loose bun, wearing a yellow floral print cotton nighty, placing the shiny tin on a top wooden kitchen shelf while Appu watches secretly from the doorway with sparkling eyes, vertical 9:16 composition.",
+        "video_prompt": "Amma puts the metal tin on the high shelf and walks away smiling, while young Appu peeks around the door frame eagerly watching the shelf, warm kitchen ambient sound, no dialogue.",
+        "line_ml": "ഇന്നലെ വിരുന്നുകാർ കൊണ്ടുവന്ന ബിസ്കറ്റ് അമ്മ ഒളിപ്പിച്ചതായിരുന്നു!",
+        "on_screen_text": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "reveal",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu sitting on a wooden bench holding the open tin, picking up a yellow thread spool with a deeply pouting and heartbroken facial expression, vertical 9:16 composition.",
+        "video_prompt": "Appu slowly lifts a thread spool out of the tin and looks at it with disbelief, hanging his head down in exaggerated disappointment, subtle background breeze sound, no dialogue.",
+        "line_ml": "മലയാളി വീടുകളിലെ ഏറ്റവും വലിയ ചതി! ബിസ്കറ്റിന് പകരം തയ്യൽപ്പട്ടിണി!",
+        "on_screen_text": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "plan",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu with a mischievous sly grin, carefully setting the biscuit tin on the dining table right in front of a tea cup to prank his father, vertical 9:16 composition.",
+        "video_prompt": "Appu slides the tin neatly onto the center of the wooden dining table and steps back with a sneaky chuckle and tiptoes away, subtle tick-tock wall clock sound, no dialogue.",
+        "line_ml": "എന്നാൽ ഇത് വെച്ച് അച്ഛനെയൊന്ന് പറ്റിച്ചേക്കാം എന്ന് അപ്പു വിചാരിച്ചു!",
+        "on_screen_text": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Achan, a 42-year-old Malayali man with a thick black moustache, wearing a white sleeveless vest and maroon checked lungi, calmly opens the biscuit tin on the table, casually picks up a shirt button from inside, and winks playfully at a shocked Appu standing nearby, vertical 9:16 composition.",
+        "video_prompt": "Achan comfortably opens the tin without hesitation, pulls out a small button to fix his shirt sleeve, and smiles winking at Appu, subtle fan whirring sound, no dialogue.",
+        "line_ml": "പക്ഷേ അച്ഛൻ അതിൽ നിന്ന് ബട്ടൺ എടുത്തു... എല്ലാവരും ഒരുപോലെ തന്നെ!",
+        "on_screen_text": "വീട്ടിലെ സ്ഥിരം കെണി!"
+      }
+    ],
+    "yt_title": "ബിസ്കറ്റ് ടിന്നിലെ രഹസ്യം 🍪🧵",
+    "caption_ml": "ബിസ്കറ്റ് കൊതിച്ചു ചെന്ന അപ്പുവിന് കിട്ടിയത് എന്താണെന്നല്ലേ? നിങ്ങളുടെ വീട്ടിലും ഇതുപോലത്തെ ടിന്നുകൾ ഉണ്ടോ? AI സാങ്കേതികവിദ്യ ഉപയോഗിച്ച് നിർമ്മിച്ച വിനോദ വീഡിയോ.",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിലെ ബിസ്കറ്റ് ടിന്നിൽ എന്താ ഉള്ളത്? കമന്റ് ചെയ്യൂ! 🍪👇",
+    "hashtags": [
+      "#Nostalgia Malayali comedy reel about biscuit tin turning into sewing kit middle class family moments. Created with AI tool disclosure."
+    ],
+    "tags": [
+      "malayalam comedy",
+      "kerala nostalgia",
+      "90s kids kerala",
+      "middle class truths",
+      "biscuit tin sewing box",
+      "malayalam funny reel",
+      "appu stories",
+      "nattile kadhakal"
+    ],
+    "caption_full": "ബിസ്കറ്റ് ടിന്നിലെ രഹസ്യം 🍪🧵\n\nബിസ്കറ്റ് കൊതിച്ചു ചെന്ന അപ്പുവിന് കിട്ടിയത് എന്താണെന്നല്ലേ? നിങ്ങളുടെ വീട്ടിലും ഇതുപോലത്തെ ടിന്നുകൾ ഉണ്ടോ? AI സാങ്കേതികവിദ്യ ഉപയോഗിച്ച് നിർമ്മിച്ച വിനോദ വീഡിയോ.\n\n👉 നിങ്ങളുടെ വീട്ടിലെ ബിസ്കറ്റ് ടിന്നിൽ എന്താ ഉള്ളത്? കമന്റ് ചെയ്യൂ! 🍪👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#Nostalgia Malayali comedy reel about biscuit tin turning into sewing kit middle class family moments. Created with AI tool disclosure. #malayalam #kerala #malayalamcomedy #nattilekadhakal #funny #reels",
+    "yt_description": "ബിസ്കറ്റ് കൊതിച്ചു ചെന്ന അപ്പുവിന് കിട്ടിയത് എന്താണെന്നല്ലേ? നിങ്ങളുടെ വീട്ടിലും ഇതുപോലത്തെ ടിന്നുകൾ ഉണ്ടോ? AI സാങ്കേതികവിദ്യ ഉപയോഗിച്ച് നിർമ്മിച്ച വിനോദ വീഡിയോ.\n\nനിങ്ങളുടെ വീട്ടിലെ ബിസ്കറ്റ് ടിന്നിൽ എന്താ ഉള്ളത്? കമന്റ് ചെയ്യൂ! 🍪👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\n\nAI-generated visuals and narration. Story is fiction.\n\n#Nostalgia Malayali comedy reel about biscuit tin turning into sewing kit middle class family moments. Created with AI tool disclosure. #malayalam #kerala #malayalamcomedy #nattilekadhakal #funny #shorts",
+    "yt_full_title": "ബിസ്കറ്റ് ടിന്നിലെ രഹസ്യം 🍪🧵 #shorts #malayalam #comedy"
+  },
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 3.756
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 3.27
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 4.877
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 2.91
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 3.772
+    }
+  },
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [
+    {
+      "gate": "script",
+      "ok": true,
+      "problems": [],
+      "review": {
+        "approved": true,
+        "problems": [],
+        "hook_strength": 9
+      }
+    }
+  ],
+  "blocked": "",
+  "log": [
+    "2026-12-10T10:49:50+05:30 created",
+    "2026-12-10T10:50:01+05:30 stage -> storied",
+    "2026-12-10T10:50:12+05:30 stage -> scripted",
+    "2026-12-10T10:50:16+05:30 stage -> script_ok",
+    "2026-12-10T10:50:58+05:30 stage -> voiced",
+    "2026-12-10T10:50:58+05:30 stage -> awaiting_clips"
+  ]
+}

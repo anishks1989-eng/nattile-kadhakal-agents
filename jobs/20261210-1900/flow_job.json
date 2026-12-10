@@ -1,0 +1,49 @@
+{
+  "job_id": "20261210-1900",
+  "flow": {
+    "aspect": "9:16",
+    "image_model": "Nano Banana",
+    "video_model": "Veo 3.1 - Lite",
+    "mode": "Frames",
+    "resolution": "720p",
+    "count": 1
+  },
+  "style": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, vertical 9:16 composition",
+  "scenes": [
+    {
+      "id": "S1",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. S1 hook scene: Dark bedroom at night illuminated by faint blue light. Achan, a 48-year-old Malayali man with thinning black hair, a thick neat moustache, wearing a green checked lungi and white sleeveless banyan, sneaking stealthily like a secret agent pointing a white AC remote at the wall. Vertical 9:16 composition.",
+      "video_prompt": "Achan slowly creeps forward holding the remote up, pressing the button gently, glowing AC unit light, subtle dark ambient room shadows, no dialogue.",
+      "needed_seconds": 5.78
+    },
+    {
+      "id": "S2",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. S2 setup scene: Cozy middle-class bedroom at night. Achan, a 48-year-old Malayali man with thinning black hair, a thick neat moustache, wearing a green checked lungi and white sleeveless banyan, switching on the ceiling fan while nodding in satisfaction. On the bed, Appu, a 10-year-old boy with mischievous messy curly black hair and bright eyes in faded blue cotton pajamas, lies pretending to sleep. Vertical 9:16 composition.",
+      "video_prompt": "Ceiling fan starts spinning fast, Achan smiles contentedly and walks out, Appu peeks with one eye open, no dialogue.",
+      "needed_seconds": 4.85
+    },
+    {
+      "id": "S3",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. S3 plan scene: Dimly lit bedroom at night. Appu, a 10-year-old boy with mischievous messy curly black hair and bright eyes in faded blue cotton pajamas, grinning slyly under his pillow, pointing a phone with an IR blaster towards the AC unit displaying 18°C. Vertical 9:16 composition.",
+      "video_prompt": "Appu winks, clicks his phone screen, blue light flashes on the wall-mounted AC unit, warm cozy ambient room, no dialogue.",
+      "needed_seconds": 5.59
+    },
+    {
+      "id": "S4",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. S4 reveal scene: Bright morning daylight streaming into the bedroom. Achan, a 48-year-old Malayali man with thinning black hair, a thick neat moustache, wearing a green checked lungi and white sleeveless banyan, standing proudly near the doorway rubbing his hands together in extreme delight. Vertical 9:16 composition.",
+      "video_prompt": "Achan stretches his arms happily, enjoying the cool morning air, smiling proudly at his genius savings trick, no dialogue.",
+      "needed_seconds": 6.9
+    },
+    {
+      "id": "S5",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. S5 twist scene: Morning bedroom scene. Achan, a 48-year-old Malayali man with thinning black hair and moustache in lungi and banyan, turns with shocked wide eyes. On the bed, Appu, a 10-year-old boy with messy curly black hair, is buried under three thick blankets shivering, while the AC overhead blares 18°C. Vertical 9:16 composition.",
+      "video_prompt": "Achan looks at the AC, then turns to see Appu shivering violently with teeth chattering under blankets, camera zooms gently, no dialogue.",
+      "needed_seconds": 6.46
+    }
+  ],
+  "rules": [
+    "Generate all images first (free), check characters look consistent, then animate each in Frames mode.",
+    "If a clip is blocked by the safety filter, retry once with gentler wording; if still blocked, download the start image instead (the mixer animates stills with a slow push-in).",
+    "Save files as S1.mp4 ... S5.mp4 (or S3.png for a still) and upload to the media branch under jobs/<id>/clips/."
+  ]
+}

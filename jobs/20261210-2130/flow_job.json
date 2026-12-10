@@ -1,0 +1,49 @@
+{
+  "job_id": "20261210-2130",
+  "flow": {
+    "aspect": "9:16",
+    "image_model": "Nano Banana",
+    "video_model": "Veo 3.1 - Lite",
+    "mode": "Frames",
+    "resolution": "720p",
+    "count": 1
+  },
+  "style": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, vertical 9:16 composition",
+  "scenes": [
+    {
+      "id": "S1",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu, a 10-year-old Malayali boy with messy short black hair, wearing a bright blue striped t-shirt and cotton shorts, opens a shiny metal biscuit tin with wide excited eyes, only to reveal colorful thread spools, needles, and a tape measure inside, vertical 9:16 composition.",
+      "video_prompt": "Appu slowly opens the metal lid with excited anticipation, then his face suddenly drops into utter surprise as camera slowly zooms into the sewing items inside the tin, gentle ambient kitchen ambient sound, no dialogue.",
+      "needed_seconds": 4.46
+    },
+    {
+      "id": "S2",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Amma, a 38-year-old Malayali woman with black hair tied in a loose bun, wearing a yellow floral print cotton nighty, placing the shiny tin on a top wooden kitchen shelf while Appu watches secretly from the doorway with sparkling eyes, vertical 9:16 composition.",
+      "video_prompt": "Amma puts the metal tin on the high shelf and walks away smiling, while young Appu peeks around the door frame eagerly watching the shelf, warm kitchen ambient sound, no dialogue.",
+      "needed_seconds": 3.97
+    },
+    {
+      "id": "S3",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu sitting on a wooden bench holding the open tin, picking up a yellow thread spool with a deeply pouting and heartbroken facial expression, vertical 9:16 composition.",
+      "video_prompt": "Appu slowly lifts a thread spool out of the tin and looks at it with disbelief, hanging his head down in exaggerated disappointment, subtle background breeze sound, no dialogue.",
+      "needed_seconds": 5.58
+    },
+    {
+      "id": "S4",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu with a mischievous sly grin, carefully setting the biscuit tin on the dining table right in front of a tea cup to prank his father, vertical 9:16 composition.",
+      "video_prompt": "Appu slides the tin neatly onto the center of the wooden dining table and steps back with a sneaky chuckle and tiptoes away, subtle tick-tock wall clock sound, no dialogue.",
+      "needed_seconds": 3.61
+    },
+    {
+      "id": "S5",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Achan, a 42-year-old Malayali man with a thick black moustache, wearing a white sleeveless vest and maroon checked lungi, calmly opens the biscuit tin on the table, casually picks up a shirt button from inside, and winks playfully at a shocked Appu standing nearby, vertical 9:16 composition.",
+      "video_prompt": "Achan comfortably opens the tin without hesitation, pulls out a small button to fix his shirt sleeve, and smiles winking at Appu, subtle fan whirring sound, no dialogue.",
+      "needed_seconds": 4.47
+    }
+  ],
+  "rules": [
+    "Generate all images first (free), check characters look consistent, then animate each in Frames mode.",
+    "If a clip is blocked by the safety filter, retry once with gentler wording; if still blocked, download the start image instead (the mixer animates stills with a slow push-in).",
+    "Save files as S1.mp4 ... S5.mp4 (or S3.png for a still) and upload to the media branch under jobs/<id>/clips/."
+  ]
+}

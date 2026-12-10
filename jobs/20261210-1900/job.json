@@ -1,0 +1,137 @@
+{
+  "job_id": "20261210-1900",
+  "stage": "awaiting_clips",
+  "publish_at": "2026-12-10T19:00:00+05:30",
+  "story": {
+    "title_en": "The AC 1-Hour Rule",
+    "title_ml": "എസിയും അച്ഛന്റെ ടൈമറും",
+    "premise": "Achan strictly enforces the middle-class rule of running the bedroom AC for exactly 45 minutes to cool the room before switching to the fan. Mischievous 10-year-old Appu devises a sneaky trick to get full-night air conditioning, leading to a surprise morning reveal.",
+    "universal_truth": "In every middle-class Kerala household, the AC is turned off after 1 hour to save electricity, relying on the ceiling fan to circulate the leftover cold air for the rest of the night.",
+    "hook": "On-screen text: 'രാത്രി 1 മണി: അച്ഛന്റെ എസി ഓഫ് ചെയ്യൽ ദൗത്യം!' showing Achan stealthily creeping across the dark room like a secret agent to click the AC off.",
+    "twist": "Morning comes and Achan proudly brags about how his '45-minute cooling technique' kept the room cold all night, until he turns around and sees Appu shivering under three winter blankets because Appu used a spare phone IR blaster to lock the AC at 18°C all night.",
+    "characters": [
+      {
+        "name": "Achan (Gopalan)",
+        "look": "48-year-old Malayali man with thinning black hair, a thick neat moustache, wearing a green checked lungi and white sleeveless banyan."
+      },
+      {
+        "name": "Appu",
+        "look": "10-year-old boy with mischievous messy curly black hair, bright eyes, wearing faded blue cotton pajamas."
+      }
+    ],
+    "why_it_works": "Every middle-class Malayali instantly recognizes the midnight AC-to-fan transition designed to cut electricity bills, and the kid's clever workaround makes viewers tag their family members in the comments.",
+    "source_idea": ""
+  },
+  "script": {
+    "hook_text": "രാത്രി 1 മണി: അച്ഛന്റെ എസി ദൗത്യം!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. S1 hook scene: Dark bedroom at night illuminated by faint blue light. Achan, a 48-year-old Malayali man with thinning black hair, a thick neat moustache, wearing a green checked lungi and white sleeveless banyan, sneaking stealthily like a secret agent pointing a white AC remote at the wall. Vertical 9:16 composition.",
+        "video_prompt": "Achan slowly creeps forward holding the remote up, pressing the button gently, glowing AC unit light, subtle dark ambient room shadows, no dialogue.",
+        "line_ml": "രാത്രി ഒരു മണി! അച്ഛന്റെ പവിത്രമായ എസി ഓഫ് ചെയ്യൽ ദൗത്യം ആരംഭിക്കുകയാണ്.",
+        "on_screen_text": "രാത്രി 1 മണി: അച്ഛന്റെ എസി ദൗത്യം!"
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. S2 setup scene: Cozy middle-class bedroom at night. Achan, a 48-year-old Malayali man with thinning black hair, a thick neat moustache, wearing a green checked lungi and white sleeveless banyan, switching on the ceiling fan while nodding in satisfaction. On the bed, Appu, a 10-year-old boy with mischievous messy curly black hair and bright eyes in faded blue cotton pajamas, lies pretending to sleep. Vertical 9:16 composition.",
+        "video_prompt": "Ceiling fan starts spinning fast, Achan smiles contentedly and walks out, Appu peeks with one eye open, no dialogue.",
+        "line_ml": "നാൽപ്പത്തഞ്ച് മിനിറ്റ് എസി, ബാക്കി നേരം ഫാൻ! അതാണ് ഈ വീട്ടിലെ കടുപ്പമേറിയ റൂൾ!",
+        "on_screen_text": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "plan",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. S3 plan scene: Dimly lit bedroom at night. Appu, a 10-year-old boy with mischievous messy curly black hair and bright eyes in faded blue cotton pajamas, grinning slyly under his pillow, pointing a phone with an IR blaster towards the AC unit displaying 18°C. Vertical 9:16 composition.",
+        "video_prompt": "Appu winks, clicks his phone screen, blue light flashes on the wall-mounted AC unit, warm cozy ambient room, no dialogue.",
+        "line_ml": "പക്ഷേ അപ്പു വിടുമോ? ഫോണിലെ ഐആർ ബ്ലാസ്റ്റർ വച്ച് എസി വീണ്ടും 18 ഡിഗ്രിയാക്കി!",
+        "on_screen_text": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. S4 reveal scene: Bright morning daylight streaming into the bedroom. Achan, a 48-year-old Malayali man with thinning black hair, a thick neat moustache, wearing a green checked lungi and white sleeveless banyan, standing proudly near the doorway rubbing his hands together in extreme delight. Vertical 9:16 composition.",
+        "video_prompt": "Achan stretches his arms happily, enjoying the cool morning air, smiling proudly at his genius savings trick, no dialogue.",
+        "line_ml": "രാവിലെ അച്ഛൻ സന്തുഷ്ടനായി! 'കണ്ടോടാ, അച്ഛന്റെ ടെക്നിക് കാരണം റൂം ഇപ്പോഴും കട്ട തണുപ്പ്!'",
+        "on_screen_text": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting. S5 twist scene: Morning bedroom scene. Achan, a 48-year-old Malayali man with thinning black hair and moustache in lungi and banyan, turns with shocked wide eyes. On the bed, Appu, a 10-year-old boy with messy curly black hair, is buried under three thick blankets shivering, while the AC overhead blares 18°C. Vertical 9:16 composition.",
+        "video_prompt": "Achan looks at the AC, then turns to see Appu shivering violently with teeth chattering under blankets, camera zooms gently, no dialogue.",
+        "line_ml": "നോക്കുമ്പോൾ മൂന്ന് കമ്പിളി പുതച്ച് അപ്പു വിറയ്ക്കുന്നു! എസി രാത്രി മുഴുവൻ 18-ൽ!",
+        "on_screen_text": "എസി ഇനി ഓഫ് ചെയ്യുമോ? 😂"
+      }
+    ],
+    "yt_title": "അച്ഛന്റെ എസി ടൈമർ തട്ടിപ്പ്! 🥶😂",
+    "caption_ml": "വീട്ടിൽ എസി ഇട്ടാൽ 45 മിനിറ്റിൽ ഓഫ് ചെയ്യുന്ന അച്ഛന്മാരുണ്ടോ? അപ്പുവിൻ്റെ കിടിലൻ സൂത്രം അവസാനം അച്ഛൻ അറിഞ്ഞപ്പോൾ! 🥶\n\n(AI Generated Content)",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിലും ഈ എസി റൂൾ ഉണ്ടോ? എസി ഓഫ് ചെയ്യുന്നതാണോ പ്രശ്നം? പറയൂ! 👇",
+    "hashtags": [
+      "#NattileKadhakal",
+      "#MalayalamComedy",
+      "#KeralaNostalgia",
+      "#MiddleClassMemes",
+      "#ReelsKerala"
+    ],
+    "tags": [
+      "malayalam comedy",
+      "kerala nostalgia",
+      "malayalam shorts",
+      "middle class comedy",
+      "ac rule kerala",
+      "nattile kadhakal"
+    ],
+    "caption_full": "അച്ഛന്റെ എസി ടൈമർ തട്ടിപ്പ്! 🥶😂\n\nവീട്ടിൽ എസി ഇട്ടാൽ 45 മിനിറ്റിൽ ഓഫ് ചെയ്യുന്ന അച്ഛന്മാരുണ്ടോ? അപ്പുവിൻ്റെ കിടിലൻ സൂത്രം അവസാനം അച്ഛൻ അറിഞ്ഞപ്പോൾ! 🥶\n\n(AI Generated Content)\n\n👉 നിങ്ങളുടെ വീട്ടിലും ഈ എസി റൂൾ ഉണ്ടോ? എസി ഓഫ് ചെയ്യുന്നതാണോ പ്രശ്നം? പറയൂ! 👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#NattileKadhakal #MalayalamComedy #KeralaNostalgia #MiddleClassMemes #ReelsKerala #malayalam #kerala #malayalamcomedy #nattilekadhakal #funny #reels",
+    "yt_description": "വീട്ടിൽ എസി ഇട്ടാൽ 45 മിനിറ്റിൽ ഓഫ് ചെയ്യുന്ന അച്ഛന്മാരുണ്ടോ? അപ്പുവിൻ്റെ കിടിലൻ സൂത്രം അവസാനം അച്ഛൻ അറിഞ്ഞപ്പോൾ! 🥶\n\n(AI Generated Content)\n\nനിങ്ങളുടെ വീട്ടിലും ഈ എസി റൂൾ ഉണ്ടോ? എസി ഓഫ് ചെയ്യുന്നതാണോ പ്രശ്നം? പറയൂ! 👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\n\nAI-generated visuals and narration. Story is fiction.\n\n#NattileKadhakal #MalayalamComedy #KeralaNostalgia #MiddleClassMemes #ReelsKerala #malayalam #kerala #malayalamcomedy #nattilekadhakal #funny #shorts",
+    "yt_full_title": "അച്ഛന്റെ എസി ടൈമർ തട്ടിപ്പ്! 🥶😂 #shorts #malayalam #comedy"
+  },
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 5.084
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 4.149
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 4.89
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 6.2
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 5.76
+    }
+  },
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [
+    {
+      "gate": "script",
+      "ok": true,
+      "problems": [],
+      "review": {
+        "approved": true,
+        "problems": [],
+        "hook_strength": 9
+      }
+    }
+  ],
+  "blocked": "",
+  "log": [
+    "2026-12-10T10:48:29+05:30 created",
+    "2026-12-10T10:48:43+05:30 stage -> storied",
+    "2026-12-10T10:48:59+05:30 stage -> scripted",
+    "2026-12-10T10:49:04+05:30 stage -> script_ok",
+    "2026-12-10T10:49:50+05:30 stage -> voiced",
+    "2026-12-10T10:49:50+05:30 stage -> awaiting_clips"
+  ]
+}
