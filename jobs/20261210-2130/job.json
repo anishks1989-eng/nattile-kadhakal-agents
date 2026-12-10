@@ -134,6 +134,7 @@
     "2026-12-10T10:50:12+05:30 stage -> scripted",
     "2026-12-10T10:50:16+05:30 stage -> script_ok",
     "2026-12-10T10:50:58+05:30 stage -> voiced",
-    "2026-12-10T10:50:58+05:30 stage -> awaiting_clips"
+    "2026-12-10T10:50:58+05:30 stage -> awaiting_clips",
+    "2026-12-10T15:42:41+05:30 cloud pictures failed, will retry: Gemini gemini-3-pro-image-preview HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To mo"
   ]
 }
