@@ -125,7 +125,7 @@
       }
     }
   ],
-  "blocked": "",
+  "blocked": "LLMError: Gemini gemini-3-pro-image-preview HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3-pro-image, description: Ge",
   "log": [
     "2026-12-10T10:48:29+05:30 created",
     "2026-12-10T10:48:43+05:30 stage -> storied",
@@ -133,6 +133,7 @@
     "2026-12-10T10:49:04+05:30 stage -> script_ok",
     "2026-12-10T10:49:50+05:30 stage -> voiced",
     "2026-12-10T10:49:50+05:30 stage -> awaiting_clips",
-    "2026-12-10T15:36:39+05:30 cloud pictures failed, will retry: Gemini gemini-3-pro-image-preview HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To mo"
+    "2026-12-10T15:36:39+05:30 cloud pictures failed, will retry: Gemini gemini-3-pro-image-preview HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To mo",
+    "2026-12-10T20:48:19+05:30 BLOCKED: LLMError: Gemini gemini-3-pro-image-preview HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3-pro-image, description: Ge"
   ]
 }
