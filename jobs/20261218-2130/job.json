@@ -24,7 +24,8 @@
         "lower": "#7f8c8d"
       }
     },
-    "version": 2
+    "version": 2,
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "എണ്ണ തലയൻ ഗ്രൗണ്ടിലെ ഹീറോ!",
@@ -486,43 +487,43 @@
   "voice": {
     "S1": {
       "file": "vo/S1.wav",
-      "duration": 7.52
+      "duration": 7.576
     },
     "S2": {
       "file": "vo/S2.wav",
-      "duration": 3.63
+      "duration": 6.585
     },
     "S3": {
       "file": "vo/S3.wav",
-      "duration": 12.668
+      "duration": 9.94
     },
     "S4": {
       "file": "vo/S4.wav",
-      "duration": 4.895
+      "duration": 6.1
     },
     "S5": {
       "file": "vo/S5.wav",
-      "duration": 6.765
+      "duration": 6.727
     },
     "S6": {
       "file": "vo/S6.wav",
-      "duration": 6.407
+      "duration": 7.683
     },
     "S7": {
       "file": "vo/S7.wav",
-      "duration": 2.361
+      "duration": 7.44
     },
     "S8": {
       "file": "vo/S8.wav",
-      "duration": 4.768
+      "duration": 6.61
     },
     "S9": {
       "file": "vo/S9.wav",
-      "duration": 6.847
+      "duration": 4.99
     },
     "S10": {
       "file": "vo/S10.wav",
-      "duration": 8.745
+      "duration": 3.756
     }
   },
   "clips": [],
@@ -534,6 +535,7 @@
     "2026-12-18T21:30 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:30:50+05:30 stage -> voiced",
     "rewritten as a 10-beat comic cartoon (v2)",
-    "2026-12-11T14:54:19+05:30 stage -> voiced"
+    "2026-12-11T14:54:19+05:30 stage -> voiced",
+    "2026-12-11T15:26:03+05:30 narration re-cut at line starts ['0.0', '8.0', '14.7', '24.6', '30.7', '37.8', '45.4', '53.0', '60.0', '64.9']"
   ]
 }
