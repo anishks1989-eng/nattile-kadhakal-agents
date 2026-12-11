@@ -1147,7 +1147,7 @@ def sfx_sound(name: str) -> np.ndarray:
             out[j:j + len(t)] += (np.sin(2 * np.pi * f0 * t) + 0.3 * np.sin(4 * np.pi * f0 * t)) * np.exp(-t * 4) * 0.3
         return out
     if name == "sad_trombone":
-        out = np.zeros(int(2.2 * SR))
+        out = np.zeros(int(2.6 * SR))
         for k, f0 in enumerate((392, 370, 349, 330)):
             t = _t(0.6 if k < 3 else 1.0); j = int(k * 0.45 * SR)
             f = f0 * (1 + 0.01 * np.sin(2 * np.pi * 6 * t)) if k == 3 else np.full(len(t), f0)
@@ -1262,7 +1262,7 @@ def render(job: Job, out: Path | None = None, preview_every: int = 0) -> Path:
     out = out or job.path("final.mp4")
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "-", "-i", str(wav), "-map", "0:v", "-map", "1:a",
-           "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", "1100k", "-bufsize", "2200k", "-pix_fmt", "yuv420p",
            "-af", "loudnorm=I=-14:TP=-1.5", "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
            "-t", f"{total:.2f}", "-movflags", "+faststart", str(out)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
