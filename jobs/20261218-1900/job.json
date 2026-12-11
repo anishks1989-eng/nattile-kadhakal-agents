@@ -669,6 +669,7 @@
     "2026-12-18T19:00 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:29:44+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
     "rewritten as a 10-beat comic cartoon (v2)",
-    "2026-12-11T14:49:55+05:30 stage -> voiced"
+    "2026-12-11T14:49:55+05:30 stage -> voiced",
+    "2026-12-11T15:25:45+05:30 align failed, will retry: could not convert string to float: 'N/A'"
   ]
 }
