@@ -24,7 +24,8 @@
         "lower": "saree"
       }
     },
-    "version": 2
+    "version": 2,
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "കൊതുക് ബാറ്റ് ചാമ്പ്യന്റെ രാത്രി!",
@@ -494,39 +495,39 @@
   "voice": {
     "S1": {
       "file": "vo/S1.wav",
-      "duration": 7.837
+      "duration": 8.56
     },
     "S2": {
       "file": "vo/S2.wav",
-      "duration": 8.268
+      "duration": 8.59
     },
     "S3": {
       "file": "vo/S3.wav",
-      "duration": 6.715
+      "duration": 7.39
     },
     "S4": {
       "file": "vo/S4.wav",
-      "duration": 10.264
+      "duration": 9.894
     },
     "S5": {
       "file": "vo/S5.wav",
-      "duration": 2.672
+      "duration": 3.566
     },
     "S6": {
       "file": "vo/S6.wav",
-      "duration": 9.469
+      "duration": 9.025
     },
     "S7": {
       "file": "vo/S7.wav",
-      "duration": 3.511
+      "duration": 4.225
     },
     "S8": {
       "file": "vo/S8.wav",
-      "duration": 8.187
+      "duration": 8.4
     },
     "S9": {
       "file": "vo/S9.wav",
-      "duration": 14.851
+      "duration": 14.824
     },
     "S10": {
       "file": "vo/S10.wav",
@@ -541,6 +542,7 @@
   "log": [
     "2026-12-19T21:30 cartoon job written by hand (old zero-credit format)",
     "rewritten as a 10-beat comic cartoon (v2)",
-    "2026-12-11T15:03:11+05:30 stage -> voiced"
+    "2026-12-11T15:03:11+05:30 stage -> voiced",
+    "2026-12-11T15:26:17+05:30 narration re-cut at line starts ['0.0', '8.8', '17.3', '25.0', '35.0', '38.7', '48.0', '52.3', '60.7', '75.9']"
   ]
 }
