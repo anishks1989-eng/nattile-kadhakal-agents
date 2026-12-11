@@ -1,6 +1,6 @@
 {
   "job_id": "20261211-2130",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-11T21:30:00+05:30",
   "story": {
     "title_en": "The Master Carry Bag",
@@ -568,7 +568,48 @@
     "yt_description": "ഓരോ മലയാളി വീട്ടിലും കാണും വാതിലിനു പിന്നിൽ ഇതുപോലൊരു മാസ്റ്റർ കവർ ബാഗ്! അപ്പുവിന് പറ്റിയ അമളി കാണൂ. (Note: AI generated video)\n\nനിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ പ്ലാസ്റ്റിക് കവറുകൾ സൂക്ഷിക്കുന്ന മാസ്റ്റർ ബാഗ് ഉണ്ടോ? Comment ചെയ്യൂ! 👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\n\nAI-generated visuals and narration. Story is fiction.\n\n#NattileKadhakal #MalayalamNostalgia #KeralaComedy #MiddleClassMemories #MalayalamReels #malayalam #kerala #malayalamcomedy #nattilekadhakal #funny #shorts",
     "yt_full_title": "അമ്മയുടെ മാസ്റ്റർ കവർ ബാഗ് രഹസ്യം! 🛍️😂 #shorts #malayalam #comedy"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 4.45
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 5.345
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 5.479
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 6.371
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 4.628
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 5.45
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 3.189
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 4.161
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 5.232
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 6.505
+    }
+  },
   "clips": [],
   "final": "final.mp4",
   "published": {},
@@ -628,6 +669,7 @@
     "2026-12-11T10:45:02+05:30 stage -> awaiting_clips",
     "2026-12-11T13:05:00+05:30 re-made as a zero-credit cartoon; posted from the Mac in Chrome",
     "rewritten as a 10-beat comic cartoon (v2)",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T14:11:12+05:30 stage -> voiced"
   ]
 }

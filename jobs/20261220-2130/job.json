@@ -1,6 +1,6 @@
 {
   "job_id": "20261220-2130",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-20T21:30:00+05:30",
   "story": {
     "format": "cartoon",
@@ -521,7 +521,48 @@
     "caption_full": "അപ്പൂപ്പന്റെ റേഡിയോ മാച്ച് 📻 Grandpa's Radio Match\n\nഅപ്പൂപ്പന്റെ റേഡിയോ മാച്ച്… ഉമ്മറം മുഴുവൻ ആൾക്കൂട്ടം! പക്ഷേ ലാസ്റ്റ് ട്വിസ്റ്റ്! 📻😂\n\n👉 റേഡിയോയിൽ ക്രിക്കറ്റ് കമന്ററി കേട്ടിരുന്ന ഓർമ്മയുണ്ടോ? 📻👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#cricket #radio #nostalgia #malayalam #malayalamcomedy #malayalamcartoon #kerala #nattilekadhakal #reels",
     "yt_description": "അപ്പൂപ്പന്റെ റേഡിയോ മാച്ച്… ഉമ്മറം മുഴുവൻ ആൾക്കൂട്ടം! പക്ഷേ ലാസ്റ്റ് ട്വിസ്റ്റ്! 📻😂\n\nGrandpa follows the cricket on his radio, shouting at every ball; the whole street gathers, and in the end the commentator says it was a replay of yesterday's match.\n\n👉 റേഡിയോയിൽ ക്രിക്കറ്റ് കമന്ററി കേട്ടിരുന്ന ഓർമ്മയുണ്ടോ? 📻👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#cricket #radio #nostalgia #malayalam #malayalamcomedy #malayalamcartoon #kerala #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 4.595
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 7.013
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 0.85
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 2.073
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 8.793
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 4.604
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 15.155
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 1.915
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 3.77
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 5.217
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -529,6 +570,7 @@
   "blocked": "",
   "log": [
     "2026-12-20T21:30 cartoon job written by hand (old zero-credit format)",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T15:08:23+05:30 stage -> voiced"
   ]
 }

@@ -1,6 +1,6 @@
 {
   "job_id": "20261217-2130",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-17T21:30:00+05:30",
   "story": {
     "format": "cartoon",
@@ -473,7 +473,48 @@
     "caption_full": "കാസറ്റ് റീവൈൻഡ് 📼 Be Kind, Rewind\n\nകാസറ്റ് റീവൈൻഡ് ചെയ്യാതെ കൊടുത്താൽ ഫൈൻ… പക്ഷേ കടക്കാരന്റെ കാസറ്റോ? 📼😂\n\n👉 നിങ്ങൾ അവസാനം വാടകയ്ക്ക് എടുത്ത കാസറ്റ് ഏത് സിനിമയായിരുന്നു? 📼👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#videocassette #90skids #nostalgia #malayalam #malayalamcomedy #malayalamcartoon #kerala #nattilekadhakal #reels",
     "yt_description": "കാസറ്റ് റീവൈൻഡ് ചെയ്യാതെ കൊടുത്താൽ ഫൈൻ… പക്ഷേ കടക്കാരന്റെ കാസറ്റോ? 📼😂\n\nAppu returns a rented video cassette without rewinding; the shop owner lectures him, then plays his own tape, which is also not rewound.\n\n👉 നിങ്ങൾ അവസാനം വാടകയ്ക്ക് എടുത്ത കാസറ്റ് ഏത് സിനിമയായിരുന്നു? 📼👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#videocassette #90skids #nostalgia #malayalam #malayalamcomedy #malayalamcartoon #kerala #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 4.82
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 1.241
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 6.308
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 4.279
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 9.287
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 3.87
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 4.895
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 4.899
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 4.78
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 6.877
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -482,6 +523,7 @@
   "log": [
     "2026-12-17T21:30 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:27:43+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T14:45:27+05:30 stage -> voiced"
   ]
 }

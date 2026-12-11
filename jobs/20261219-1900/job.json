@@ -1,6 +1,6 @@
 {
   "job_id": "20261219-1900",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-19T19:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -479,7 +479,48 @@
     "caption_full": "പത്രം വായിക്കുന്ന അയൽക്കാരൻ 📰 The Newspaper Neighbour\n\nപത്രം നമ്മുടേത്, ആദ്യ വായന അയൽക്കാരന്റേത്… അച്ഛന്റെ പ്രതികാരം! 📰😂\n\n👉 നിങ്ങളുടെ വീട്ടിലെ പത്രം ആദ്യം വായിക്കുന്നത് ആരാ? 📰👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#newspaper #neighbours #keralalife #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "പത്രം നമ്മുടേത്, ആദ്യ വായന അയൽക്കാരന്റേത്… അച്ഛന്റെ പ്രതികാരം! 📰😂\n\nEvery morning the neighbour borrows Achan's newspaper before Achan reads it; Achan finally cancels the paper, and next day finds the neighbour also cancelled his.\n\n👉 നിങ്ങളുടെ വീട്ടിലെ പത്രം ആദ്യം വായിക്കുന്നത് ആരാ? 📰👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#newspaper #neighbours #keralalife #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 25.88
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 6.17
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 5.972
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 6.27
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 1.66
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 1.5
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 2.7
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 2.01
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 5.67
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 9.015
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -488,6 +529,7 @@
   "log": [
     "2026-12-19T19:00 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:31:31+05:30 stage -> voiced",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T14:58:44+05:30 stage -> voiced"
   ]
 }

@@ -1,6 +1,6 @@
 {
   "job_id": "20261213-2130",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-13T21:30:00+05:30",
   "story": {
     "format": "cartoon",
@@ -511,7 +511,48 @@
     "caption_full": "രാത്രി പതിനൊന്നിന്റെ ഫോൺ ☎️ The 11 PM Phone Call\n\nഗൾഫിലേക്ക് വിളിക്കാൻ രാത്രി പതിനൊന്ന് വരെ കാത്തിരുന്ന ആ കാലം! ☎️😂\n\n👉 നിങ്ങളുടെ വീട്ടിലെ ആദ്യത്തെ ലാൻഡ്‌ലൈൻ നമ്പർ ഓർമ്മയുണ്ടോ? ☎️👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#landline #gulfmalayali #nostalgia #malayalam #malayalamcomedy #malayalamcartoon #kerala #nattilekadhakal #reels",
     "yt_description": "ഗൾഫിലേക്ക് വിളിക്കാൻ രാത്രി പതിനൊന്ന് വരെ കാത്തിരുന്ന ആ കാലം! ☎️😂\n\nThe family waits for the cheap night rate to call the Gulf uncle; at 10:59 the phone rings and it is the uncle calling them.\n\n👉 നിങ്ങളുടെ വീട്ടിലെ ആദ്യത്തെ ലാൻഡ്‌ലൈൻ നമ്പർ ഓർമ്മയുണ്ടോ? ☎️👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#landline #gulfmalayali #nostalgia #malayalam #malayalamcomedy #malayalamcartoon #kerala #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 5.906
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 6.123
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 5.958
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 8.392
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 2.438
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 1.536
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 7.243
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 5.281
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 1.689
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 12.279
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -521,6 +562,7 @@
     "2026-12-13T21:30 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:11:39+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
     "2026-12-11T13:50:59+05:30 stage -> voiced",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T14:22:07+05:30 stage -> voiced"
   ]
 }

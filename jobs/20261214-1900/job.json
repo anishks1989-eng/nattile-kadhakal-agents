@@ -1,6 +1,6 @@
 {
   "job_id": "20261214-1900",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-14T19:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -530,7 +530,48 @@
     "caption_full": "ഗൾഫ് പെട്ടി 🧳 The Gulf Bag\n\nഗൾഫ് പെട്ടി തുറക്കുമ്പോൾ ഉള്ള ആ ടെൻഷൻ… അപ്പുവിന് കിട്ടിയത്? 🧳😂\n\n👉 ഗൾഫിൽ നിന്ന് നിങ്ങൾക്ക് കിട്ടിയ ആദ്യ സമ്മാനം എന്തായിരുന്നു? 🧳👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#gulfmalayali #gulfbag #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "ഗൾഫ് പെട്ടി തുറക്കുമ്പോൾ ഉള്ള ആ ടെൻഷൻ… അപ്പുവിന് കിട്ടിയത്? 🧳😂\n\nMaaman returns from the Gulf; everyone waits for the big suitcase to open. Appu dreams of a video game and gets a pen.\n\n👉 ഗൾഫിൽ നിന്ന് നിങ്ങൾക്ക് കിട്ടിയ ആദ്യ സമ്മാനം എന്തായിരുന്നു? 🧳👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#gulfmalayali #gulfbag #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 3.079
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 0.701
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 1.975
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 25.473
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 4.21
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 1.833
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 0.908
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 1.748
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 4.889
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 9.877
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -539,6 +580,7 @@
   "log": [
     "2026-12-14T19:00 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:13:40+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T14:26:16+05:30 stage -> voiced"
   ]
 }

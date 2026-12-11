@@ -1,6 +1,6 @@
 {
   "job_id": "20261215-2130",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-15T21:30:00+05:30",
   "story": {
     "format": "cartoon",
@@ -509,7 +509,48 @@
     "caption_full": "മോട്ടോർ സ്വിച്ച് 💧 The Motor Switch\n\nമോട്ടോർ ഓൺ ആക്കിയാൽ പിന്നെ ടാങ്ക് കാവൽ… ഓരോ വീട്ടിലും ഒരു അപ്പു ഉണ്ട്! 💧😂\n\n👉 നിങ്ങളുടെ വീട്ടിലെ മോട്ടോർ ഡ്യൂട്ടി ആരുടേതായിരുന്നു? 💧👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#watertank #keralahome #middleclass #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "മോട്ടോർ ഓൺ ആക്കിയാൽ പിന്നെ ടാങ്ക് കാവൽ… ഓരോ വീട്ടിലും ഒരു അപ്പു ഉണ്ട്! 💧😂\n\nAchan switches on the water motor and posts Appu at the tank tap to shout when it overflows; the whole street ends up shouting.\n\n👉 നിങ്ങളുടെ വീട്ടിലെ മോട്ടോർ ഡ്യൂട്ടി ആരുടേതായിരുന്നു? 💧👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#watertank #keralahome #middleclass #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 7.44
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 23.41
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 2.91
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 6.77
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 6.698
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 3.61
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 2.586
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 0.927
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 6.367
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 7.345
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -518,6 +559,7 @@
   "log": [
     "2026-12-15T21:30 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:19:41+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T14:39:15+05:30 stage -> voiced"
   ]
 }

@@ -1,6 +1,6 @@
 {
   "job_id": "20261216-2130",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-16T21:30:00+05:30",
   "story": {
     "format": "cartoon",
@@ -516,7 +516,48 @@
     "caption_full": "ട്യൂഷൻ മാഷ് അമ്പയർ 🏏 The Tuition Umpire\n\nട്യൂഷൻ കട്ട് ചെയ്ത് ഫൈനൽ മാച്ച്… പക്ഷേ അമ്പയർ ആരാണെന്ന് നോക്ക്! 🏏😂\n\n👉 ട്യൂഷൻ കട്ട് ചെയ്ത് നിങ്ങൾ എവിടെ പോയിട്ടുണ്ട്? 😂🏏👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#cricket #tuition #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "ട്യൂഷൻ കട്ട് ചെയ്ത് ഫൈനൽ മാച്ച്… പക്ഷേ അമ്പയർ ആരാണെന്ന് നോക്ക്! 🏏😂\n\nAppu bunks tuition for a Sunday match; the guest umpire walks in and it is the tuition master.\n\n👉 ട്യൂഷൻ കട്ട് ചെയ്ത് നിങ്ങൾ എവിടെ പോയിട്ടുണ്ട്? 😂🏏👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#cricket #tuition #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 14.095
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 9.508
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 3.67
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 5.675
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 1.229
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 2.205
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 0.616
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 4.498
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 7.221
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 5.172
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -525,6 +566,7 @@
   "log": [
     "2026-12-16T21:30 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:23:42+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T14:40:49+05:30 stage -> voiced"
   ]
 }

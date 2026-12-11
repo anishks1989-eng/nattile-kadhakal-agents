@@ -1,6 +1,6 @@
 {
   "job_id": "20261212-1900",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-12T19:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -552,7 +552,48 @@
     "caption_full": "അവധിക്കാല ഹോംവർക്ക് 📚 Holiday Homework\n\nവെക്കേഷന്റെ അവസാന രാത്രി… വീട് മുഴുവൻ ഹോംവർക്ക് ഫാക്ടറി! പക്ഷേ ടീച്ചർ കണ്ടുപിടിച്ചത്? 😂\n\n👉 നിങ്ങളുടെ ഹോംവർക്ക് ആരാണ് എഴുതി തന്നിരുന്നത്? സത്യം പറ 😂👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#schoolmemories #90skids #homework #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "വെക്കേഷന്റെ അവസാന രാത്രി… വീട് മുഴുവൻ ഹോംവർക്ക് ഫാക്ടറി! പക്ഷേ ടീച്ചർ കണ്ടുപിടിച്ചത്? 😂\n\nOn the last night of the vacation the whole family finishes Appu's holiday homework; the teacher praises the handwriting, which is Achan's.\n\n👉 നിങ്ങളുടെ ഹോംവർക്ക് ആരാണ് എഴുതി തന്നിരുന്നത്? സത്യം പറ 😂👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#schoolmemories #90skids #homework #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 7.094
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 7.791
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 7.625
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 7.387
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 4.498
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 6.165
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 5.435
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 1.327
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 4.743
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 12.171
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -561,6 +602,7 @@
   "log": [
     "2026-12-12T19:00 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:03:17+05:30 stage -> voiced",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T14:13:22+05:30 stage -> voiced"
   ]
 }

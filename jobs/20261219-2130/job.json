@@ -1,6 +1,6 @@
 {
   "job_id": "20261219-2130",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-19T21:30:00+05:30",
   "story": {
     "format": "cartoon",
@@ -491,7 +491,48 @@
     "caption_full": "കൊതുക് ബാറ്റ് ചാമ്പ്യൻ 🦟 Mosquito Bat Champion\n\nകൊതുക് ബാറ്റുമായി അച്ഛന്റെ യുദ്ധം… പക്ഷേ ജയിച്ചത് കൊതുകുകൾ! 🦟😂\n\n👉 നിങ്ങളുടെ വീട്ടിലെ കൊതുക് ബാറ്റ് ചാമ്പ്യൻ ആരാ? 🦟👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#mosquito #achan #keralahome #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "കൊതുക് ബാറ്റുമായി അച്ഛന്റെ യുദ്ധം… പക്ഷേ ജയിച്ചത് കൊതുകുകൾ! 🦟😂\n\nAchan buys an electric mosquito bat and practises like a tennis star all evening; at night the mosquitoes bite only him while everyone else sleeps under the net.\n\n👉 നിങ്ങളുടെ വീട്ടിലെ കൊതുക് ബാറ്റ് ചാമ്പ്യൻ ആരാ? 🦟👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#mosquito #achan #keralahome #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 7.78
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 8.16
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 6.61
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 10.16
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 2.57
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 3.69
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 5.22
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 3.41
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 22.93
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 3.47
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -499,6 +540,7 @@
   "blocked": "",
   "log": [
     "2026-12-19T21:30 cartoon job written by hand (old zero-credit format)",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T15:03:11+05:30 stage -> voiced"
   ]
 }

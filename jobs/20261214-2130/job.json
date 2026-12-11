@@ -1,6 +1,6 @@
 {
   "job_id": "20261214-2130",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-14T21:30:00+05:30",
   "story": {
     "format": "cartoon",
@@ -535,7 +535,48 @@
     "caption_full": "തൂവാല ബുക്കിംഗ് 🚌 The Kerchief Booking\n\nജനലിലൂടെ തൂവാല ഇട്ട് സീറ്റ് ബുക്കിംഗ്… ഇത് ഇപ്പോഴും നടക്കുന്നുണ്ടോ? 🚌😂\n\n👉 ബസിൽ സീറ്റ് പിടിക്കാൻ നിങ്ങൾ എന്താ ഇട്ടിരുന്നത്? തൂവാലയോ ബാഗോ? 🚌👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#ksrtc #busjourney #keralalife #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "ജനലിലൂടെ തൂവാല ഇട്ട് സീറ്റ് ബുക്കിംഗ്… ഇത് ഇപ്പോഴും നടക്കുന്നുണ്ടോ? 🚌😂\n\nAchan reserves a bus seat by throwing his kerchief through the window; inside, three kerchiefs are already on the same seat.\n\n👉 ബസിൽ സീറ്റ് പിടിക്കാൻ നിങ്ങൾ എന്താ ഇട്ടിരുന്നത്? തൂവാലയോ ബാഗോ? 🚌👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#ksrtc #busjourney #keralalife #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 5.764
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 2.589
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 11.746
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 4.721
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 4.897
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 4.726
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 4.183
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 4.821
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 4.857
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 2.056
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -544,6 +585,7 @@
   "log": [
     "2026-12-14T21:30 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:15:40+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T14:30:25+05:30 stage -> voiced"
   ]
 }

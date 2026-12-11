@@ -1,6 +1,6 @@
 {
   "job_id": "20261220-1900",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-20T19:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -473,7 +473,48 @@
     "caption_full": "ജാം കുപ്പിയിലെ രഹസ്യം 🫙 The Jam Bottle Secret\n\nജാം കുപ്പി കണ്ടാൽ ജാം ആണെന്ന് വിചാരിക്കരുത്… മലയാളി വീട്ടിലെ ഏറ്റവും വലിയ ചതി! 🫙😂\n\n👉 നിങ്ങളുടെ വീട്ടിലെ ജാം കുപ്പിയിൽ ഇപ്പോൾ എന്താണ്? 🫙👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#pickle #keralakitchen #middleclass #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "ജാം കുപ്പി കണ്ടാൽ ജാം ആണെന്ന് വിചാരിക്കരുത്… മലയാളി വീട്ടിലെ ഏറ്റവും വലിയ ചതി! 🫙😂\n\nAppu finds a jam bottle in the kitchen and plans a secret feast; it holds Amma's homemade pickle, which is even better.\n\n👉 നിങ്ങളുടെ വീട്ടിലെ ജാം കുപ്പിയിൽ ഇപ്പോൾ എന്താണ്? 🫙👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#pickle #keralakitchen #middleclass #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 8.47
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 7.27
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 6.86
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 6.935
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 6.763
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 7.336
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 6.468
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 4.936
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 7.046
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 5.692
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -481,6 +522,7 @@
   "blocked": "",
   "log": [
     "2026-12-20T19:00 cartoon job written by hand (old zero-credit format)",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T15:07:44+05:30 stage -> voiced"
   ]
 }

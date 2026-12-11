@@ -1,6 +1,6 @@
 {
   "job_id": "20261215-1900",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-15T19:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -486,7 +486,48 @@
     "caption_full": "മാർക്ക് എത്രയാ? 📝 The Marks Question\n\nകല്യാണവീട്ടിലെ ആ ഫേമസ് ചോദ്യം… ഇത്തവണ അപ്പു തിരിച്ചു ചോദിച്ചു! 📝😂\n\n👉 കല്യാണവീട്ടിൽ നിങ്ങളോട് ഏറ്റവും കൂടുതൽ ചോദിച്ച ചോദ്യം ഏതാ? 😂👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#relatives #keralawedding #exammarks #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "കല്യാണവീട്ടിലെ ആ ഫേമസ് ചോദ്യം… ഇത്തവണ അപ്പു തിരിച്ചു ചോദിച്ചു! 📝😂\n\nAt a wedding every relative asks Appu his marks; he finally asks the loudest uncle about his own son's marks and the uncle disappears.\n\n👉 കല്യാണവീട്ടിൽ നിങ്ങളോട് ഏറ്റവും കൂടുതൽ ചോദിച്ച ചോദ്യം ഏതാ? 😂👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#relatives #keralawedding #exammarks #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 12.85
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 10.09
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 13.75
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 6.35
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 4.76
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 1.68
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 3.836
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 2.65
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 9.111
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 3.58
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -495,6 +536,7 @@
   "log": [
     "2026-12-15T19:00 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:17:41+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T14:34:49+05:30 stage -> voiced"
   ]
 }

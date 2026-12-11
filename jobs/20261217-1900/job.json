@@ -1,6 +1,6 @@
 {
   "job_id": "20261217-1900",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-17T19:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -487,7 +487,48 @@
     "caption_full": "സ്റ്റീൽ ഗ്ലാസിലെ പേര് 🥛 Name on the Steel Glass\n\nഓരോ സ്റ്റീൽ ഗ്ലാസിലും പേര് കൊത്തുന്നത് എന്തിനാണെന്ന് ഇപ്പോൾ മനസ്സിലായി! 🥛😂\n\n👉 നിങ്ങളുടെ വീട്ടിലെ സ്റ്റീൽ പാത്രത്തിൽ ആരുടെ പേരാ കൊത്തിയിരിക്കുന്നത്? 🥛👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#steelvessels #keralahome #middleclass #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "ഓരോ സ്റ്റീൽ ഗ്ലാസിലും പേര് കൊത്തുന്നത് എന്തിനാണെന്ന് ഇപ്പോൾ മനസ്സിലായി! 🥛😂\n\nAmma engraves names on every steel vessel so none goes missing at functions; at a neighbour's function they are served in Amma's own glasses.\n\n👉 നിങ്ങളുടെ വീട്ടിലെ സ്റ്റീൽ പാത്രത്തിൽ ആരുടെ പേരാ കൊത്തിയിരിക്കുന്നത്? 🥛👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#steelvessels #keralahome #middleclass #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 2.7
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 4.73
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 4.82
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 2.67
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 6.12
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 7.03
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 18.24
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 7.24
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 6.87
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 7.18
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -496,6 +537,7 @@
   "log": [
     "2026-12-17T19:00 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:25:43+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T14:45:13+05:30 stage -> voiced"
   ]
 }

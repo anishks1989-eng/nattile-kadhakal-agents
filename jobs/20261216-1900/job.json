@@ -1,6 +1,6 @@
 {
   "job_id": "20261216-1900",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-16T19:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -504,7 +504,48 @@
     "caption_full": "ഗ്യാസ് കുറ്റി കുലുക്കൽ 🔥 The Gas Cylinder Shake\n\nഗ്യാസ് തീർന്നാൽ അച്ഛന്റെ സ്പെഷ്യൽ ടെക്നിക്… ചെരിക്കൽ, കുലുക്കൽ! 🔥😂\n\n👉 നിങ്ങളുടെ വീട്ടിലും ഗ്യാസ് കുറ്റി കുലുക്കാറുണ്ടോ? സത്യം പറ 😂👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#gascylinder #keralakitchen #middleclass #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "ഗ്യാസ് തീർന്നാൽ അച്ഛന്റെ സ്പെഷ്യൽ ടെക്നിക്… ചെരിക്കൽ, കുലുക്കൽ! 🔥😂\n\nThe gas runs out mid-cooking; Achan tilts and shakes the cylinder for one more week of cooking, a family tradition.\n\n👉 നിങ്ങളുടെ വീട്ടിലും ഗ്യാസ് കുറ്റി കുലുക്കാറുണ്ടോ? സത്യം പറ 😂👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#gascylinder #keralakitchen #middleclass #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 5.105
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 2.964
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 3.946
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 3.924
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 3.752
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 5.688
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 2.496
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 6.89
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 5.537
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 4.375
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -513,6 +554,7 @@
   "log": [
     "2026-12-16T19:00 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:21:42+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
-    "rewritten as a 10-beat comic cartoon (v2)"
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "2026-12-11T14:40:26+05:30 stage -> voiced"
   ]
 }
