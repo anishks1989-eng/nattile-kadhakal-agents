@@ -29,7 +29,8 @@
         "lower": "saree"
       }
     },
-    "version": 2
+    "version": 2,
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "ടീച്ചർ കയ്യക്ഷരം തിരിച്ചറിഞ്ഞു!",
@@ -555,43 +556,43 @@
   "voice": {
     "S1": {
       "file": "vo/S1.wav",
-      "duration": 3.748
+      "duration": 6.833
     },
     "S2": {
       "file": "vo/S2.wav",
-      "duration": 14.11
+      "duration": 7.791
     },
     "S3": {
       "file": "vo/S3.wav",
-      "duration": 1.214
+      "duration": 7.217
     },
     "S4": {
       "file": "vo/S4.wav",
-      "duration": 6.695
+      "duration": 7.319
     },
     "S5": {
       "file": "vo/S5.wav",
-      "duration": 4.501
+      "duration": 4.386
     },
     "S6": {
       "file": "vo/S6.wav",
-      "duration": 5.679
+      "duration": 6.47
     },
     "S7": {
       "file": "vo/S7.wav",
-      "duration": 5.835
+      "duration": 5.007
     },
     "S8": {
       "file": "vo/S8.wav",
-      "duration": 6.675
+      "duration": 6.293
     },
     "S9": {
       "file": "vo/S9.wav",
-      "duration": 4.166
+      "duration": 4.558
     },
     "S10": {
       "file": "vo/S10.wav",
-      "duration": 9.962
+      "duration": 6.817
     }
   },
   "clips": [],
@@ -603,6 +604,7 @@
     "2026-12-12T19:00 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:03:17+05:30 stage -> voiced",
     "rewritten as a 10-beat comic cartoon (v2)",
-    "2026-12-11T14:13:22+05:30 stage -> voiced"
+    "2026-12-11T14:13:22+05:30 stage -> voiced",
+    "2026-12-11T15:18:33+05:30 narration re-cut at line starts ['0.0', '7.4', '15.5', '23.0', '30.5', '35.8', '42.5', '47.8', '54.8', '60.0']"
   ]
 }
