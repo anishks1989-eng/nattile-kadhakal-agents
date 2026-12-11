@@ -24,7 +24,8 @@
         "lower": "checked"
       }
     },
-    "version": 2
+    "version": 2,
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "ഇന്നലത്തെ മാച്ച്, ഇന്നത്തെ ആഘോഷം!",
@@ -532,31 +533,31 @@
     },
     "S3": {
       "file": "vo/S3.wav",
-      "duration": 5.631
+      "duration": 5.596
     },
     "S4": {
       "file": "vo/S4.wav",
-      "duration": 3.524
+      "duration": 6.167
     },
     "S5": {
       "file": "vo/S5.wav",
-      "duration": 8.585
+      "duration": 5.537
     },
     "S6": {
       "file": "vo/S6.wav",
-      "duration": 1.205
+      "duration": 6.377
     },
     "S7": {
       "file": "vo/S7.wav",
-      "duration": 3.867
+      "duration": 7.104
     },
     "S8": {
       "file": "vo/S8.wav",
-      "duration": 7.104
+      "duration": 1.915
     },
     "S9": {
       "file": "vo/S9.wav",
-      "duration": 6.135
+      "duration": 3.77
     },
     "S10": {
       "file": "vo/S10.wav",
@@ -571,6 +572,7 @@
   "log": [
     "2026-12-20T21:30 cartoon job written by hand (old zero-credit format)",
     "rewritten as a 10-beat comic cartoon (v2)",
-    "2026-12-11T15:08:23+05:30 stage -> voiced"
+    "2026-12-11T15:08:23+05:30 stage -> voiced",
+    "2026-12-11T15:27:10+05:30 narration re-cut at line starts ['0.0', '7.0', '12.4', '18.1', '25.0', '30.5', '37.2', '44.8', '47.2', '51.5']"
   ]
 }
