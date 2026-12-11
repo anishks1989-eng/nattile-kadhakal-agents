@@ -89,8 +89,8 @@ def tts(text: str, out_wav: Path, voice: str, style: str) -> Path:
             break
         except LLMError as e:
             last = e
-            if any(c in str(e) for c in (" HTTP 404", " HTTP 403", " HTTP 400")):
-                continue
+            if any(c in str(e) for c in (" HTTP 404", " HTTP 403", " HTTP 400", " HTTP 429")):
+                continue   # retired, not enabled, or this model's free quota is used up: try the next one
             raise
     if data is None:
         raise last or LLMError("no TTS model available")

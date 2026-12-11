@@ -39,6 +39,9 @@ def voice_cartoons() -> list[Job]:
             done.append(job)
         except Exception as e:   # quota etc.: the next run tries again
             job.note(f"voice failed, will retry: {e}"[:300]); job.save()
+            if " HTTP 429" in str(e):
+                import time
+                time.sleep(70)   # per-minute free-tier limit: let it refill before the next job
     return done
 
 

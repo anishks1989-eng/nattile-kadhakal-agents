@@ -371,7 +371,7 @@ def _hair(d, cx, cy, r, kind, behind):
 
 @lru_cache(maxsize=4096)
 def sprite(kind: str, shirt: str, lower: str, pose: str, face: str, eyes_open: bool,
-           mouth: int, look: int, scale: float) -> Image.Image:
+           mouth: int, look: int, scale: float, hair: str = "") -> Image.Image:
     """One character frame as an RGBA sprite, feet at the bottom centre."""
     hgt, r = BODY.get(kind, BODY["man"])
     hgt, r = hgt * scale, r * scale
@@ -445,12 +445,13 @@ def sprite(kind: str, shirt: str, lower: str, pose: str, face: str, eyes_open: b
         hx, hy = sx + hdx * th, sh_y + hdy * th
         _arm(d, sx, sh_y, ex, ey, hx, hy, sleeve, skin, aw)
     # head
-    _hair(d, cx, head_cy, R, kind, behind=True)
+    hk = hair or kind
+    _hair(d, cx, head_cy, R, hk, behind=True)
     for s in (-1, 1):
         d.ellipse([cx + s * R * 0.98 - R * 0.18, head_cy - R * 0.15, cx + s * R * 0.98 + R * 0.18,
                    head_cy + R * 0.25], fill=shade(skin, 0.92))
     d.ellipse([cx - R, head_cy - R * 1.02, cx + R, head_cy + R * 1.02], fill=skin)
-    _hair(d, cx, head_cy, R, kind, behind=False)
+    _hair(d, cx, head_cy, R, hk, behind=False)
     _face(d, cx, head_cy, R, kind, face, eyes_open, mouth / 3.0, look)
     if pose == "think":
         pass
@@ -892,7 +893,8 @@ class Scene:
             if anim == "wave" and int(t * 4) % 2:
                 pose = "wave"
             spr = sprite(kind, info.get("shirt", "#3b6ea5"), info.get("lower", "mundu"), pose,
-                         c.get("face", "neutral"), not blink, mouth, look, float(c.get("scale", 1.0)))
+                         c.get("face", "neutral"), not blink, mouth, look, float(c.get("scale", 1.0)),
+                         c.get("hair", info.get("hair", "")))
             if c.get("flip"):
                 spr = spr.transpose(Image.FLIP_LEFT_RIGHT)
             if anim == "nod":
@@ -919,6 +921,15 @@ class Scene:
         for f in fx:
             if f in ("sparkle", "hearts", "question", "exclaim", "lines") and ":" not in f:
                 fx_mark(d, W / 2, H * 0.45, f, t)
+        if "flood" in fx:
+            lvl = int(GROUND - 40 - 120 * ease(t / 1.2))
+            wave_ = Image.new("RGBA", (W, H))
+            wd = ImageDraw.Draw(wave_)
+            wd.rectangle([0, lvl, W, H], fill=(80, 160, 230, 150))
+            for i in range(0, W, 120):
+                yy = lvl + math.sin(t * 4 + i) * 8
+                wd.arc([i, yy - 15, i + 120, yy + 15], 0, 180, fill=(220, 240, 255, 200), width=5)
+            im = Image.alpha_composite(im, wave_)
         if "lights_off" in fx:
             a = int(170 * ease((t - 0.4) / 0.5))
             im = Image.alpha_composite(im, Image.new("RGBA", (W, H), (5, 8, 25, a)))

@@ -204,7 +204,8 @@
           ],
           "fx": [
             "zzz:appu",
-            "exclaim:achan"
+            "exclaim:achan",
+            "flood"
           ],
           "cam": "punch"
         },

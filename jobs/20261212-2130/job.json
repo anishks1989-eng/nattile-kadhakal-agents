@@ -198,7 +198,8 @@
               "who": "appu",
               "x": 0.3,
               "pose": "shock",
-              "face": "shock"
+              "face": "shock",
+              "hair": "man"
             },
             {
               "who": "achan",
