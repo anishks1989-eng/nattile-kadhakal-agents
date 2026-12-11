@@ -19,7 +19,8 @@
         "lower": "lungi"
       }
     },
-    "version": 2
+    "version": 2,
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "കടക്കാരന്റെ കാസറ്റ് തുടങ്ങിയത്…",
@@ -484,19 +485,19 @@
     },
     "S3": {
       "file": "vo/S3.wav",
-      "duration": 9.028
+      "duration": 6.531
     },
     "S4": {
       "file": "vo/S4.wav",
-      "duration": 1.941
+      "duration": 4.392
     },
     "S5": {
       "file": "vo/S5.wav",
-      "duration": 6.405
+      "duration": 4.266
     },
     "S6": {
       "file": "vo/S6.wav",
-      "duration": 1.707
+      "duration": 3.846
     },
     "S7": {
       "file": "vo/S7.wav",
@@ -504,15 +505,15 @@
     },
     "S8": {
       "file": "vo/S8.wav",
-      "duration": 6.066
+      "duration": 4.899
     },
     "S9": {
       "file": "vo/S9.wav",
-      "duration": 3.56
+      "duration": 4.727
     },
     "S10": {
       "file": "vo/S10.wav",
-      "duration": 6.877
+      "duration": 6.868
     }
   },
   "clips": [],
@@ -524,6 +525,7 @@
     "2026-12-17T21:30 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:27:43+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
     "rewritten as a 10-beat comic cartoon (v2)",
-    "2026-12-11T14:45:27+05:30 stage -> voiced"
+    "2026-12-11T14:45:27+05:30 stage -> voiced",
+    "2026-12-11T15:24:50+05:30 narration re-cut at line starts ['0.0', '7.0', '11.4', '18.1', '23.1', '27.8', '32.1', '37.4', '43.1', '48.3']"
   ]
 }
