@@ -1,6 +1,6 @@
 {
   "job_id": "20261213-1900",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-13T19:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -272,7 +272,28 @@
     "caption_full": "അമ്മയുടെ സിക്സർ 🏏 Amma's Six\n\nലാസ്റ്റ് ബോൾ, ആറ് റൺസ് വേണം… അപ്പോഴാണ് അമ്മയുടെ എൻട്രി! 🏏😂\n\n👉 കളിക്കുമ്പോൾ അമ്മ ചോറുണ്ണാൻ വിളിച്ചാൽ നിങ്ങൾ എന്തു ചെയ്യും? 😂🏏👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#cricket #gullycricket #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "ലാസ്റ്റ് ബോൾ, ആറ് റൺസ് വേണം… അപ്പോഴാണ് അമ്മയുടെ എൻട്രി! 🏏😂\n\nLast ball, six needed; Amma storms in to call Appu for lunch, takes the bat to make a point and hits the ball out of the ground.\n\n👉 കളിക്കുമ്പോൾ അമ്മ ചോറുണ്ണാൻ വിളിച്ചാൽ നിങ്ങൾ എന്തു ചെയ്യും? 😂🏏👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#cricket #gullycricket #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 4.76
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 5.09
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 3.811
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 4.058
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 5.67
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
@@ -280,6 +301,7 @@
   "blocked": "",
   "log": [
     "2026-12-13T19:00 cartoon job written by hand (old zero-credit format)",
-    "2026-12-11T13:09:39+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr"
+    "2026-12-11T13:09:39+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+    "2026-12-11T13:40:16+05:30 stage -> voiced"
   ]
 }
