@@ -1,0 +1,26 @@
+{
+  "_note": "Products to suggest under each reel. Each item becomes an amazon.in search link carrying the Associates tag. Edit freely; keep items family-friendly and tied to the story.",
+  "disclosure": "As an Amazon Associate I earn from qualifying purchases.",
+  "reels": {
+    "20261211-1900": {"title": "The Reusable Gift Wrap", "items": [["Gift wrapping paper rolls", "gift wrapping paper roll"], ["Reusable gift boxes", "gift box set with lid"], ["Satin ribbon set", "satin ribbon set gift"]]},
+    "20261211-2130": {"title": "The Master Carry Bag", "items": [["Foldable shopping bags", "reusable foldable shopping bag"], ["Jute bags", "jute shopping bag"], ["Bag organiser for kitchen", "plastic bag holder dispenser"]]},
+    "20261212-1900": {"title": "Holiday Homework", "items": [["Kids activity books", "kids activity workbook"], ["Kids study table", "kids study table foldable"], ["Pencil & colour kit", "kids stationery kit"]]},
+    "20261212-2130": {"title": "The Barber's Only Style", "items": [["Hair trimmer", "hair trimmer for men"], ["Wooden comb", "wooden comb neem"], ["Barber cape", "hair cutting cape"]]},
+    "20261213-1900": {"title": "Amma's Six", "items": [["Cricket bat (Kashmir willow)", "kashmir willow cricket bat"], ["Tennis cricket balls", "tennis cricket ball pack"], ["Kids cricket set", "cricket kit set kids"]]},
+    "20261213-2130": {"title": "The 11 PM Phone Call", "items": [["Cordless landline phone", "cordless landline phone"], ["Phone stand", "mobile phone stand desk"], ["Retro corded phone", "retro landline telephone"]]},
+    "20261214-1900": {"title": "The Gulf Bag", "items": [["Large trolley suitcase", "large trolley bag 28 inch"], ["Luggage weighing scale", "digital luggage weighing scale"], ["Luggage straps", "luggage belt strap"]]},
+    "20261214-2130": {"title": "The Kerchief Booking", "items": [["Cotton handkerchiefs", "cotton handkerchief men pack"], ["Travel neck pillow", "travel neck pillow"], ["Travel pouch", "travel organiser pouch"]]},
+    "20261215-1900": {"title": "The Marks Question", "items": [["School bag", "school bag kids"], ["Study lamp", "led study lamp"], ["Exam pad with clip", "exam writing pad clipboard"]]},
+    "20261215-2130": {"title": "The Motor Switch", "items": [["Automatic water level controller", "fully automatic water level controller"], ["Overhead tank alarm", "water tank overflow alarm"], ["Timer switch", "digital timer switch"]]},
+    "20261216-1900": {"title": "The Gas Cylinder Shake", "items": [["LPG gas level indicator", "lpg cylinder gas level indicator"], ["Gas cylinder trolley", "gas cylinder trolley with wheels"], ["Gas leak detector", "lpg gas leak detector"]]},
+    "20261216-2130": {"title": "The Tuition Umpire", "items": [["Kids cricket set", "cricket kit set kids"], ["Whiteboard for home", "whiteboard for kids home"], ["Stumps set", "cricket stumps set"]]},
+    "20261217-1900": {"title": "Name on the Steel Glass", "items": [["Steel tumbler set", "stainless steel tumbler set"], ["Engraving pen", "electric engraving pen"], ["Steel dinner set", "stainless steel dinner set"]]},
+    "20261217-2130": {"title": "Be Kind, Rewind", "items": [["Saregama Carvaan", "saregama carvaan"], ["Cassette player", "cassette player"], ["Retro Bluetooth speaker", "retro bluetooth speaker"]]},
+    "20261218-1900": {"title": "The Last Piece of Fish", "items": [["Clay fish curry pot (manchatti)", "clay pot for cooking kerala"], ["Fish fry masala", "kerala fish fry masala"], ["Kudampuli", "kudampuli malabar tamarind"]]},
+    "20261218-2130": {"title": "Sunday Oil Bath", "items": [["Coconut oil", "pure coconut oil"], ["Cotton thorthu towel", "kerala thorthu towel"], ["Wooden comb", "wooden comb neem"]]},
+    "20261219-1900": {"title": "The Newspaper Neighbour", "items": [["Newspaper / magazine stand", "newspaper stand magazine rack"], ["Tea flask", "tea flask steel"], ["Reading lamp", "reading lamp"]]},
+    "20261219-2130": {"title": "Mosquito Bat Champion", "items": [["Rechargeable mosquito bat", "rechargeable mosquito racket bat"], ["Mosquito net", "mosquito net double bed"], ["Mosquito trap lamp", "mosquito killer lamp"]]},
+    "20261220-1900": {"title": "The Jam Bottle Secret", "items": [["Mixed fruit jam", "mixed fruit jam"], ["Glass jars with lid", "glass jar with airtight lid"], ["Kitchen label maker", "kitchen jar labels"]]},
+    "20261220-2130": {"title": "Grandpa's Radio Match", "items": [["FM radio", "fm radio portable"], ["Saregama Carvaan", "saregama carvaan"], ["Vintage-style radio", "vintage radio bluetooth"]]}
+  }
+}
