@@ -24,7 +24,8 @@
         "lower": "saree"
       }
     },
-    "version": 2
+    "version": 2,
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "മുറ്റം മുഴുവൻ സ്വിമ്മിംഗ് പൂൾ!",
@@ -516,39 +517,39 @@
     },
     "S2": {
       "file": "vo/S2.wav",
-      "duration": 3.765
+      "duration": 7.186
     },
     "S3": {
       "file": "vo/S3.wav",
-      "duration": 14.73
+      "duration": 7.99
     },
     "S4": {
       "file": "vo/S4.wav",
-      "duration": 4.823
+      "duration": 6.54
     },
     "S5": {
       "file": "vo/S5.wav",
-      "duration": 2.976
+      "duration": 7.7
     },
     "S6": {
       "file": "vo/S6.wav",
-      "duration": 6.826
+      "duration": 6.827
     },
     "S7": {
       "file": "vo/S7.wav",
-      "duration": 6.715
+      "duration": 7.636
     },
     "S8": {
       "file": "vo/S8.wav",
-      "duration": 3.708
+      "duration": 6.884
     },
     "S9": {
       "file": "vo/S9.wav",
-      "duration": 10.805
+      "duration": 7.641
     },
     "S10": {
       "file": "vo/S10.wav",
-      "duration": 7.358
+      "duration": 7.34
     }
   },
   "clips": [],
@@ -561,6 +562,7 @@
     "2026-12-11T13:19:41+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
     "rewritten as a 10-beat comic cartoon (v2)",
     "2026-12-11T14:39:15+05:30 stage -> voiced",
-    "2026-12-11T15:22:47+05:30 align failed, will retry: could not convert string to float: 'N/A'"
+    "2026-12-11T15:22:47+05:30 align failed, will retry: could not convert string to float: 'N/A'",
+    "2026-12-11T20:12:47+05:30 narration re-cut at line starts ['0.0', '7.8', '15.2', '23.2', '29.8', '37.5', '45.3', '53.1', '60.2', '68.3']"
   ]
 }
