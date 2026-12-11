@@ -24,7 +24,8 @@
         "lower": "saree"
       }
     },
-    "version": 2
+    "version": 2,
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "10:59! ഫോൺ ബെല്ലടിക്കുന്നു!",
@@ -514,43 +515,43 @@
   "voice": {
     "S1": {
       "file": "vo/S1.wav",
-      "duration": 3.523
+      "duration": 5.45
     },
     "S2": {
       "file": "vo/S2.wav",
-      "duration": 8.42
+      "duration": 6.942
     },
     "S3": {
       "file": "vo/S3.wav",
-      "duration": 5.958
+      "duration": 5.931
     },
     "S4": {
       "file": "vo/S4.wav",
-      "duration": 8.392
+      "duration": 4.748
     },
     "S5": {
       "file": "vo/S5.wav",
-      "duration": 5.046
+      "duration": 5.886
     },
     "S6": {
       "file": "vo/S6.wav",
-      "duration": 2.941
+      "duration": 5.549
     },
     "S7": {
       "file": "vo/S7.wav",
-      "duration": 3.091
+      "duration": 3.74
     },
     "S8": {
       "file": "vo/S8.wav",
-      "duration": 5.282
+      "duration": 5.043
     },
     "S9": {
       "file": "vo/S9.wav",
-      "duration": 8.301
+      "duration": 6.417
     },
     "S10": {
       "file": "vo/S10.wav",
-      "duration": 5.695
+      "duration": 7.725
     }
   },
   "clips": [],
@@ -563,6 +564,7 @@
     "2026-12-11T13:11:39+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
     "2026-12-11T13:50:59+05:30 stage -> voiced",
     "rewritten as a 10-beat comic cartoon (v2)",
-    "2026-12-11T14:22:07+05:30 stage -> voiced"
+    "2026-12-11T14:22:07+05:30 stage -> voiced",
+    "2026-12-11T15:20:41+05:30 narration re-cut at line starts ['0.0', '5.7', '13.1', '19.4', '24.4', '30.5', '36.5', '41.0', '46.3', '53.3']"
   ]
 }
