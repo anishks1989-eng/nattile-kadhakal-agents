@@ -24,7 +24,8 @@
         "lower": "saree"
       }
     },
-    "version": 2
+    "version": 2,
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "പായസ ഗ്ലാസിൽ അമ്മയുടെ പേര്!",
@@ -490,39 +491,39 @@
   "voice": {
     "S1": {
       "file": "vo/S1.wav",
-      "duration": 7.939
+      "duration": 8.56
     },
     "S2": {
       "file": "vo/S2.wav",
-      "duration": 8.041
+      "duration": 7.87
     },
     "S3": {
       "file": "vo/S3.wav",
-      "duration": 6.215
+      "duration": 6.97
     },
     "S4": {
       "file": "vo/S4.wav",
-      "duration": 7.125
+      "duration": 6.8
     },
     "S5": {
       "file": "vo/S5.wav",
-      "duration": 5.618
+      "duration": 5.451
     },
     "S6": {
       "file": "vo/S6.wav",
-      "duration": 6.52
+      "duration": 6.98
     },
     "S7": {
       "file": "vo/S7.wav",
-      "duration": 6.206
+      "duration": 6.813
     },
     "S8": {
       "file": "vo/S8.wav",
-      "duration": 7.337
+      "duration": 7.237
     },
     "S9": {
       "file": "vo/S9.wav",
-      "duration": 6.962
+      "duration": 7.512
     },
     "S10": {
       "file": "vo/S10.wav",
@@ -538,6 +539,7 @@
     "2026-12-17T19:00 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:25:43+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
     "rewritten as a 10-beat comic cartoon (v2)",
-    "2026-12-11T14:45:13+05:30 stage -> voiced"
+    "2026-12-11T14:45:13+05:30 stage -> voiced",
+    "2026-12-11T15:24:04+05:30 narration re-cut at line starts ['0.0', '8.7', '16.8', '24.0', '30.8', '36.7', '43.7', '50.8', '58.2', '66.1']"
   ]
 }
