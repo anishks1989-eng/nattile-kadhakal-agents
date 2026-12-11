@@ -24,7 +24,8 @@
         "lower": "mundu"
       }
     },
-    "version": 2
+    "version": 2,
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "അമ്പയർ ആരാണെന്ന് നോക്ക്!",
@@ -519,43 +520,43 @@
   "voice": {
     "S1": {
       "file": "vo/S1.wav",
-      "duration": 7.626
+      "duration": 7.58
     },
     "S2": {
       "file": "vo/S2.wav",
-      "duration": 4.316
+      "duration": 5.756
     },
     "S3": {
       "file": "vo/S3.wav",
-      "duration": 3.793
+      "duration": 5.018
     },
     "S4": {
       "file": "vo/S4.wav",
-      "duration": 6.647
+      "duration": 3.807
     },
     "S5": {
       "file": "vo/S5.wav",
-      "duration": 3.67
+      "duration": 4.88
     },
     "S6": {
       "file": "vo/S6.wav",
-      "duration": 4.156
+      "duration": 4.409
     },
     "S7": {
       "file": "vo/S7.wav",
-      "duration": 5.288
+      "duration": 3.884
     },
     "S8": {
       "file": "vo/S8.wav",
-      "duration": 6.894
+      "duration": 5.53
     },
     "S9": {
       "file": "vo/S9.wav",
-      "duration": 4.968
+      "duration": 7.072
     },
     "S10": {
       "file": "vo/S10.wav",
-      "duration": 5.982
+      "duration": 5.208
     }
   },
   "clips": [],
@@ -567,6 +568,7 @@
     "2026-12-16T21:30 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:23:42+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
     "rewritten as a 10-beat comic cartoon (v2)",
-    "2026-12-11T14:40:49+05:30 stage -> voiced"
+    "2026-12-11T14:40:49+05:30 stage -> voiced",
+    "2026-12-11T15:23:50+05:30 narration re-cut at line starts ['0.0', '7.5', '14.0', '19.4', '24.4', '28.9', '34.2', '38.9', '44.7', '52.2']"
   ]
 }
