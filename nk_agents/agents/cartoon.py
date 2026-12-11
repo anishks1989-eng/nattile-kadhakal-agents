@@ -34,7 +34,8 @@ from ..job import Job
 W, H, FPS, SR = 1080, 1920, 30, 44100
 GROUND = 1700          # y of the characters' feet
 SS = 2                 # supersampling for sprites
-PAD_BEFORE, PAD_AFTER = 0.35, 0.55
+PAD_BEFORE, PAD_AFTER = 0.22, 0.38
+TEMPO = 1.12          # narration a little faster for comic pace (pitch kept)
 
 SKIN = {"man": "#8a5a3c", "boy": "#9a6644", "woman": "#a26a48", "girl": "#a8704c",
         "grandma": "#8f6146", "grandpa": "#7f5236"}
@@ -1198,6 +1199,11 @@ def render(job: Job, out: Path | None = None, preview_every: int = 0) -> Path:
     for i, sc in enumerate(sc_list):
         v = job.voice.get(sc["id"], {})
         p = job.dir / v["file"] if v.get("file") else None
+        tempo = float(job.script.get("tempo", TEMPO))
+        if p and p.exists() and abs(tempo - 1) > 0.01:
+            fast = job.path("tmp", f"fast_{sc['id']}.wav")
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(p), "-filter:a", f"atempo={tempo}", str(fast)], check=True)
+            p = fast
         a = _wav(p) if p and p.exists() else np.zeros(int(SR * 2.5))
         voice_arrays.append(a)
         spec = sc.get("cartoon", {})

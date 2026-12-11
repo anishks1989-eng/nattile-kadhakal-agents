@@ -28,6 +28,32 @@ def is_cartoon(job: Job) -> bool:
     return job.story.get("format") == "cartoon"
 
 
+def _push_each(job: Job) -> None:
+    """In CI (NK_PUSH_EACH=1) save each voiced job right away, so a long run never loses finished work."""
+    import os
+    import subprocess as sp
+    if os.environ.get("NK_PUSH_EACH") != "1":
+        return
+    sp.run(["git", "add", str(job.dir)], check=False)
+    sp.run(["git", "commit", "-q", "-m", f"voice: {job.job_id}"], check=False)
+    sp.run("git pull -q --rebase && git push -q", shell=True, check=False)
+
+
+def align_cartoons() -> list[Job]:
+    """Re-cut one-take narrations at the real line starts (Gemini listens to the take)."""
+    done = []
+    for job in all_jobs():
+        if not is_cartoon(job) or not job.voice or job.story.get("voice_aligned") or job.stage == "published":
+            continue
+        try:
+            audio_mixer.align(job)
+            done.append(job)
+            _push_each(job)
+        except Exception as e:
+            job.note(f"align failed, will retry: {e}"[:300]); job.save()
+    return done
+
+
 def voice_cartoons() -> list[Job]:
     """Make the Achird narration for cartoon jobs that do not have it yet (needs GEMINI_API_KEY)."""
     done = []
@@ -37,6 +63,7 @@ def voice_cartoons() -> list[Job]:
         try:
             audio_mixer.run_full(job)
             done.append(job)
+            _push_each(job)
         except Exception as e:   # quota etc.: the next run tries again
             job.note(f"voice failed, will retry: {e}"[:300]); job.save()
             if " HTTP 429" in str(e):
@@ -203,6 +230,7 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("produce"); p.add_argument("--clips-root", default="media/jobs")
     sub.add_parser("status")
     sub.add_parser("voice")
+    sub.add_parser("align")
     p = sub.add_parser("cartoon"); p.add_argument("job_id"); p.add_argument("--out")
     a = ap.parse_args(argv)
 
@@ -236,6 +264,9 @@ def main(argv: list[str] | None = None) -> int:
     elif a.cmd == "voice":
         for j in voice_cartoons():
             print(j.job_id, j.stage)
+    elif a.cmd == "align":
+        for j in align_cartoons():
+            print(j.job_id, "aligned")
     elif a.cmd == "cartoon":
         from .agents import cartoon
         j = Job.load(a.job_id)

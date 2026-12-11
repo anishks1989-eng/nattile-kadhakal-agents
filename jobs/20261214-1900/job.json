@@ -533,43 +533,43 @@
   "voice": {
     "S1": {
       "file": "vo/S1.wav",
-      "duration": 3.079
+      "duration": 6.655
     },
     "S2": {
       "file": "vo/S2.wav",
-      "duration": 0.701
+      "duration": 4.671
     },
     "S3": {
       "file": "vo/S3.wav",
-      "duration": 1.975
+      "duration": 5.892
     },
     "S4": {
       "file": "vo/S4.wav",
-      "duration": 25.473
+      "duration": 2.598
     },
     "S5": {
       "file": "vo/S5.wav",
-      "duration": 4.21
+      "duration": 4.437
     },
     "S6": {
       "file": "vo/S6.wav",
-      "duration": 1.833
+      "duration": 5.57
     },
     "S7": {
       "file": "vo/S7.wav",
-      "duration": 0.908
+      "duration": 6.494
     },
     "S8": {
       "file": "vo/S8.wav",
-      "duration": 1.748
+      "duration": 3.106
     },
     "S9": {
       "file": "vo/S9.wav",
-      "duration": 4.889
+      "duration": 7.515
     },
     "S10": {
       "file": "vo/S10.wav",
-      "duration": 9.877
+      "duration": 7.364
     }
   },
   "clips": [],

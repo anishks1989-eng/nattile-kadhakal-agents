@@ -72,6 +72,19 @@ def generate_json(system: str, prompt: str, schema: dict, temperature: float = 0
     return json.loads(text)
 
 
+def json_from_audio(prompt: str, wav: Path, schema: dict) -> dict:
+    """Ask the text model about an audio file (inline WAV) and get JSON back."""
+    body = {
+        "contents": [{"role": "user", "parts": [
+            {"inlineData": {"mimeType": "audio/wav", "data": base64.b64encode(Path(wav).read_bytes()).decode()}},
+            {"text": prompt}]}],
+        "generationConfig": {"temperature": 0, "responseMimeType": "application/json", "responseSchema": schema},
+    }
+    data = _post_any(SETTINGS.text_models, body)
+    text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"] if not p.get("thought"))
+    return json.loads(text)
+
+
 def tts(text: str, out_wav: Path, voice: str, style: str) -> Path:
     """Synthesize one line of narration to a 24 kHz mono WAV."""
     gen = {"responseModalities": ["AUDIO"],

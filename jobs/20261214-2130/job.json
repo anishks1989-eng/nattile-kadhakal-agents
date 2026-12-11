@@ -546,35 +546,35 @@
     },
     "S3": {
       "file": "vo/S3.wav",
-      "duration": 11.746
+      "duration": 6.249
     },
     "S4": {
       "file": "vo/S4.wav",
-      "duration": 4.721
+      "duration": 4.937
     },
     "S5": {
       "file": "vo/S5.wav",
-      "duration": 4.897
+      "duration": 4.721
     },
     "S6": {
       "file": "vo/S6.wav",
-      "duration": 4.726
+      "duration": 4.897
     },
     "S7": {
       "file": "vo/S7.wav",
-      "duration": 4.183
+      "duration": 4.726
     },
     "S8": {
       "file": "vo/S8.wav",
-      "duration": 4.821
+      "duration": 4.183
     },
     "S9": {
       "file": "vo/S9.wav",
-      "duration": 4.857
+      "duration": 4.821
     },
     "S10": {
       "file": "vo/S10.wav",
-      "duration": 2.056
+      "duration": 7.387
     }
   },
   "clips": [],

@@ -39,7 +39,13 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
-        run: python -m nk_agents voice
+          GEMINI_TEXT_MODEL: ${{ vars.GEMINI_TEXT_MODEL }}
+          NK_PUSH_EACH: "1"
+        run: |
+          git config user.name "nk-orchestrator"
+          git config user.email "nk-orchestrator@users.noreply.github.com"
+          python -m nk_agents voice
+          python -m nk_agents align
       - name: Plan the next reels (one per slot)
         if: github.event_name != 'push'
         env:
