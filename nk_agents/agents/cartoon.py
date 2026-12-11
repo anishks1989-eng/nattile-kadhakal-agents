@@ -716,6 +716,20 @@ def draw_prop(kind: str, s: float, label: str = "", t: float = 0.0) -> Image.Ima
         d.rounded_rectangle([40 * u, 240 * u, 380 * u, 320 * u], int(20 * u), fill="#138d75")
         d.rectangle([60 * u, 320 * u, 80 * u, 410 * u], fill="#7f8c8d")
         d.rectangle([340 * u, 320 * u, 360 * u, 410 * u], fill="#7f8c8d")
+    elif kind == "board":   # card with a title bar and text lines: label "TITLE|line 1|line 2"
+        parts = (label or "").split("|")
+        d.rounded_rectangle([20 * u, 30 * u, 400 * u, 400 * u], int(16 * u), fill="#fdfdfd", outline="#b2bec3",
+                            width=int(4 * u))
+        d.rectangle([20 * u, 30 * u, 400 * u, 100 * u], fill="#2e6fd8")
+        ft, fl = font(int(36 * u)), font(int(40 * u))
+        if parts and parts[0]:
+            d.text((210 * u - ft.getlength(parts[0]) / 2, 42 * u), parts[0], font=ft, fill="white")
+        for i, ln in enumerate(parts[1:5]):
+            y = (130 + i * 66) * u
+            col = "#d63031" if any(ch.isdigit() for ch in ln) else "#2d3436"
+            d.text((50 * u, y), ln, font=fl, fill=col)
+            d.line([(50 * u, y + 56 * u), (370 * u, y + 56 * u)], fill="#dfe6e9", width=int(3 * u))
+        return im.resize((sz // S, sz // S), Image.LANCZOS)
     else:  # unknown -> small parcel
         d.rounded_rectangle([120 * u, 180 * u, 300 * u, 340 * u], int(14 * u), fill="#d4a373")
     if label and not label.startswith("#") and label not in ("on", "off", "tennis") and kind not in ("sign", "tv", "ac", "remote", "bag", "carry_bag"):
@@ -790,7 +804,14 @@ def _env(a: np.ndarray) -> np.ndarray:
     return e / (e.max() + 1e-9)
 
 
+def clean(text: str) -> str:
+    """Drop emoji and symbols the Malayalam font cannot draw."""
+    import re
+    return re.sub(r"[^\u0d00-\u0d7f\u0020-\u007e\u2018-\u201d\u2026\u200c\u200d]", "", text or "").strip()
+
+
 def _text_png(text: str, size: int = 62, col=(255, 255, 255), stroke=(0, 0, 0)) -> Image.Image:
+    text = clean(text)
     f = font(size)
     words, lines, cur = text.split(), [], ""
     for wd in words:
@@ -824,10 +845,56 @@ def _band() -> Image.Image:
 TEXT_BAND = _band()
 
 
+def _pop_png(p: dict) -> Image.Image:
+    text = clean(p.get("text", ""))
+    if p.get("style") == "label":
+        f = font(int(p.get("size", 54)))
+        w_ = int(f.getlength(text)) + 60
+        im = Image.new("RGBA", (w_, int(f.size * 1.7)))
+        d = ImageDraw.Draw(im)
+        d.text((30, 8), text, font=f, fill="white", stroke_width=6, stroke_fill="#222")
+        return im
+    f = font(int(p.get("size", 118)))
+    col = {"yellow": (255, 214, 0), "red": (235, 59, 59), "white": (255, 255, 255),
+           "green": (46, 204, 113), "blue": (52, 152, 219)}.get(p.get("col", "yellow"), (255, 214, 0))
+    w_ = int(f.getlength(text)) + 80
+    im = Image.new("RGBA", (w_, int(f.size * 1.9)))
+    d = ImageDraw.Draw(im)
+    d.text((44, 18), text, font=f, fill=(0, 0, 0, 255), stroke_width=16, stroke_fill=(0, 0, 0, 255))
+    d.text((36, 10), text, font=f, fill=col + (255,), stroke_width=9, stroke_fill=(25, 15, 10, 255))
+    return im
+
+
+def _tag_png(text: str) -> Image.Image:
+    f = font(40)
+    w_ = int(f.getlength(text)) + 70
+    im = Image.new("RGBA", (w_, 74))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, w_ - 1, 73], 36, fill=(255, 214, 0, 240))
+    d.text((35, 10), text, font=f, fill="#1d1411")
+    return im
+
+
+def _end_card_png(text: str) -> Image.Image:
+    body = _text_png(text, 64, (255, 255, 255))
+    f = font(72)
+    head = "കമന്റ് ചെയ്യൂ 👇".replace("👇", "").strip()
+    im = Image.new("RGBA", (W, body.height + 170))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([110, 0, W - 110, 120], 60, fill=(255, 214, 0, 255))
+    d.text(((W - f.getlength(head)) / 2, 12), head, font=f, fill="#1d1411")
+    im.alpha_composite(body, (0, 150))
+    return im
+
+
 class Scene:
     def __init__(self, spec: dict, cast: dict, line: str, env: np.ndarray, dur: float, speaker: str | None,
-                 hook: str | None):
+                 hook: str | None, end_card: str | None = None, talk_end: float = 0.0):
         self.spec, self.cast, self.env, self.dur = spec, cast, env, dur
+        self.talk_end = talk_end
+        self.end_card = _end_card_png(end_card) if end_card else None
+        self.pops = [(p, _pop_png(p)) for p in spec.get("pop", [])]
+        self.tag = _tag_png(spec["tag"]) if spec.get("tag") else None
         self.speaker = speaker
         self.bg = background(spec.get("bg", "living_room"), spec.get("time", "day")).copy()
         self.props = []
@@ -892,13 +959,21 @@ class Scene:
             pose = c.get("pose", "stand")
             if anim == "wave" and int(t * 4) % 2:
                 pose = "wave"
+            if c.get("pose2") and int(t * 2.2) % 2:
+                pose = c["pose2"]
+            elif talk and mouth and pose == "stand" and int(t * 1.6) % 3 == 1:
+                pose = "shrug"   # little talking gesture
             spr = sprite(kind, info.get("shirt", "#3b6ea5"), info.get("lower", "mundu"), pose,
                          c.get("face", "neutral"), not blink, mouth, look, float(c.get("scale", 1.0)),
                          c.get("hair", info.get("hair", "")))
             if c.get("flip"):
                 spr = spr.transpose(Image.FLIP_LEFT_RIGHT)
-            if anim == "nod":
-                spr = spr.rotate(math.sin(t * 6) * 3, resample=Image.BICUBIC, center=(spr.width / 2, spr.height))
+            if anim == "nod" or (talk and mouth):
+                spr = spr.rotate(math.sin(t * (6 if anim == "nod" else 9)) * (3 if anim == "nod" else 1.6),
+                                 resample=Image.BICUBIC, center=(spr.width / 2, spr.height))
+            if anim == "squash" and t < 0.5:
+                k2 = 1 + 0.18 * math.sin(t * 2 * math.pi * 2) * (1 - t / 0.5)
+                spr = spr.resize((int(spr.width * k2), max(1, int(spr.height / k2))), Image.BILINEAR)
             if anim == "sit":
                 y += 0.06 * H
             im.alpha_composite(spr, (int(x - spr.width / 2), int(y - spr.height)))
@@ -956,8 +1031,24 @@ class Scene:
             top = int((nh - H) * fy + oy)
             left = max(0, min(nw - W, left)); top = max(0, min(nh - H, top))
             im = big.crop((left, top, left + W, top + H))
+        # comic pop words (ടക്ക്!!, ഹ ഹ!, ?!) and name labels
+        for p, pim in self.pops:
+            at = float(p.get("at", 0.15))
+            if t < at:
+                continue
+            k = t - at
+            sc_ = 1.0 if p.get("style") == "label" else (0.3 + 1.0 * ease(k / 0.12) - 0.18 * ease((k - 0.12) / 0.12))
+            sc_ = max(0.05, sc_)
+            q = pim.resize((max(1, int(pim.width * sc_)), max(1, int(pim.height * sc_))), Image.BILINEAR)
+            if p.get("style") != "label":
+                q = q.rotate(math.sin(k * 7) * 4 + float(p.get("tilt", -6)), resample=Image.BICUBIC, expand=True)
+            px = float(p.get("x", 0.5)) * W - q.width / 2
+            py = float(p.get("y", 0.42)) * H - q.height / 2
+            im.alpha_composite(q, (int(px), int(py)))
         # text band (keeps the Malayalam readable on busy walls)
         im.alpha_composite(TEXT_BAND, (0, 0))
+        if self.tag is not None:
+            im.alpha_composite(self.tag, ((W - self.tag.width) // 2, 64))
         # text
         if self.hook is not None and t < 3.2:
             a = 1.0 - ease((t - 2.8) / 0.4)
@@ -973,6 +1064,12 @@ class Scene:
             if a < 1:
                 tx.putalpha(tx.getchannel("A").point(lambda v: int(v * a)))
             im.alpha_composite(tx, (0, 170))
+        if self.end_card is not None and t > self.talk_end + 0.3:
+            a = ease((t - self.talk_end - 0.3) / 0.35)
+            ec = self.end_card.copy()
+            ec.putalpha(ec.getchannel("A").point(lambda v: int(v * a)))
+            im.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(120 * a))))
+            im.alpha_composite(ec, (0, int(H * 0.36)))
         return im
 
 
@@ -989,6 +1086,72 @@ def _sfx_whoosh(n: int) -> np.ndarray:
 def _sfx_ding(n: int, f0: float = 1320) -> np.ndarray:
     t = np.arange(n) / SR
     return (np.sin(2 * np.pi * f0 * t) + 0.4 * np.sin(2 * np.pi * f0 * 2.01 * t)) * np.exp(-t * 6) * 0.25
+
+
+def _t(sec: float) -> np.ndarray:
+    return np.arange(int(sec * SR)) / SR
+
+
+def sfx_sound(name: str) -> np.ndarray:
+    """Small synthesized comic sounds (original, no samples)."""
+    rng = np.random.default_rng(abs(hash(name)) % 1000)
+    if name == "boing":
+        t = _t(0.6); f = 180 + 120 * np.exp(-t * 6) * np.sin(2 * np.pi * 14 * t)
+        return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 4) * 0.6
+    if name in ("slide_up", "slide_down"):
+        t = _t(0.55); f = np.linspace(400, 1400, len(t)) if name == "slide_up" else np.linspace(1400, 350, len(t))
+        return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * t / t[-1]) * 0.45
+    if name == "pop":
+        t = _t(0.12); f = np.linspace(900, 300, len(t))
+        return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 35) * 0.8
+    if name == "crash":
+        t = _t(1.0); n = rng.standard_normal(len(t))
+        tones = sum(np.sin(2 * np.pi * f0 * t) for f0 in (2350, 3120, 4410, 5230)) * 0.15
+        return (n * 0.6 + tones) * np.exp(-t * 5) * 0.7
+    if name == "rimshot":   # ba-dum-tss
+        out = np.zeros(int(1.2 * SR))
+        for st, f0 in ((0.0, 140), (0.18, 110)):
+            t = _t(0.25); drum = np.sin(2 * np.pi * f0 * t) * np.exp(-t * 18)
+            j = int(st * SR); out[j:j + len(t)] += drum
+        t = _t(0.8); cym = rng.standard_normal(len(t)) * np.exp(-t * 4) * 0.35
+        j = int(0.38 * SR); out[j:j + len(t)] += cym
+        return out * 0.8
+    if name == "scratch":
+        t = _t(0.45); n = rng.standard_normal(len(t))
+        n = np.convolve(n, np.ones(8) / 8, "same")
+        return n * (0.5 + 0.5 * np.sin(2 * np.pi * 9 * t)) * np.sin(np.pi * t / t[-1]) * 0.9
+    if name == "drumroll":
+        t = _t(1.4); n = rng.standard_normal(len(t))
+        return n * (0.55 + 0.45 * np.sin(2 * np.pi * 22 * t)) * np.minimum(1, t * 2) * 0.35
+    if name == "tick":
+        out = np.zeros(int(1.0 * SR))
+        for k in range(4):
+            t = _t(0.03); j = int(k * 0.25 * SR); out[j:j + len(t)] += np.sin(2 * np.pi * 2500 * t) * 0.5
+        return out
+    if name == "ring":
+        t = _t(1.2); r = np.sin(2 * np.pi * 1100 * t) + np.sin(2 * np.pi * 1350 * t)
+        return r * (np.sin(2 * np.pi * 20 * t) > 0) * (t % 0.6 < 0.4) * 0.25
+    if name == "splash":
+        t = _t(0.8); n = rng.standard_normal(len(t))
+        n = np.convolve(n, np.ones(20) / 20, "same")
+        return n * np.exp(-t * 4) * 1.4
+    if name == "zip":
+        t = _t(0.25); f = np.linspace(300, 2000, len(t))
+        return np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * np.exp(-t * 6) * 0.2
+    if name == "tada":
+        out = np.zeros(int(1.2 * SR))
+        for st, f0 in ((0, 523), (0.12, 659), (0.24, 784), (0.36, 1047)):
+            t = _t(0.7); j = int(st * SR)
+            out[j:j + len(t)] += (np.sin(2 * np.pi * f0 * t) + 0.3 * np.sin(4 * np.pi * f0 * t)) * np.exp(-t * 4) * 0.3
+        return out
+    if name == "sad_trombone":
+        out = np.zeros(int(2.2 * SR))
+        for k, f0 in enumerate((392, 370, 349, 330)):
+            t = _t(0.6 if k < 3 else 1.0); j = int(k * 0.45 * SR)
+            f = f0 * (1 + 0.01 * np.sin(2 * np.pi * 6 * t)) if k == 3 else np.full(len(t), f0)
+            out[j:j + len(t)] += np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.12 * np.minimum(1, t * 20) * np.exp(-t * 1.5)
+        return np.convolve(out, np.ones(6) / 6, "same")
+    return _sfx_ding(int(0.8 * SR), 1568)
 
 
 def _music_bed(total: float, seed: int) -> np.ndarray:
@@ -1036,12 +1199,17 @@ def render(job: Job, out: Path | None = None, preview_every: int = 0) -> Path:
         p = job.dir / v["file"] if v.get("file") else None
         a = _wav(p) if p and p.exists() else np.zeros(int(SR * 2.5))
         voice_arrays.append(a)
-        dur = len(a) / SR + PAD_BEFORE + PAD_AFTER
+        spec = sc.get("cartoon", {})
+        dur = len(a) / SR + PAD_BEFORE + float(spec.get("hold", PAD_AFTER))
         if i == 0:
             dur = max(dur, 3.4)
-        spec = sc.get("cartoon", {})
+        last = i == len(sc_list) - 1
+        q = job.script.get("question_ml", "") if last else ""
+        talk_end = len(a) / SR + PAD_BEFORE + 0.6
+        if q:
+            dur = talk_end + 3.2
         scenes.append(Scene(spec, cast, sc.get("line_ml", ""), _env(a), dur, spec.get("speaker"),
-                            hook if i == 0 else None))
+                            hook if i == 0 else None, q or None, talk_end))
         starts.append(t)
         t += dur
     total = t
@@ -1055,10 +1223,20 @@ def render(job: Job, out: Path | None = None, preview_every: int = 0) -> Path:
         if i > 0:
             w = _sfx_whoosh(int(0.35 * SR)); k = int((starts[i] - 0.15) * SR)
             sfx[k:k + len(w)] += w[:max(0, N - k)] * 0.35
-        fx = scenes[i].spec.get("fx", [])
-        if any(f.startswith(("exclaim", "lines", "flash")) for f in fx):
-            dg = _sfx_ding(int(0.8 * SR), 1568); k = int((starts[i] + 0.1) * SR)
-            sfx[k:k + len(dg)] += dg[:max(0, N - k)]
+        sp_ = scenes[i].spec
+        fx = sp_.get("fx", [])
+        sounds = list(sp_.get("sounds", []))
+        for p in sp_.get("pop", []):
+            if p.get("style") != "label":
+                sounds.append(f"{p.get('sound', 'pop')}@{p.get('at', 0.15)}")
+        if not sounds and any(f.startswith(("exclaim", "lines", "flash")) for f in fx):
+            sounds.append("ding@0.1")
+        for snd in sounds:
+            name, _, at = snd.partition("@")
+            at = scenes[i].dur - 1.2 if at == "end" else float(at or 0)
+            a2 = sfx_sound(name); k = int((starts[i] + at) * SR)
+            if 0 <= k < N:
+                sfx[k:k + len(a2)] += a2[:max(0, N - k)] * float(sp_.get("sfx_gain", 0.55))
     vo = vo / (np.abs(vo).max() + 1e-9) * 0.9
     music = _music_bed(total + 1, hash(job.job_id) & 0xffff)[:N]
     music = np.pad(music, (0, max(0, N - len(music))))

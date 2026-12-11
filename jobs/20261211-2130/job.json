@@ -1,6 +1,6 @@
 {
   "job_id": "20261211-2130",
-  "stage": "awaiting_clips",
+  "stage": "script_ok",
   "publish_at": "2026-12-11T21:30:00+05:30",
   "story": {
     "title_en": "The Master Carry Bag",
@@ -31,26 +31,29 @@
         "type": "woman",
         "shirt": "#27ae60",
         "lower": "saree"
+      },
+      "ammayi": {
+        "type": "woman",
+        "shirt": "#8e44ad",
+        "lower": "saree"
       }
     },
-    "format": "cartoon"
+    "format": "cartoon",
+    "version": 2
   },
   "script": {
-    "hook_text": "അമ്മയുടെ വിഐപി കളക്ഷൻ!",
+    "hook_text": "ഒറ്റ വലി… കവർ മഴ!",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu: 10-year-old Malayali boy, messy curly hair, wearing a yellow striped t-shirt and shorts, lively mischievous expression, wide-eyed with shock as a giant master plastic bag explodes from behind a kitchen door, spilling dozens of neatly folded colorful plastic covers all over the tiled floor, vertical 9:16 composition",
-        "video_prompt": "Slow motion camera push-in on Appu sitting on the kitchen floor as plastic bags flutter down around him, ambient room sound, subtle plastic rustling, no dialogue.",
-        "line_ml": "അമ്മയുടെ ഈ രഹസ്യ നിധി ശേഖരം നിലത്തു വീഴുമെന്ന് അപ്പു സ്വപ്നത്തിൽ പോലും വിചാരിച്ചില്ല!",
-        "on_screen_text": "അമ്മയുടെ വിഐപി കളക്ഷൻ!",
+        "line_ml": "ഒറ്റ വലി… അടുക്കള മുഴുവൻ പ്ലാസ്റ്റിക് കവറുകളുടെ മഴ!",
         "cartoon": {
           "bg": "kitchen",
+          "time": "day",
           "chars": [
             {
               "who": "appu",
-              "x": 0.38,
+              "x": 0.35,
               "pose": "shock",
               "face": "shock",
               "anim": "tremble"
@@ -59,44 +62,59 @@
           "props": [
             {
               "kind": "bag_stack",
-              "x": 0.72,
+              "x": 0.7,
               "y": 0.8,
-              "s": 1.2,
+              "s": 1.3,
               "front": true
             },
             {
               "kind": "carry_bag",
-              "x": 0.78,
-              "y": 0.55,
-              "s": 0.8,
+              "x": 0.8,
+              "y": 0.5,
+              "s": 0.7,
+              "anim": "float"
+            },
+            {
+              "kind": "carry_bag",
+              "x": 0.2,
+              "y": 0.45,
+              "s": 0.6,
+              "label": "#e74c3c",
               "anim": "float"
             }
           ],
+          "pop": [
+            {
+              "text": "ധും!!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 0.2,
+              "col": "red",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
           "fx": [
-            "exclaim:appu",
             "lines"
           ],
-          "cam": "punch",
-          "focus_y": 0.7
-        }
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
       },
       {
         "id": "S2",
-        "purpose": "setup",
-        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu: 10-year-old Malayali boy, messy curly hair, wearing a yellow striped t-shirt and shorts, lively mischievous expression, holding dirty muddy football shoes in the kitchen, looking sneaky towards the master bag behind the wooden door, vertical 9:16 composition",
-        "video_prompt": "Appu tiptoes towards the door with muddy shoes in hand, gentle pan right, subtle footstep sound, ambient kitchen hum, no dialogue.",
-        "line_ml": "സ്കൂളിൽ ചെളി പറ്റിയ ബൂട്ട് കൊണ്ടുപോകാൻ ഒരു കവർ തപ്പാൻ വന്നതാണ് കക്ഷി!",
-        "on_screen_text": "",
+        "line_ml": "സംഭവം ഇതാണ്. സ്കൂളിലേക്ക് ചെളി പിടിച്ച ബൂട്ട് കൊണ്ടുപോകാൻ എനിക്കൊരു കവർ വേണമായിരുന്നു.",
         "cartoon": {
           "bg": "living_room",
+          "time": "day",
           "chars": [
             {
               "who": "appu",
-              "x": 0.25,
-              "to_x": 0.55,
-              "pose": "sneak",
-              "face": "sly",
-              "anim": "tiptoe"
+              "x": 0.45,
+              "pose": "hold",
+              "face": "neutral"
             }
           ],
           "props": [
@@ -104,80 +122,255 @@
               "kind": "shoes",
               "hold": "appu",
               "s": 0.7,
-              "at": 0.4,
-              "dx": 0.06
+              "at": 0.4
             }
           ],
+          "pop": [],
           "fx": [],
-          "cam": "zoom_in"
-        }
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0.0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
       },
       {
         "id": "S3",
-        "purpose": "plan",
-        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu: 10-year-old Malayali boy, messy curly hair, wearing a yellow striped t-shirt and shorts, lively mischievous expression, sitting among piles of plastic covers, proudly holding up a thick colorful plastic cover with high quality finish, vertical 9:16 composition",
-        "video_prompt": "Appu inspecting the thick plastic cover with a victorious grin, camera zooms gently into his face, plastic crinkling sound, no dialogue.",
-        "line_ml": "കൂട്ടത്തിൽ ഏറ്റവും ഉറപ്പുള്ള കിടുക്കാച്ചി കവർ തന്നെ അപ്പു തപ്പിയെടുത്തു!",
-        "on_screen_text": "",
+        "line_ml": "എല്ലാ മലയാളി വീട്ടിലെയും പോലെ, ഞങ്ങളുടെ അടുക്കള വാതിലിനു പിന്നിലും ഉണ്ട് ഒരു മാസ്റ്റർ കവർ. കവറുകളുടെ കവർ!",
         "cartoon": {
           "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "point",
+              "face": "happy",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "carry_bag",
+              "x": 0.7,
+              "y": 0.55,
+              "s": 1.4
+            }
+          ],
+          "pop": [
+            {
+              "text": "കവറുകളുടെ കവർ!",
+              "x": 0.6,
+              "y": 0.47,
+              "at": 3.2,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 70
+            }
+          ],
+          "fx": [
+            "sparkle"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "അതിനകത്ത് ഇരുപത് വർഷത്തെ ചരിത്രം! തുണിക്കടയിലെ കവർ, ബേക്കറിയിലെ കവർ, ഗൾഫിൽ നിന്ന് വന്ന കവർ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.5,
+              "pose": "think",
+              "face": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "carry_bag",
+              "x": 0.2,
+              "y": 0.42,
+              "s": 0.6,
+              "label": "#e74c3c",
+              "anim": "float"
+            },
+            {
+              "kind": "carry_bag",
+              "x": 0.5,
+              "y": 0.36,
+              "s": 0.6,
+              "label": "#3498db",
+              "anim": "float"
+            },
+            {
+              "kind": "carry_bag",
+              "x": 0.8,
+              "y": 0.42,
+              "s": 0.6,
+              "label": "#f1c40f",
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "1998",
+              "x": 0.2,
+              "y": 0.58,
+              "at": 1.0,
+              "col": "white",
+              "sound": "pop",
+              "size": 80
+            },
+            {
+              "text": "2005",
+              "x": 0.5,
+              "y": 0.52,
+              "at": 2.2,
+              "col": "white",
+              "sound": "pop",
+              "size": 80
+            },
+            {
+              "text": "GULF",
+              "x": 0.8,
+              "y": 0.58,
+              "at": 3.4,
+              "col": "white",
+              "sound": "pop",
+              "size": 80
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "ഞാൻ ഒരൊറ്റ കവർ മാത്രമേ വലിച്ചുള്ളൂ. ബാക്കി നൂറെണ്ണം കൂടെ പോന്നു!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock",
+              "anim": "squash",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag_stack",
+              "x": 0.68,
+              "y": 0.8,
+              "s": 1.3,
+              "front": true,
+              "anim": "shake"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ധും!!",
+              "x": 0.65,
+              "y": 0.48,
+              "at": 1.8,
+              "col": "red",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "അര മണിക്കൂർ കവർ ഖനനം. ഒടുവിൽ കിട്ടി, നല്ല കട്ടിയുള്ള ഒരു ചുവന്ന കവർ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
           "chars": [
             {
               "who": "appu",
               "x": 0.45,
               "pose": "arms_up",
               "face": "happy",
-              "anim": "bounce"
+              "anim": "jump"
             }
           ],
           "props": [
             {
               "kind": "carry_bag",
               "x": 0.45,
-              "y": 0.36,
+              "y": 0.33,
               "s": 0.9,
               "label": "#e74c3c",
               "anim": "float"
             },
             {
               "kind": "bag_stack",
-              "x": 0.8,
+              "x": 0.82,
               "y": 0.82,
               "s": 0.9,
               "front": true
             }
           ],
+          "pop": [
+            {
+              "text": "കിട്ടി!",
+              "x": 0.75,
+              "y": 0.48,
+              "at": 2.4,
+              "col": "green",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
           "fx": [
             "sparkle:appu"
           ],
-          "cam": "zoom_in"
-        }
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
       },
       {
-        "id": "S4",
-        "purpose": "reveal",
-        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Amma: 38-year-old Kerala mother, hair tied in a loose bun, wearing a traditional green cotton nighty, dramatic expressive eyebrows, hands on her hips, catching Appu red-handed among the mess, vertical 9:16 composition",
-        "video_prompt": "Amma walks into frame with hands on hips, raising her eyebrows dramatically, static camera angle, background fan noise, no dialogue.",
-        "line_ml": "പക്ഷേ പെട്ടെന്നാണ് പുറകിൽ അമ്മയുടെ മാസ് എൻട്രി നടന്നത്!",
-        "on_screen_text": "",
+        "id": "S7",
+        "line_ml": "അപ്പോഴാണ് പുറകിൽ ഒരു ചുമ. ഹ്മ്മ്… അമ്മ!",
         "cartoon": {
           "bg": "kitchen",
+          "time": "day",
           "chars": [
             {
               "who": "appu",
-              "x": 0.32,
+              "x": 0.3,
               "pose": "hold",
               "face": "shock",
               "flip": true
             },
             {
               "who": "amma",
-              "x": 0.72,
+              "x": 0.75,
               "pose": "hips",
               "face": "sly",
-              "flip": false,
-              "look": "left",
-              "anim": "nod"
+              "look": "left"
             }
           ],
           "props": [
@@ -189,54 +382,49 @@
               "at": 0.45
             }
           ],
-          "fx": [
-            "exclaim:appu"
+          "pop": [
+            {
+              "text": "ഹ്മ്മ്…",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 1.2,
+              "col": "white",
+              "sound": "scratch",
+              "size": 118
+            }
           ],
+          "fx": [],
           "cam": "punch",
-          "focus_x": 0.6
-        }
+          "sounds": [],
+          "speaker": "amma"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
       },
       {
-        "id": "S5",
-        "purpose": "twist",
-        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu: 10-year-old Malayali boy, messy curly hair, wearing a yellow striped t-shirt and shorts, looking disappointed while holding a thin worn-out plastic cover with a small hole, while Amma: 38-year-old Kerala mother, hair tied in a loose bun, wearing a traditional green cotton nighty, stands holding the premium thick cover safely, background filled with scattered covers echoing S1, vertical 9:16 composition",
-        "video_prompt": "Camera slowly tilts up from the holey plastic bag in Appu's hand to his disappointed face, ambient rustle, no dialogue.",
-        "line_ml": "നല്ല കവർ ബന്ധുക്കൾക്ക് കൊടുക്കാനുള്ളതാണെന്ന് പറഞ്ഞ് അമ്മ പഴയ തുള വീണ കവർ കൊടുത്തു!",
-        "on_screen_text": "",
+        "id": "S8",
+        "line_ml": "\"അത് തൊടരുത്! അത് അമ്മായിക്ക് അച്ചാർ കൊടുത്തുവിടാൻ വെച്ച സ്പെഷ്യൽ കവറാ!\"",
         "cartoon": {
           "bg": "kitchen",
+          "time": "day",
           "chars": [
             {
               "who": "appu",
               "x": 0.3,
-              "pose": "hold",
+              "pose": "stand",
               "face": "sad",
               "flip": true
             },
             {
               "who": "amma",
-              "x": 0.7,
+              "x": 0.65,
               "pose": "hold",
-              "face": "happy",
+              "face": "angry",
               "look": "left",
-              "talk": true
+              "pose2": "point"
             }
           ],
           "props": [
-            {
-              "kind": "carry_bag",
-              "hold": "appu",
-              "s": 0.6,
-              "label": "#bdc3c7",
-              "at": 0.45
-            },
-            {
-              "kind": "sign",
-              "hold": "appu",
-              "s": 0.6,
-              "label": "2018",
-              "at": 0.62
-            },
             {
               "kind": "carry_bag",
               "hold": "amma",
@@ -245,16 +433,122 @@
               "at": 0.5
             }
           ],
+          "pop": [],
           "fx": [
             "sweat:appu"
           ],
-          "cam": "zoom_in"
-        }
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "amma"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "എന്നിട്ട് അമ്മ എനിക്ക് തന്നു, രണ്ടായിരത്തിപ്പതിനെട്ടിലെ ഒരു കവർ. അടിയിൽ ഒരു വലിയ ഓട്ട!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.4,
+              "pose": "hold",
+              "face": "sad",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "carry_bag",
+              "hold": "appu",
+              "s": 0.7,
+              "label": "#bdc3c7",
+              "at": 0.45
+            },
+            {
+              "kind": "sign",
+              "hold": "appu",
+              "s": 0.6,
+              "label": "2018",
+              "at": 0.66
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഓട്ട!",
+              "x": 0.75,
+              "y": 0.48,
+              "at": 3.0,
+              "col": "red",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "sfx_gain": 0.7
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "അടുത്ത ആഴ്ച അമ്മായി വന്നു. കയ്യിൽ ദാ അതേ ചുവന്ന കവർ! കവർ നാട് ചുറ്റി തിരിച്ചെത്തി!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "ammayi",
+              "x": 0.7,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left",
+              "talk": false
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "shock",
+              "face": "shock",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "carry_bag",
+              "hold": "ammayi",
+              "s": 0.6,
+              "label": "#e74c3c",
+              "at": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": [],
+          "hold": 0.9
+        },
+        "image_prompt": "",
+        "video_prompt": ""
       }
     ],
     "yt_title": "അമ്മയുടെ മാസ്റ്റർ കവർ ബാഗ് രഹസ്യം! 🛍️😂",
     "caption_ml": "ഓരോ മലയാളി വീട്ടിലും കാണും വാതിലിനു പിന്നിൽ ഇതുപോലൊരു മാസ്റ്റർ കവർ ബാഗ്! അപ്പുവിന് പറ്റിയ അമളി കാണൂ. (Note: AI generated video)",
-    "question_ml": "നിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ പ്ലാസ്റ്റിക് കവറുകൾ സൂക്ഷിക്കുന്ന മാസ്റ്റർ ബാഗ് ഉണ്ടോ? Comment ചെയ്യൂ! 👇",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിലും ഉണ്ടോ ഇങ്ങനെ ഒരു കവറുകളുടെ കവർ? 🛍️👇",
     "hashtags": [
       "#NattileKadhakal",
       "#MalayalamNostalgia",
@@ -274,28 +568,7 @@
     "yt_description": "ഓരോ മലയാളി വീട്ടിലും കാണും വാതിലിനു പിന്നിൽ ഇതുപോലൊരു മാസ്റ്റർ കവർ ബാഗ്! അപ്പുവിന് പറ്റിയ അമളി കാണൂ. (Note: AI generated video)\n\nനിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ പ്ലാസ്റ്റിക് കവറുകൾ സൂക്ഷിക്കുന്ന മാസ്റ്റർ ബാഗ് ഉണ്ടോ? Comment ചെയ്യൂ! 👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\n\nAI-generated visuals and narration. Story is fiction.\n\n#NattileKadhakal #MalayalamNostalgia #KeralaComedy #MiddleClassMemories #MalayalamReels #malayalam #kerala #malayalamcomedy #nattilekadhakal #funny #shorts",
     "yt_full_title": "അമ്മയുടെ മാസ്റ്റർ കവർ ബാഗ് രഹസ്യം! 🛍️😂 #shorts #malayalam #comedy"
   },
-  "voice": {
-    "S1": {
-      "file": "vo/S1.wav",
-      "duration": 4.79
-    },
-    "S2": {
-      "file": "vo/S2.wav",
-      "duration": 4.158
-    },
-    "S3": {
-      "file": "vo/S3.wav",
-      "duration": 3.586
-    },
-    "S4": {
-      "file": "vo/S4.wav",
-      "duration": 4.227
-    },
-    "S5": {
-      "file": "vo/S5.wav",
-      "duration": 4.727
-    }
-  },
+  "voice": {},
   "clips": [],
   "final": "final.mp4",
   "published": {},
@@ -353,6 +626,8 @@
     "2026-12-11T10:44:11+05:30 stage -> script_ok",
     "2026-12-11T10:45:02+05:30 stage -> voiced",
     "2026-12-11T10:45:02+05:30 stage -> awaiting_clips",
-    "2026-12-11T13:05:00+05:30 re-made as a zero-credit cartoon; posted from the Mac in Chrome"
+    "2026-12-11T13:05:00+05:30 re-made as a zero-credit cartoon; posted from the Mac in Chrome",
+    "rewritten as a 10-beat comic cartoon (v2)",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

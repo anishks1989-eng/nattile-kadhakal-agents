@@ -35,7 +35,7 @@ def voice_cartoons() -> list[Job]:
         if not is_cartoon(job) or job.voice or job.blocked:
             continue
         try:
-            audio_mixer.run(job)
+            audio_mixer.run_full(job)
             done.append(job)
         except Exception as e:   # quota etc.: the next run tries again
             job.note(f"voice failed, will retry: {e}"[:300]); job.save()
