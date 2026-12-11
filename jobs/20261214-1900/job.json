@@ -24,7 +24,8 @@
         "lower": "#34495e"
       }
     },
-    "version": 2
+    "version": 2,
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "ഗൾഫ് പെട്ടിയിൽ എനിക്ക് ഒരു…",
@@ -533,43 +534,43 @@
   "voice": {
     "S1": {
       "file": "vo/S1.wav",
-      "duration": 6.655
+      "duration": 7.239
     },
     "S2": {
       "file": "vo/S2.wav",
-      "duration": 4.671
+      "duration": 4.175
     },
     "S3": {
       "file": "vo/S3.wav",
-      "duration": 5.892
+      "duration": 4.785
     },
     "S4": {
       "file": "vo/S4.wav",
-      "duration": 2.598
+      "duration": 3.784
     },
     "S5": {
       "file": "vo/S5.wav",
-      "duration": 4.437
+      "duration": 4.413
     },
     "S6": {
       "file": "vo/S6.wav",
-      "duration": 5.57
+      "duration": 6.11
     },
     "S7": {
       "file": "vo/S7.wav",
-      "duration": 6.494
+      "duration": 6.715
     },
     "S8": {
       "file": "vo/S8.wav",
-      "duration": 3.106
+      "duration": 6.31
     },
     "S9": {
       "file": "vo/S9.wav",
-      "duration": 7.515
+      "duration": 6.136
     },
     "S10": {
       "file": "vo/S10.wav",
-      "duration": 7.364
+      "duration": 5.374
     }
   },
   "clips": [],
@@ -581,6 +582,7 @@
     "2026-12-14T19:00 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:13:40+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
     "rewritten as a 10-beat comic cartoon (v2)",
-    "2026-12-11T14:26:16+05:30 stage -> voiced"
+    "2026-12-11T14:26:16+05:30 stage -> voiced",
+    "2026-12-11T15:21:00+05:30 narration re-cut at line starts ['0.0', '7.4', '12.2', '17.3', '21.8', '26.5', '33.0', '40.0', '46.3', '52.8']"
   ]
 }
