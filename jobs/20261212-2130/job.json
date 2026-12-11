@@ -1,0 +1,260 @@
+{
+  "job_id": "20261212-2130",
+  "stage": "script_ok",
+  "publish_at": "2026-12-12T21:30:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "title_en": "The Barber's Only Style",
+    "title_ml": "ബാർബറുടെ ഒരേയൊരു സ്റ്റൈൽ",
+    "premise": "Appu shows the barber a film-star hairstyle photo; the barber nods and gives him exactly Achan's 20-year-old haircut.",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      },
+      "barber": {
+        "type": "man",
+        "shirt": "#ecf0f1",
+        "lower": "lungi"
+      }
+    }
+  },
+  "script": {
+    "hook_text": "പുതിയ ഹെയർസ്റ്റൈൽ വേണം!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "line_ml": "അപ്പുവിന് ഒറ്റ ആഗ്രഹം, ഇത്തവണ പുതിയ സ്റ്റൈലിൽ മുടി വെട്ടണം!",
+        "cartoon": {
+          "bg": "barber",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.5,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "scissors",
+              "x": 0.78,
+              "y": 0.45,
+              "s": 0.7,
+              "anim": "float"
+            }
+          ],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "line_ml": "അച്ഛൻ ബാർബറോട് പറഞ്ഞു, ചെറുതാക്കി വെട്ടിക്കോ, പതിവുപോലെ.",
+        "cartoon": {
+          "bg": "barber",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.3,
+              "pose": "point",
+              "face": "neutral",
+              "flip": true
+            },
+            {
+              "who": "barber",
+              "x": 0.72,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left",
+              "talk": false
+            }
+          ],
+          "props": [
+            {
+              "kind": "scissors",
+              "hold": "barber",
+              "s": 0.5,
+              "at": 0.5
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "speaker": "achan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "build",
+        "line_ml": "അപ്പു രഹസ്യമായി ഫോട്ടോ കാണിച്ചു, ദാ ഇതുപോലെ വേണം ചേട്ടാ!",
+        "cartoon": {
+          "bg": "barber",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.35,
+              "pose": "hold",
+              "face": "sly",
+              "flip": true
+            },
+            {
+              "who": "barber",
+              "x": 0.72,
+              "pose": "think",
+              "face": "neutral",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "phone",
+              "hold": "appu",
+              "s": 0.5,
+              "at": 0.5
+            }
+          ],
+          "fx": [
+            "question:barber"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "line_ml": "ബാർബർ ചിരിച്ചു തലയാട്ടി, ക്ലിക്ക് ക്ലിക്ക്… പത്തു മിനിറ്റ്!",
+        "cartoon": {
+          "bg": "barber",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.5,
+              "pose": "stand",
+              "face": "shock",
+              "anim": "tremble"
+            },
+            {
+              "who": "barber",
+              "x": 0.78,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left",
+              "anim": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "chair",
+              "x": 0.5,
+              "y": 0.8,
+              "s": 1.1
+            },
+            {
+              "kind": "scissors",
+              "hold": "barber",
+              "s": 0.5,
+              "at": 0.55,
+              "anim": "shake"
+            }
+          ],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "line_ml": "കണ്ണാടിയിൽ നോക്കിയപ്പോൾ, അതാ ഇരിക്കുന്നു, ഒരു കുഞ്ഞ് അച്ഛൻ!",
+        "cartoon": {
+          "bg": "barber",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock"
+            },
+            {
+              "who": "achan",
+              "x": 0.72,
+              "pose": "arms_up",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "fx": [
+            "exclaim:appu",
+            "lines"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "ബാർബറുടെ ഒരേയൊരു സ്റ്റൈൽ ✂️",
+    "yt_full_title": "ബാർബറുടെ ഒരേയൊരു സ്റ്റൈൽ ✂️ The Barber's Only Style | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "ഫോട്ടോ കാണിച്ച് സ്റ്റൈൽ ചോദിച്ചു… കിട്ടിയത് അച്ഛന്റെ ഇരുപത് വർഷം പഴക്കമുള്ള സ്റ്റൈൽ! ✂️😂",
+    "question_ml": "നിങ്ങളുടെ കുട്ടിക്കാലത്തെ ബാർബർ ഷോപ്പ് ഹെയർസ്റ്റൈൽ ഏതായിരുന്നു? 😂👇",
+    "hashtags": [
+      "#haircut",
+      "#barbershop",
+      "#90skids",
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#kerala",
+      "#nostalgia",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "haircut",
+      "barbershop",
+      "90skids",
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "kerala",
+      "nostalgia",
+      "nattilekadhakal"
+    ],
+    "caption_full": "ബാർബറുടെ ഒരേയൊരു സ്റ്റൈൽ ✂️ The Barber's Only Style\n\nഫോട്ടോ കാണിച്ച് സ്റ്റൈൽ ചോദിച്ചു… കിട്ടിയത് അച്ഛന്റെ ഇരുപത് വർഷം പഴക്കമുള്ള സ്റ്റൈൽ! ✂️😂\n\n👉 നിങ്ങളുടെ കുട്ടിക്കാലത്തെ ബാർബർ ഷോപ്പ് ഹെയർസ്റ്റൈൽ ഏതായിരുന്നു? 😂👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#haircut #barbershop #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
+    "yt_description": "ഫോട്ടോ കാണിച്ച് സ്റ്റൈൽ ചോദിച്ചു… കിട്ടിയത് അച്ഛന്റെ ഇരുപത് വർഷം പഴക്കമുള്ള സ്റ്റൈൽ! ✂️😂\n\nAppu shows the barber a film-star hairstyle photo; the barber nods and gives him exactly Achan's 20-year-old haircut.\n\n👉 നിങ്ങളുടെ കുട്ടിക്കാലത്തെ ബാർബർ ഷോപ്പ് ഹെയർസ്റ്റൈൽ ഏതായിരുന്നു? 😂👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#haircut #barbershop #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-12T21:30 cartoon job written by hand (old zero-credit format)"
+  ]
+}

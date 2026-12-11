@@ -1,0 +1,264 @@
+{
+  "job_id": "20261220-2130",
+  "stage": "script_ok",
+  "publish_at": "2026-12-20T21:30:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "title_en": "Grandpa's Radio Match",
+    "title_ml": "അപ്പൂപ്പന്റെ റേഡിയോ മാച്ച്",
+    "premise": "Grandpa follows the cricket on his radio, shouting at every ball; the whole street gathers, and in the end the commentator says it was a replay of yesterday's match.",
+    "cast": {
+      "appooppan": {
+        "type": "grandpa",
+        "shirt": "#f5f6fa",
+        "lower": "mundu"
+      },
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "neighbour": {
+        "type": "man",
+        "shirt": "#16a085",
+        "lower": "checked"
+      }
+    }
+  },
+  "script": {
+    "hook_text": "റേഡിയോയിൽ ലാസ്റ്റ് ഓവർ!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "line_ml": "അപ്പൂപ്പന്റെ റേഡിയോയിൽ ക്രിക്കറ്റ് കമന്ററി! ലാസ്റ്റ് ഓവർ!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appooppan",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "shock",
+              "anim": "tremble"
+            },
+            {
+              "who": "appu",
+              "x": 0.8,
+              "pose": "stand",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "radio",
+              "hold": "appooppan",
+              "s": 0.6,
+              "at": 0.5
+            }
+          ],
+          "fx": [
+            "exclaim:appooppan"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "line_ml": "ഓരോ ബോളിനും അപ്പൂപ്പൻ ചാടി എഴുന്നേൽക്കും. ഫോർ! ഔട്ട് അല്ല!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appooppan",
+              "x": 0.45,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "radio",
+              "x": 0.78,
+              "y": 0.7,
+              "s": 0.7
+            }
+          ],
+          "fx": [
+            "lines"
+          ],
+          "cam": "shake",
+          "speaker": "appooppan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "build",
+        "line_ml": "ശബ്ദം കേട്ട് വഴിയിലൂടെ പോയവരെല്ലാം ഉമ്മറത്ത് വന്നു നിന്നു!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appooppan",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "happy"
+            },
+            {
+              "who": "neighbour",
+              "x": 0.65,
+              "pose": "stand",
+              "face": "happy",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.88,
+              "pose": "stand",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "radio",
+              "hold": "appooppan",
+              "s": 0.55,
+              "at": 0.5
+            }
+          ],
+          "fx": [
+            "sparkle"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "line_ml": "ലാസ്റ്റ് ബോൾ! സിക്സർ! നമ്മൾ ജയിച്ചു! എല്ലാവരും തുള്ളിച്ചാടി!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appooppan",
+              "x": 0.25,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            },
+            {
+              "who": "neighbour",
+              "x": 0.55,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            },
+            {
+              "who": "appu",
+              "x": 0.82,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            }
+          ],
+          "props": [],
+          "fx": [
+            "sparkle",
+            "exclaim:appooppan"
+          ],
+          "cam": "shake"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "line_ml": "അപ്പോൾ കമന്റേറ്റർ പറഞ്ഞു, ഇത് ഇന്നലത്തെ മത്സരത്തിന്റെ പുനഃസംപ്രേഷണം ആയിരുന്നു!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appooppan",
+              "x": 0.3,
+              "pose": "shrug",
+              "face": "shock"
+            },
+            {
+              "who": "neighbour",
+              "x": 0.65,
+              "pose": "stand",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "radio",
+              "x": 0.5,
+              "y": 0.62,
+              "s": 0.7,
+              "anim": "float"
+            }
+          ],
+          "fx": [
+            "question:appooppan"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "അപ്പൂപ്പന്റെ റേഡിയോ മാച്ച് 📻",
+    "yt_full_title": "അപ്പൂപ്പന്റെ റേഡിയോ മാച്ച് 📻 Grandpa's Radio Match | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "അപ്പൂപ്പന്റെ റേഡിയോ മാച്ച്… ഉമ്മറം മുഴുവൻ ആൾക്കൂട്ടം! പക്ഷേ ലാസ്റ്റ് ട്വിസ്റ്റ്! 📻😂",
+    "question_ml": "റേഡിയോയിൽ ക്രിക്കറ്റ് കമന്ററി കേട്ടിരുന്ന ഓർമ്മയുണ്ടോ? 📻👇",
+    "hashtags": [
+      "#cricket",
+      "#radio",
+      "#nostalgia",
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#kerala",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "cricket",
+      "radio",
+      "nostalgia",
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "kerala",
+      "nattilekadhakal"
+    ],
+    "caption_full": "അപ്പൂപ്പന്റെ റേഡിയോ മാച്ച് 📻 Grandpa's Radio Match\n\nഅപ്പൂപ്പന്റെ റേഡിയോ മാച്ച്… ഉമ്മറം മുഴുവൻ ആൾക്കൂട്ടം! പക്ഷേ ലാസ്റ്റ് ട്വിസ്റ്റ്! 📻😂\n\n👉 റേഡിയോയിൽ ക്രിക്കറ്റ് കമന്ററി കേട്ടിരുന്ന ഓർമ്മയുണ്ടോ? 📻👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#cricket #radio #nostalgia #malayalam #malayalamcomedy #malayalamcartoon #kerala #nattilekadhakal #reels",
+    "yt_description": "അപ്പൂപ്പന്റെ റേഡിയോ മാച്ച്… ഉമ്മറം മുഴുവൻ ആൾക്കൂട്ടം! പക്ഷേ ലാസ്റ്റ് ട്വിസ്റ്റ്! 📻😂\n\nGrandpa follows the cricket on his radio, shouting at every ball; the whole street gathers, and in the end the commentator says it was a replay of yesterday's match.\n\n👉 റേഡിയോയിൽ ക്രിക്കറ്റ് കമന്ററി കേട്ടിരുന്ന ഓർമ്മയുണ്ടോ? 📻👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#cricket #radio #nostalgia #malayalam #malayalamcomedy #malayalamcartoon #kerala #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-20T21:30 cartoon job written by hand (old zero-credit format)"
+  ]
+}

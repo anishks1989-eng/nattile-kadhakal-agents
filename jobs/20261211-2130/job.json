@@ -20,10 +20,23 @@
       }
     ],
     "why_it_works": "The master plastic bag behind the kitchen door is instantly recognizable to every Kerala household, creating an immediate visual hit of nostalgia and humor within the first 2 seconds.",
-    "source_idea": ""
+    "source_idea": "",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      }
+    },
+    "format": "cartoon"
   },
   "script": {
-    "hook_text": "അമ്മയുടെ വിഐപി കളക്ഷൻ! 🛍️",
+    "hook_text": "അമ്മയുടെ വിഐപി കളക്ഷൻ!",
     "scenes": [
       {
         "id": "S1",
@@ -31,7 +44,41 @@
         "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu: 10-year-old Malayali boy, messy curly hair, wearing a yellow striped t-shirt and shorts, lively mischievous expression, wide-eyed with shock as a giant master plastic bag explodes from behind a kitchen door, spilling dozens of neatly folded colorful plastic covers all over the tiled floor, vertical 9:16 composition",
         "video_prompt": "Slow motion camera push-in on Appu sitting on the kitchen floor as plastic bags flutter down around him, ambient room sound, subtle plastic rustling, no dialogue.",
         "line_ml": "അമ്മയുടെ ഈ രഹസ്യ നിധി ശേഖരം നിലത്തു വീഴുമെന്ന് അപ്പു സ്വപ്നത്തിൽ പോലും വിചാരിച്ചില്ല!",
-        "on_screen_text": "അമ്മയുടെ വിഐപി കളക്ഷൻ!"
+        "on_screen_text": "അമ്മയുടെ വിഐപി കളക്ഷൻ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.38,
+              "pose": "shock",
+              "face": "shock",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bag_stack",
+              "x": 0.72,
+              "y": 0.8,
+              "s": 1.2,
+              "front": true
+            },
+            {
+              "kind": "carry_bag",
+              "x": 0.78,
+              "y": 0.55,
+              "s": 0.8,
+              "anim": "float"
+            }
+          ],
+          "fx": [
+            "exclaim:appu",
+            "lines"
+          ],
+          "cam": "punch",
+          "focus_y": 0.7
+        }
       },
       {
         "id": "S2",
@@ -39,7 +86,31 @@
         "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu: 10-year-old Malayali boy, messy curly hair, wearing a yellow striped t-shirt and shorts, lively mischievous expression, holding dirty muddy football shoes in the kitchen, looking sneaky towards the master bag behind the wooden door, vertical 9:16 composition",
         "video_prompt": "Appu tiptoes towards the door with muddy shoes in hand, gentle pan right, subtle footstep sound, ambient kitchen hum, no dialogue.",
         "line_ml": "സ്കൂളിൽ ചെളി പറ്റിയ ബൂട്ട് കൊണ്ടുപോകാൻ ഒരു കവർ തപ്പാൻ വന്നതാണ് കക്ഷി!",
-        "on_screen_text": ""
+        "on_screen_text": "",
+        "cartoon": {
+          "bg": "living_room",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.25,
+              "to_x": 0.55,
+              "pose": "sneak",
+              "face": "sly",
+              "anim": "tiptoe"
+            }
+          ],
+          "props": [
+            {
+              "kind": "shoes",
+              "hold": "appu",
+              "s": 0.7,
+              "at": 0.4,
+              "dx": 0.06
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in"
+        }
       },
       {
         "id": "S3",
@@ -47,7 +118,40 @@
         "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu: 10-year-old Malayali boy, messy curly hair, wearing a yellow striped t-shirt and shorts, lively mischievous expression, sitting among piles of plastic covers, proudly holding up a thick colorful plastic cover with high quality finish, vertical 9:16 composition",
         "video_prompt": "Appu inspecting the thick plastic cover with a victorious grin, camera zooms gently into his face, plastic crinkling sound, no dialogue.",
         "line_ml": "കൂട്ടത്തിൽ ഏറ്റവും ഉറപ്പുള്ള കിടുക്കാച്ചി കവർ തന്നെ അപ്പു തപ്പിയെടുത്തു!",
-        "on_screen_text": ""
+        "on_screen_text": "",
+        "cartoon": {
+          "bg": "kitchen",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "carry_bag",
+              "x": 0.45,
+              "y": 0.36,
+              "s": 0.9,
+              "label": "#e74c3c",
+              "anim": "float"
+            },
+            {
+              "kind": "bag_stack",
+              "x": 0.8,
+              "y": 0.82,
+              "s": 0.9,
+              "front": true
+            }
+          ],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "zoom_in"
+        }
       },
       {
         "id": "S4",
@@ -55,7 +159,42 @@
         "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Amma: 38-year-old Kerala mother, hair tied in a loose bun, wearing a traditional green cotton nighty, dramatic expressive eyebrows, hands on her hips, catching Appu red-handed among the mess, vertical 9:16 composition",
         "video_prompt": "Amma walks into frame with hands on hips, raising her eyebrows dramatically, static camera angle, background fan noise, no dialogue.",
         "line_ml": "പക്ഷേ പെട്ടെന്നാണ് പുറകിൽ അമ്മയുടെ മാസ് എൻട്രി നടന്നത്!",
-        "on_screen_text": ""
+        "on_screen_text": "",
+        "cartoon": {
+          "bg": "kitchen",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.32,
+              "pose": "hold",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.72,
+              "pose": "hips",
+              "face": "sly",
+              "flip": false,
+              "look": "left",
+              "anim": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "carry_bag",
+              "hold": "appu",
+              "s": 0.6,
+              "label": "#e74c3c",
+              "at": 0.45
+            }
+          ],
+          "fx": [
+            "exclaim:appu"
+          ],
+          "cam": "punch",
+          "focus_x": 0.6
+        }
       },
       {
         "id": "S5",
@@ -63,7 +202,54 @@
         "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu: 10-year-old Malayali boy, messy curly hair, wearing a yellow striped t-shirt and shorts, looking disappointed while holding a thin worn-out plastic cover with a small hole, while Amma: 38-year-old Kerala mother, hair tied in a loose bun, wearing a traditional green cotton nighty, stands holding the premium thick cover safely, background filled with scattered covers echoing S1, vertical 9:16 composition",
         "video_prompt": "Camera slowly tilts up from the holey plastic bag in Appu's hand to his disappointed face, ambient rustle, no dialogue.",
         "line_ml": "നല്ല കവർ ബന്ധുക്കൾക്ക് കൊടുക്കാനുള്ളതാണെന്ന് പറഞ്ഞ് അമ്മ പഴയ തുള വീണ കവർ കൊടുത്തു!",
-        "on_screen_text": ""
+        "on_screen_text": "",
+        "cartoon": {
+          "bg": "kitchen",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "sad",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.7,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left",
+              "talk": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "carry_bag",
+              "hold": "appu",
+              "s": 0.6,
+              "label": "#bdc3c7",
+              "at": 0.45
+            },
+            {
+              "kind": "sign",
+              "hold": "appu",
+              "s": 0.6,
+              "label": "2018",
+              "at": 0.62
+            },
+            {
+              "kind": "carry_bag",
+              "hold": "amma",
+              "s": 0.6,
+              "label": "#e74c3c",
+              "at": 0.5
+            }
+          ],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "zoom_in"
+        }
       }
     ],
     "yt_title": "അമ്മയുടെ മാസ്റ്റർ കവർ ബാഗ് രഹസ്യം! 🛍️😂",
@@ -111,7 +297,7 @@
     }
   },
   "clips": [],
-  "final": "",
+  "final": "final.mp4",
   "published": {},
   "checks": [
     {
@@ -166,6 +352,7 @@
     "2026-12-11T10:44:08+05:30 stage -> scripted",
     "2026-12-11T10:44:11+05:30 stage -> script_ok",
     "2026-12-11T10:45:02+05:30 stage -> voiced",
-    "2026-12-11T10:45:02+05:30 stage -> awaiting_clips"
+    "2026-12-11T10:45:02+05:30 stage -> awaiting_clips",
+    "2026-12-11T13:05:00+05:30 re-made as a zero-credit cartoon; posted from the Mac in Chrome"
   ]
 }

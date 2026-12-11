@@ -1,0 +1,254 @@
+{
+  "job_id": "20261218-2130",
+  "stage": "script_ok",
+  "publish_at": "2026-12-18T21:30:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "title_en": "Sunday Oil Bath",
+    "title_ml": "ഞായറാഴ്ച എണ്ണ തേപ്പ്",
+    "premise": "Every Sunday Amma oils Appu's hair for the head bath; he escapes to play cricket with oily hair and becomes the 'styled' star of the team.",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      },
+      "friend": {
+        "type": "boy",
+        "shirt": "#3498db",
+        "lower": "#7f8c8d"
+      }
+    }
+  },
+  "script": {
+    "hook_text": "ഞായറാഴ്ച രാവിലെ എണ്ണ കുപ്പി!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "line_ml": "ഞായറാഴ്ച രാവിലെ അമ്മ എണ്ണ കുപ്പിയുമായി വന്നാൽ, അപ്പുവിന്റെ ഹൃദയം നിലയ്ക്കും!",
+        "cartoon": {
+          "bg": "yard",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.7,
+              "pose": "hold",
+              "face": "sly",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock",
+              "flip": true,
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bottle",
+              "hold": "amma",
+              "s": 0.55,
+              "at": 0.5
+            }
+          ],
+          "fx": [
+            "exclaim:appu"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "line_ml": "അര കുപ്പി വെളിച്ചെണ്ണ തലയിൽ! ഇനി ഒരു മണിക്കൂർ കഴിഞ്ഞേ കുളിക്കാവൂ!",
+        "cartoon": {
+          "bg": "yard",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "stand",
+              "face": "sad"
+            },
+            {
+              "who": "amma",
+              "x": 0.75,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left",
+              "anim": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bottle",
+              "x": 0.45,
+              "y": 0.3,
+              "s": 0.6,
+              "anim": "float"
+            }
+          ],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "build",
+        "line_ml": "പുറത്ത് കൂട്ടുകാർ ക്രിക്കറ്റ് കളിക്കുന്നു! അപ്പു പതുക്കെ ചാടി.",
+        "cartoon": {
+          "bg": "yard",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "sneak",
+              "face": "sly",
+              "to_x": 1.05,
+              "anim": "tiptoe"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bat",
+              "x": 0.8,
+              "y": 0.42,
+              "s": 0.6,
+              "anim": "float"
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "line_ml": "ഗ്രൗണ്ടിൽ എത്തിയപ്പോൾ എല്ലാവരും നോക്കി. അയ്യോ, കളിയാക്കുമോ?",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "stand",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "friend",
+              "x": 0.72,
+              "pose": "stand",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "stumps",
+              "x": 0.5,
+              "y": 0.8,
+              "s": 0.6
+            }
+          ],
+          "fx": [
+            "question:appu"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "line_ml": "കൂട്ടുകാരൻ പറഞ്ഞു, എടാ, എന്തൊരു ഹെയർസ്റ്റൈൽ! സിനിമാ ഹീറോയെ പോലെ! പിറ്റേ ഞായർ എല്ലാവരും എണ്ണ തേച്ചു വന്നു!",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "friend",
+              "x": 0.7,
+              "pose": "point",
+              "face": "happy",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "punch",
+          "speaker": "friend"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "ഞായറാഴ്ച എണ്ണ തേപ്പ് 🛁",
+    "yt_full_title": "ഞായറാഴ്ച എണ്ണ തേപ്പ് 🛁 Sunday Oil Bath | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "ഞായറാഴ്ച എണ്ണ തേപ്പിൽ നിന്ന് രക്ഷപ്പെട്ട അപ്പു… പക്ഷേ ട്വിസ്റ്റ് ഗ്രൗണ്ടിൽ! 🛁😂",
+    "question_ml": "ഞായറാഴ്ച എണ്ണ തേച്ചു കുളി നിങ്ങളുടെ വീട്ടിലും ഉണ്ടായിരുന്നോ? 🛁👇",
+    "hashtags": [
+      "#coconutoil",
+      "#sundaymemories",
+      "#90skids",
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#kerala",
+      "#nostalgia",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "coconutoil",
+      "sundaymemories",
+      "90skids",
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "kerala",
+      "nostalgia",
+      "nattilekadhakal"
+    ],
+    "caption_full": "ഞായറാഴ്ച എണ്ണ തേപ്പ് 🛁 Sunday Oil Bath\n\nഞായറാഴ്ച എണ്ണ തേപ്പിൽ നിന്ന് രക്ഷപ്പെട്ട അപ്പു… പക്ഷേ ട്വിസ്റ്റ് ഗ്രൗണ്ടിൽ! 🛁😂\n\n👉 ഞായറാഴ്ച എണ്ണ തേച്ചു കുളി നിങ്ങളുടെ വീട്ടിലും ഉണ്ടായിരുന്നോ? 🛁👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#coconutoil #sundaymemories #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
+    "yt_description": "ഞായറാഴ്ച എണ്ണ തേപ്പിൽ നിന്ന് രക്ഷപ്പെട്ട അപ്പു… പക്ഷേ ട്വിസ്റ്റ് ഗ്രൗണ്ടിൽ! 🛁😂\n\nEvery Sunday Amma oils Appu's hair for the head bath; he escapes to play cricket with oily hair and becomes the 'styled' star of the team.\n\n👉 ഞായറാഴ്ച എണ്ണ തേച്ചു കുളി നിങ്ങളുടെ വീട്ടിലും ഉണ്ടായിരുന്നോ? 🛁👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#coconutoil #sundaymemories #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-18T21:30 cartoon job written by hand (old zero-credit format)"
+  ]
+}

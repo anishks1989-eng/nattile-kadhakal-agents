@@ -1,5 +1,27 @@
 # Video Creator runbook (Mac side, run by a scheduled Claude session)
 
+## Current format (from 11 Dec 2026): zero-credit cartoon reels
+
+The Flow/Veo reels got 3-12 views; the old code-drawn cartoons (Power Cut, The Report Card,
+The Broken Window) got thousands. Reels are now hand-written cartoon jobs (`story.format == "cartoon"`)
+that cost no Flow credits. The cloud never plans or posts them.
+
+1. `git pull`. Jobs for the next 36 h whose `story.format` is `cartoon` and that have `voice`
+   (the plan workflow makes the Achird narration on push) are ready.
+2. Render in the cloud session: `python -m nk_agents cartoon <job_id> --out /mnt/user-data/outputs/<name>.mp4`.
+3. Upload in the owner's Chrome (Claude in Chrome, "Browser 1"; file_upload takes the
+   /mnt/user-data/outputs path):
+   - YouTube Studio (Nattile Kadhakal channel): title = `script.yt_full_title`,
+     description = `script.yt_description`, not made for kids, altered/synthetic content = yes,
+     Schedule at `publish_at`.
+   - Meta Business Suite: Reel to Facebook + Instagram, caption = `script.caption_full`,
+     AI label on, Schedule at `publish_at`.
+4. Mark the job `published` with the links and push to main.
+5. New cartoon jobs: write them like `scripts/cartoon_week_dec14.py` (props, backgrounds and poses are
+   listed in `nk_agents/agents/cartoon.py`).
+
+## Older Flow format (kept for reference)
+
 The cloud plan workflow leaves `jobs/<job_id>/flow_job.json` with stage `awaiting_clips`.
 Flow has no API, so this step runs in the owner's Chrome on the Mac.
 

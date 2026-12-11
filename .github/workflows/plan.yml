@@ -3,6 +3,9 @@ name: 1-plan (story, script, guardrail, voice, Flow handoff)
 on:
   schedule:
     - cron: "30 3 * * *"        # 09:00 IST every day
+  push:
+    branches: [main]
+    paths: ["jobs/**/job.json"]   # new hand-written cartoon jobs: make their narration
   workflow_dispatch:
     inputs:
       publish_at:
@@ -32,7 +35,13 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 > /dev/null
           pip install -q -r requirements.txt
+      - name: Narration for cartoon jobs (Achird)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
+        run: python -m nk_agents voice
       - name: Plan the next reels (one per slot)
+        if: github.event_name != 'push'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NK_SLOTS: ${{ vars.NK_SLOTS }}
@@ -50,4 +59,4 @@ jobs:
           git config user.email "nk-orchestrator@users.noreply.github.com"
           git add jobs history.json
           git commit -m "plan: new reel job" || echo "nothing to commit"
-          git push
+          git pull --rebase -q && git push

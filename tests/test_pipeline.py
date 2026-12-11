@@ -118,3 +118,27 @@ def test_cloud_pictures_when_mac_sends_nothing(tmp_path, monkeypatch):
     assert refs_seen == [False, True, True, True, True]          # S1 is the reference for the rest
     assert (job.dir / "stills" / "S3.jpg").exists() and (job.dir / "final.mp4").exists()
     assert out[0].published["facebook"].startswith("DRY_RUN scheduled")
+
+
+def test_cartoon_render_and_guards(tmp_path, monkeypatch):
+    """Zero-credit cartoon reels render without any API, and the cloud never re-plans or posts them."""
+    import json, wave
+    from datetime import datetime
+    from nk_agents import orchestrator
+    from nk_agents.agents import cartoon
+    from nk_agents.job import IST, Job
+    monkeypatch.setattr("nk_agents.job.JOBS_DIR", tmp_path)
+    job = Job(job_id="20991231-1900", stage="voiced", publish_at="2099-12-31T19:00:00+05:30")
+    job.story = {"format": "cartoon", "cast": {"appu": {"type": "boy", "shirt": "#f1c40f"}}}
+    job.script = {"hook_text": "ടെസ്റ്റ്", "scenes": [
+        {"id": "S1", "line_ml": "ഒന്ന്", "cartoon": {"bg": "kitchen", "chars": [{"who": "appu", "x": .5, "pose": "shock"}],
+                                               "props": [{"kind": "cat", "x": .7, "y": .8}], "fx": ["exclaim:appu"]}}]}
+    w = job.path("vo", "S1.wav")
+    with wave.open(str(w), "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(24000); f.writeframes(b"\0\0" * 24000)
+    job.voice = {"S1": {"file": "vo/S1.wav", "duration": 1.0}}
+    job.save()
+    out = cartoon.render(job, tmp_path / "c.mp4")
+    assert out.exists() and out.stat().st_size > 10000
+    assert orchestrator.is_cartoon(job)
+    assert not orchestrator._free(datetime(2099, 12, 31, 19, 0, tzinfo=IST))

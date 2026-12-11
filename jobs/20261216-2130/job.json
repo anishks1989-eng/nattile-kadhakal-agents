@@ -1,0 +1,276 @@
+{
+  "job_id": "20261216-2130",
+  "stage": "script_ok",
+  "publish_at": "2026-12-16T21:30:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "title_en": "The Tuition Umpire",
+    "title_ml": "ട്യൂഷൻ മാഷ് അമ്പയർ",
+    "premise": "Appu bunks tuition for a Sunday match; the guest umpire walks in and it is the tuition master.",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "friend": {
+        "type": "boy",
+        "shirt": "#3498db",
+        "lower": "#7f8c8d"
+      },
+      "mash": {
+        "type": "grandpa",
+        "shirt": "#ecf0f1",
+        "lower": "mundu"
+      }
+    }
+  },
+  "script": {
+    "hook_text": "ട്യൂഷൻ കട്ട്! മാച്ച് ഉണ്ട്!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "line_ml": "ഞായറാഴ്ച ട്യൂഷൻ. പക്ഷേ അതേ സമയം ഫൈനൽ മാച്ച്! അപ്പു ഒരു പ്ലാൻ ഇട്ടു!",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "think",
+              "face": "sly"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "x": 0.2,
+              "y": 0.42,
+              "s": 0.6,
+              "anim": "float"
+            },
+            {
+              "kind": "bat",
+              "x": 0.8,
+              "y": 0.42,
+              "s": 0.6,
+              "anim": "float"
+            }
+          ],
+          "fx": [
+            "question:appu"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "line_ml": "വയറുവേദന എന്ന് പറഞ്ഞ് ട്യൂഷൻ കട്ട് ചെയ്ത് നേരെ ഗ്രൗണ്ടിലേക്ക്!",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.1,
+              "pose": "hold",
+              "face": "happy",
+              "to_x": 0.6,
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bat",
+              "hold": "appu",
+              "s": 0.55,
+              "at": 0.5
+            }
+          ],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "build",
+        "line_ml": "ടോസ് ഇട്ടു. ഇന്ന് ഒരു സ്പെഷ്യൽ അമ്പയർ ഉണ്ടെന്ന് കൂട്ടുകാർ പറഞ്ഞു.",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "happy",
+              "flip": true
+            },
+            {
+              "who": "friend",
+              "x": 0.72,
+              "pose": "point",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bat",
+              "hold": "appu",
+              "s": 0.55,
+              "at": 0.5
+            },
+            {
+              "kind": "stumps",
+              "x": 0.12,
+              "y": 0.8,
+              "s": 0.6
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "speaker": "friend"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "line_ml": "അമ്പയർ ഗ്രൗണ്ടിലേക്ക് നടന്നു വന്നു… അത് ട്യൂഷൻ മാഷ്!",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "mash",
+              "x": 0.9,
+              "pose": "stand",
+              "face": "sly",
+              "to_x": 0.68,
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "hold",
+              "face": "shock",
+              "flip": true,
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bat",
+              "hold": "appu",
+              "s": 0.55,
+              "at": 0.5
+            }
+          ],
+          "fx": [
+            "exclaim:appu",
+            "lines"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "line_ml": "മാഷ് പറഞ്ഞു, വയറുവേദന മാറിയല്ലോ! ആദ്യ ബോളിൽ തന്നെ, ഔട്ട്!",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "mash",
+              "x": 0.65,
+              "pose": "point",
+              "face": "sly",
+              "look": "left",
+              "flip": true
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "shrug",
+              "face": "sad",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "stumps",
+              "x": 0.12,
+              "y": 0.8,
+              "s": 0.6
+            },
+            {
+              "kind": "ball",
+              "x": 0.45,
+              "y": 0.55,
+              "s": 0.6,
+              "anim": "float"
+            }
+          ],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "zoom_in",
+          "speaker": "mash"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "ട്യൂഷൻ മാഷ് അമ്പയർ 🏏",
+    "yt_full_title": "ട്യൂഷൻ മാഷ് അമ്പയർ 🏏 The Tuition Umpire | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "ട്യൂഷൻ കട്ട് ചെയ്ത് ഫൈനൽ മാച്ച്… പക്ഷേ അമ്പയർ ആരാണെന്ന് നോക്ക്! 🏏😂",
+    "question_ml": "ട്യൂഷൻ കട്ട് ചെയ്ത് നിങ്ങൾ എവിടെ പോയിട്ടുണ്ട്? 😂🏏👇",
+    "hashtags": [
+      "#cricket",
+      "#tuition",
+      "#90skids",
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#kerala",
+      "#nostalgia",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "cricket",
+      "tuition",
+      "90skids",
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "kerala",
+      "nostalgia",
+      "nattilekadhakal"
+    ],
+    "caption_full": "ട്യൂഷൻ മാഷ് അമ്പയർ 🏏 The Tuition Umpire\n\nട്യൂഷൻ കട്ട് ചെയ്ത് ഫൈനൽ മാച്ച്… പക്ഷേ അമ്പയർ ആരാണെന്ന് നോക്ക്! 🏏😂\n\n👉 ട്യൂഷൻ കട്ട് ചെയ്ത് നിങ്ങൾ എവിടെ പോയിട്ടുണ്ട്? 😂🏏👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#cricket #tuition #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
+    "yt_description": "ട്യൂഷൻ കട്ട് ചെയ്ത് ഫൈനൽ മാച്ച്… പക്ഷേ അമ്പയർ ആരാണെന്ന് നോക്ക്! 🏏😂\n\nAppu bunks tuition for a Sunday match; the guest umpire walks in and it is the tuition master.\n\n👉 ട്യൂഷൻ കട്ട് ചെയ്ത് നിങ്ങൾ എവിടെ പോയിട്ടുണ്ട്? 😂🏏👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#cricket #tuition #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-16T21:30 cartoon job written by hand (old zero-credit format)"
+  ]
+}

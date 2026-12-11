@@ -1,0 +1,245 @@
+{
+  "job_id": "20261219-1900",
+  "stage": "script_ok",
+  "publish_at": "2026-12-19T19:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "title_en": "The Newspaper Neighbour",
+    "title_ml": "പത്രം വായിക്കുന്ന അയൽക്കാരൻ",
+    "premise": "Every morning the neighbour borrows Achan's newspaper before Achan reads it; Achan finally cancels the paper, and next day finds the neighbour also cancelled his.",
+    "cast": {
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      },
+      "neighbour": {
+        "type": "man",
+        "shirt": "#16a085",
+        "lower": "checked"
+      },
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      }
+    }
+  },
+  "script": {
+    "hook_text": "നമ്മുടെ പത്രം, ആദ്യം വായന അവർക്ക്!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "line_ml": "എല്ലാ ദിവസവും രാവിലെ പത്രം വരും. പക്ഷേ ആദ്യം വായിക്കുന്നത് അയൽക്കാരൻ കുട്ടേട്ടൻ!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "neighbour",
+              "x": 0.7,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left"
+            },
+            {
+              "who": "achan",
+              "x": 0.25,
+              "pose": "stand",
+              "face": "sad",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "newspaper",
+              "hold": "neighbour",
+              "s": 0.55,
+              "at": 0.45
+            }
+          ],
+          "fx": [
+            "sweat:achan"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "line_ml": "ഒന്ന് നോക്കിയിട്ട് തരാം എന്ന് പറഞ്ഞ് കൊണ്ടുപോകും. തിരിച്ചു കിട്ടുന്നത് ഉച്ചയ്ക്ക്!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "neighbour",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "happy",
+              "to_x": 1.1
+            }
+          ],
+          "props": [
+            {
+              "kind": "newspaper",
+              "hold": "neighbour",
+              "s": 0.55,
+              "at": 0.45
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "speaker": "neighbour"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "build",
+        "line_ml": "അച്ഛൻ തീരുമാനിച്ചു, നാളെ മുതൽ പത്രം നിർത്തി!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "point",
+              "face": "angry"
+            }
+          ],
+          "props": [
+            {
+              "kind": "newspaper",
+              "x": 0.75,
+              "y": 0.45,
+              "s": 0.7,
+              "anim": "shake"
+            }
+          ],
+          "fx": [
+            "exclaim:achan"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "line_ml": "പിറ്റേന്ന് രാവിലെ കുട്ടേട്ടൻ വന്നു. പത്രം ഇല്ല!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "neighbour",
+              "x": 0.65,
+              "pose": "shrug",
+              "face": "shock",
+              "look": "left"
+            },
+            {
+              "who": "achan",
+              "x": 0.28,
+              "pose": "hips",
+              "face": "sly",
+              "flip": true
+            }
+          ],
+          "props": [],
+          "fx": [
+            "question:neighbour"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "line_ml": "കുട്ടേട്ടൻ പറഞ്ഞു, അയ്യോ, ഞാനും എന്റെ പത്രം നിർത്തി! ഇത് വായിക്കാമല്ലോ എന്ന് കരുതി!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "neighbour",
+              "x": 0.65,
+              "pose": "shrug",
+              "face": "sad",
+              "look": "left"
+            },
+            {
+              "who": "achan",
+              "x": 0.28,
+              "pose": "shock",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "appu",
+              "x": 0.5,
+              "pose": "stand",
+              "face": "happy",
+              "scale": 0.9
+            }
+          ],
+          "props": [],
+          "fx": [
+            "exclaim:achan",
+            "lines"
+          ],
+          "cam": "punch",
+          "speaker": "neighbour"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "പത്രം വായിക്കുന്ന അയൽക്കാരൻ 📰",
+    "yt_full_title": "പത്രം വായിക്കുന്ന അയൽക്കാരൻ 📰 The Newspaper Neighbour | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "പത്രം നമ്മുടേത്, ആദ്യ വായന അയൽക്കാരന്റേത്… അച്ഛന്റെ പ്രതികാരം! 📰😂",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിലെ പത്രം ആദ്യം വായിക്കുന്നത് ആരാ? 📰👇",
+    "hashtags": [
+      "#newspaper",
+      "#neighbours",
+      "#keralalife",
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#kerala",
+      "#nostalgia",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "newspaper",
+      "neighbours",
+      "keralalife",
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "kerala",
+      "nostalgia",
+      "nattilekadhakal"
+    ],
+    "caption_full": "പത്രം വായിക്കുന്ന അയൽക്കാരൻ 📰 The Newspaper Neighbour\n\nപത്രം നമ്മുടേത്, ആദ്യ വായന അയൽക്കാരന്റേത്… അച്ഛന്റെ പ്രതികാരം! 📰😂\n\n👉 നിങ്ങളുടെ വീട്ടിലെ പത്രം ആദ്യം വായിക്കുന്നത് ആരാ? 📰👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#newspaper #neighbours #keralalife #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
+    "yt_description": "പത്രം നമ്മുടേത്, ആദ്യ വായന അയൽക്കാരന്റേത്… അച്ഛന്റെ പ്രതികാരം! 📰😂\n\nEvery morning the neighbour borrows Achan's newspaper before Achan reads it; Achan finally cancels the paper, and next day finds the neighbour also cancelled his.\n\n👉 നിങ്ങളുടെ വീട്ടിലെ പത്രം ആദ്യം വായിക്കുന്നത് ആരാ? 📰👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#newspaper #neighbours #keralalife #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-19T19:00 cartoon job written by hand (old zero-credit format)"
+  ]
+}

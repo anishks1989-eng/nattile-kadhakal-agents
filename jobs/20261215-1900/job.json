@@ -1,0 +1,249 @@
+{
+  "job_id": "20261215-1900",
+  "stage": "script_ok",
+  "publish_at": "2026-12-15T19:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "title_en": "The Marks Question",
+    "title_ml": "മാർക്ക് എത്രയാ?",
+    "premise": "At a wedding every relative asks Appu his marks; he finally asks the loudest uncle about his own son's marks and the uncle disappears.",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "uncle": {
+        "type": "man",
+        "shirt": "#d35400",
+        "lower": "mundu"
+      },
+      "aunty": {
+        "type": "woman",
+        "shirt": "#16a085",
+        "lower": "saree"
+      }
+    }
+  },
+  "script": {
+    "hook_text": "മോനേ, മാർക്ക് എത്രയാ?",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "line_ml": "കല്യാണവീട്ടിൽ കയറിയതേ ഉള്ളൂ… ആദ്യ ചോദ്യം, മോനേ, മാർക്ക് എത്രയാ?",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "stand",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "uncle",
+              "x": 0.72,
+              "pose": "point",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "fx": [
+            "question:uncle"
+          ],
+          "cam": "punch",
+          "speaker": "uncle"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "line_ml": "അമ്മായി ചോദിച്ചു, വല്യമ്മ ചോദിച്ചു, ഫോട്ടോഗ്രാഫർ വരെ ചോദിച്ചു!",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "aunty",
+              "x": 0.25,
+              "pose": "point",
+              "face": "happy",
+              "flip": true
+            },
+            {
+              "who": "appu",
+              "x": 0.55,
+              "pose": "stand",
+              "face": "sad",
+              "anim": "tremble"
+            },
+            {
+              "who": "uncle",
+              "x": 0.85,
+              "pose": "point",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "build",
+        "line_ml": "ഏറ്റവും ഉച്ചത്തിൽ ചോദിച്ചത് ദിവാകരൻ മാമൻ. എഞ്ചിനീയറിങ് എൻട്രൻസ് എഴുതുന്നില്ലേ?",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "uncle",
+              "x": 0.6,
+              "pose": "point",
+              "face": "angry",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "stand",
+              "face": "sad",
+              "flip": true
+            }
+          ],
+          "props": [],
+          "fx": [
+            "exclaim:uncle"
+          ],
+          "cam": "zoom_in",
+          "speaker": "uncle"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "line_ml": "അപ്പു ചിരിച്ചു കൊണ്ട് ചോദിച്ചു, മാമാ, മാമന്റെ മോന്റെ മാർക്ക് എത്രയാ?",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "hips",
+              "face": "sly",
+              "flip": true
+            },
+            {
+              "who": "uncle",
+              "x": 0.72,
+              "pose": "stand",
+              "face": "shock",
+              "look": "left",
+              "anim": "tremble"
+            }
+          ],
+          "props": [],
+          "fx": [
+            "sweat:uncle"
+          ],
+          "cam": "punch",
+          "speaker": "appu"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "line_ml": "മാമൻ പെട്ടെന്ന് ഓർത്തു, അയ്യോ, സദ്യ തുടങ്ങി! പിന്നെ മാമനെ കണ്ടിട്ടില്ല!",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "uncle",
+              "x": 0.6,
+              "pose": "sneak",
+              "face": "shock",
+              "to_x": 1.1,
+              "anim": "tiptoe"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "plate",
+              "x": 0.75,
+              "y": 0.78,
+              "s": 0.8
+            }
+          ],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "മാർക്ക് എത്രയാ? 📝",
+    "yt_full_title": "മാർക്ക് എത്രയാ? 📝 The Marks Question | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "കല്യാണവീട്ടിലെ ആ ഫേമസ് ചോദ്യം… ഇത്തവണ അപ്പു തിരിച്ചു ചോദിച്ചു! 📝😂",
+    "question_ml": "കല്യാണവീട്ടിൽ നിങ്ങളോട് ഏറ്റവും കൂടുതൽ ചോദിച്ച ചോദ്യം ഏതാ? 😂👇",
+    "hashtags": [
+      "#relatives",
+      "#keralawedding",
+      "#exammarks",
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#kerala",
+      "#nostalgia",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "relatives",
+      "keralawedding",
+      "exammarks",
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "kerala",
+      "nostalgia",
+      "nattilekadhakal"
+    ],
+    "caption_full": "മാർക്ക് എത്രയാ? 📝 The Marks Question\n\nകല്യാണവീട്ടിലെ ആ ഫേമസ് ചോദ്യം… ഇത്തവണ അപ്പു തിരിച്ചു ചോദിച്ചു! 📝😂\n\n👉 കല്യാണവീട്ടിൽ നിങ്ങളോട് ഏറ്റവും കൂടുതൽ ചോദിച്ച ചോദ്യം ഏതാ? 😂👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#relatives #keralawedding #exammarks #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
+    "yt_description": "കല്യാണവീട്ടിലെ ആ ഫേമസ് ചോദ്യം… ഇത്തവണ അപ്പു തിരിച്ചു ചോദിച്ചു! 📝😂\n\nAt a wedding every relative asks Appu his marks; he finally asks the loudest uncle about his own son's marks and the uncle disappears.\n\n👉 കല്യാണവീട്ടിൽ നിങ്ങളോട് ഏറ്റവും കൂടുതൽ ചോദിച്ച ചോദ്യം ഏതാ? 😂👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#relatives #keralawedding #exammarks #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-15T19:00 cartoon job written by hand (old zero-credit format)"
+  ]
+}

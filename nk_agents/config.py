@@ -92,6 +92,8 @@ class Settings:
     # daily posting slots, IST (comma separated HH:MM). Default: 2 reels a day.
     slots: list[str] = field(default_factory=lambda: [
         x.strip() for x in env("NK_SLOTS", "19:00,21:30").split(",") if x.strip()])
+    # plan Flow jobs only this far ahead; slots further out are left free (cartoon jobs are hand-written)
+    plan_horizon_hours: float = float(env("NK_PLAN_HORIZON_HOURS", "36"))
     min_seconds: float = float(env("NK_MIN_SECONDS", "18"))
     max_seconds: float = float(env("NK_MAX_SECONDS", "45"))
 

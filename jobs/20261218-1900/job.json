@@ -1,0 +1,303 @@
+{
+  "job_id": "20261218-1900",
+  "stage": "script_ok",
+  "publish_at": "2026-12-18T19:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "title_en": "The Last Piece of Fish",
+    "title_ml": "അവസാനത്തെ മീൻ കഷണം",
+    "premise": "Everyone politely refuses the last piece of fried fish at dinner; while they argue about who should take it, the cat takes it.",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      },
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      }
+    }
+  },
+  "script": {
+    "hook_text": "ഒരു മീൻ കഷണം, മൂന്ന് പേർ!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "line_ml": "ഊണ് മേശയിൽ ഒരു കഷണം മീൻ വറുത്തത് മാത്രം ബാക്കി!",
+        "cartoon": {
+          "bg": "dining",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "stand",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "stand",
+              "face": "neutral"
+            },
+            {
+              "who": "achan",
+              "x": 0.8,
+              "pose": "stand",
+              "face": "neutral",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "fish_plate",
+              "x": 0.5,
+              "y": 0.7,
+              "s": 0.9,
+              "front": true
+            }
+          ],
+          "fx": [
+            "sparkle"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "line_ml": "അച്ഛൻ പറഞ്ഞു, എനിക്ക് വയറു നിറഞ്ഞു, അപ്പു എടുത്തോ.",
+        "cartoon": {
+          "bg": "dining",
+          "time": "night",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.7,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "stand",
+              "face": "neutral",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "fish_plate",
+              "x": 0.5,
+              "y": 0.7,
+              "s": 0.8,
+              "front": true
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "speaker": "achan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "build",
+        "line_ml": "അപ്പു പറഞ്ഞു, വേണ്ട, അമ്മ എടുത്തോ. അമ്മ പറഞ്ഞു, എനിക്ക് വേണ്ട, അച്ഛൻ എടുത്തോ!",
+        "cartoon": {
+          "bg": "dining",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "point",
+              "face": "happy",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "point",
+              "face": "happy",
+              "flip": true
+            },
+            {
+              "who": "achan",
+              "x": 0.8,
+              "pose": "shrug",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "fish_plate",
+              "x": 0.5,
+              "y": 0.72,
+              "s": 0.8,
+              "front": true
+            }
+          ],
+          "fx": [
+            "question"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "line_ml": "പത്ത് മിനിറ്റ് ത്യാഗ മത്സരം! ആരും എടുക്കുന്നില്ല!",
+        "cartoon": {
+          "bg": "dining",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "hips",
+              "face": "angry",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "hips",
+              "face": "angry"
+            },
+            {
+              "who": "achan",
+              "x": 0.8,
+              "pose": "hips",
+              "face": "angry",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "fish_plate",
+              "x": 0.5,
+              "y": 0.72,
+              "s": 0.8,
+              "front": true
+            }
+          ],
+          "fx": [
+            "sweat:achan"
+          ],
+          "cam": "shake"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "line_ml": "അപ്പോഴാണ് മേശക്കടിയിൽ നിന്ന് ഒരാൾ വന്നത്. പൂച്ച! കഷണവും കൊണ്ട് ഒറ്റ ഓട്ടം!",
+        "cartoon": {
+          "bg": "dining",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "shock",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "shock",
+              "face": "shock"
+            },
+            {
+              "who": "achan",
+              "x": 0.8,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cat",
+              "x": 0.5,
+              "y": 0.8,
+              "s": 0.8,
+              "front": true,
+              "anim": "shake"
+            },
+            {
+              "kind": "fish_plate",
+              "x": 0.55,
+              "y": 0.62,
+              "s": 0.5,
+              "anim": "float"
+            }
+          ],
+          "fx": [
+            "exclaim:amma",
+            "lines"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "അവസാനത്തെ മീൻ കഷണം 🐟",
+    "yt_full_title": "അവസാനത്തെ മീൻ കഷണം 🐟 The Last Piece of Fish | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "അവസാനത്തെ മീൻ കഷണത്തിനായി ത്യാഗ മത്സരം… വിജയി ആരാണെന്ന് നോക്ക്! 🐟😂",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിൽ അവസാനത്തെ കഷണം ആരാ എടുക്കാറ്? 🐟👇",
+    "hashtags": [
+      "#fishfry",
+      "#keralafood",
+      "#family",
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#kerala",
+      "#nostalgia",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "fishfry",
+      "keralafood",
+      "family",
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "kerala",
+      "nostalgia",
+      "nattilekadhakal"
+    ],
+    "caption_full": "അവസാനത്തെ മീൻ കഷണം 🐟 The Last Piece of Fish\n\nഅവസാനത്തെ മീൻ കഷണത്തിനായി ത്യാഗ മത്സരം… വിജയി ആരാണെന്ന് നോക്ക്! 🐟😂\n\n👉 നിങ്ങളുടെ വീട്ടിൽ അവസാനത്തെ കഷണം ആരാ എടുക്കാറ്? 🐟👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#fishfry #keralafood #family #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
+    "yt_description": "അവസാനത്തെ മീൻ കഷണത്തിനായി ത്യാഗ മത്സരം… വിജയി ആരാണെന്ന് നോക്ക്! 🐟😂\n\nEveryone politely refuses the last piece of fried fish at dinner; while they argue about who should take it, the cat takes it.\n\n👉 നിങ്ങളുടെ വീട്ടിൽ അവസാനത്തെ കഷണം ആരാ എടുക്കാറ്? 🐟👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#fishfry #keralafood #family #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-18T19:00 cartoon job written by hand (old zero-credit format)"
+  ]
+}

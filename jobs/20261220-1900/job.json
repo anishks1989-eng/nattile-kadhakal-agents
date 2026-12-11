@@ -1,0 +1,245 @@
+{
+  "job_id": "20261220-1900",
+  "stage": "script_ok",
+  "publish_at": "2026-12-20T19:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "title_en": "The Jam Bottle Secret",
+    "title_ml": "ജാം കുപ്പിയിലെ രഹസ്യം",
+    "premise": "Appu finds a jam bottle in the kitchen and plans a secret feast; it holds Amma's homemade pickle, which is even better.",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      }
+    }
+  },
+  "script": {
+    "hook_text": "ജാം കുപ്പി! ആരും കാണുന്നില്ല!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "line_ml": "അടുക്കളയിലെ മുകളിലെ തട്ടിൽ ഒരു ജാം കുപ്പി! അപ്പുവിന്റെ കണ്ണ് തിളങ്ങി!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.4,
+              "pose": "point",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "jar",
+              "x": 0.72,
+              "y": 0.32,
+              "s": 0.6,
+              "label": "#e74c3c"
+            }
+          ],
+          "fx": [
+            "hearts:appu"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "line_ml": "അമ്മ കുളിക്കാൻ പോയ തക്കം നോക്കി അപ്പു കസേര വലിച്ചു കയറി.",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "sneak",
+              "face": "sly",
+              "anim": "tiptoe"
+            }
+          ],
+          "props": [
+            {
+              "kind": "chair",
+              "x": 0.45,
+              "y": 0.82,
+              "s": 1.0
+            },
+            {
+              "kind": "jar",
+              "x": 0.72,
+              "y": 0.32,
+              "s": 0.6,
+              "label": "#e74c3c"
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "build",
+        "line_ml": "ഒരു സ്പൂൺ നിറയെ എടുത്തു വായിലിട്ടു…",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "jar",
+              "hold": "appu",
+              "s": 0.5,
+              "at": 0.5,
+              "label": "#e74c3c"
+            }
+          ],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "line_ml": "അയ്യോ! എരിവ്! ഇത് ജാം അല്ല, അമ്മയുടെ മാങ്ങാ അച്ചാർ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "shock",
+              "face": "shock",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "jar",
+              "x": 0.75,
+              "y": 0.6,
+              "s": 0.6,
+              "label": "#e74c3c",
+              "anim": "shake"
+            }
+          ],
+          "fx": [
+            "exclaim:appu",
+            "sweat:appu",
+            "lines"
+          ],
+          "cam": "shake",
+          "speaker": "appu"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "line_ml": "അമ്മ വന്നു ചിരിച്ചു. ജാം കുപ്പിയിൽ ജാം ഇരിക്കുന്ന മലയാളി വീട് ഉണ്ടോ മോനേ?",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.7,
+              "pose": "hips",
+              "face": "happy",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "stand",
+              "face": "sad",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "jar",
+              "hold": "amma",
+              "s": 0.5,
+              "at": 0.55,
+              "label": "#e74c3c"
+            }
+          ],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "punch",
+          "speaker": "amma"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "ജാം കുപ്പിയിലെ രഹസ്യം 🫙",
+    "yt_full_title": "ജാം കുപ്പിയിലെ രഹസ്യം 🫙 The Jam Bottle Secret | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "ജാം കുപ്പി കണ്ടാൽ ജാം ആണെന്ന് വിചാരിക്കരുത്… മലയാളി വീട്ടിലെ ഏറ്റവും വലിയ ചതി! 🫙😂",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിലെ ജാം കുപ്പിയിൽ ഇപ്പോൾ എന്താണ്? 🫙👇",
+    "hashtags": [
+      "#pickle",
+      "#keralakitchen",
+      "#middleclass",
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#kerala",
+      "#nostalgia",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "pickle",
+      "keralakitchen",
+      "middleclass",
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "kerala",
+      "nostalgia",
+      "nattilekadhakal"
+    ],
+    "caption_full": "ജാം കുപ്പിയിലെ രഹസ്യം 🫙 The Jam Bottle Secret\n\nജാം കുപ്പി കണ്ടാൽ ജാം ആണെന്ന് വിചാരിക്കരുത്… മലയാളി വീട്ടിലെ ഏറ്റവും വലിയ ചതി! 🫙😂\n\n👉 നിങ്ങളുടെ വീട്ടിലെ ജാം കുപ്പിയിൽ ഇപ്പോൾ എന്താണ്? 🫙👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#pickle #keralakitchen #middleclass #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
+    "yt_description": "ജാം കുപ്പി കണ്ടാൽ ജാം ആണെന്ന് വിചാരിക്കരുത്… മലയാളി വീട്ടിലെ ഏറ്റവും വലിയ ചതി! 🫙😂\n\nAppu finds a jam bottle in the kitchen and plans a secret feast; it holds Amma's homemade pickle, which is even better.\n\n👉 നിങ്ങളുടെ വീട്ടിലെ ജാം കുപ്പിയിൽ ഇപ്പോൾ എന്താണ്? 🫙👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#pickle #keralakitchen #middleclass #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-20T19:00 cartoon job written by hand (old zero-credit format)"
+  ]
+}

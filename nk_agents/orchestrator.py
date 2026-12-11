@@ -23,13 +23,32 @@ from .job import IST, Job, all_jobs
 MAX_REWRITES = 3
 
 
+def is_cartoon(job: Job) -> bool:
+    """Hand-made zero-credit cartoon reels: rendered and posted from the Mac session, never by the cloud."""
+    return job.story.get("format") == "cartoon"
+
+
+def voice_cartoons() -> list[Job]:
+    """Make the Achird narration for cartoon jobs that do not have it yet (needs GEMINI_API_KEY)."""
+    done = []
+    for job in all_jobs():
+        if not is_cartoon(job) or job.voice or job.blocked:
+            continue
+        try:
+            audio_mixer.run(job)
+            done.append(job)
+        except Exception as e:   # quota etc.: the next run tries again
+            job.note(f"voice failed, will retry: {e}"[:300]); job.save()
+    return done
+
+
 def plan(publish_at: datetime, idea: str | None = None) -> Job:
     job_id = publish_at.strftime("%Y%m%d-%H%M")
     try:
         job = Job.create(publish_at)
     except FileExistsError:
         job = Job.load(job_id)          # resume a plan that failed half-way
-        if job.at_least("awaiting_clips") or job.blocked:
+        if job.at_least("awaiting_clips") or job.blocked or is_cartoon(job):
             raise SystemExit(f"{job_id} is already planned ({job.stage}); not touching it")
         job.stage, job.story, job.script, job.voice = "new", {}, {}, {}
         job.note("resuming an unfinished plan")
@@ -90,7 +109,7 @@ def produce(clips_root: Path, now: datetime | None = None) -> list[Job]:
     now = now or datetime.now(IST)
     done = []
     for job in all_jobs():
-        if job.blocked or job.stage == "published":
+        if job.blocked or job.stage == "published" or is_cartoon(job):
             continue
         at = datetime.fromisoformat(job.publish_at)
         if at < now - timedelta(hours=2):
@@ -142,7 +161,7 @@ def _free(slot: datetime) -> bool:
         j = Job.load(slot.strftime("%Y%m%d-%H%M"))
     except FileNotFoundError:
         return True
-    return not (j.at_least("awaiting_clips") or j.blocked)   # unfinished plan: resume it
+    return not (j.at_least("awaiting_clips") or j.blocked or is_cartoon(j))   # unfinished plan: resume it
 
 
 def next_slots(count: int | None = None, now: datetime | None = None) -> list[datetime]:
@@ -156,6 +175,8 @@ def next_slots(count: int | None = None, now: datetime | None = None) -> list[da
         for hm in sorted(SETTINGS.slots):
             h, m = (int(x) for x in hm.split(":"))
             slot = day.replace(hour=h, minute=m)
+            if slot > now + timedelta(hours=SETTINGS.plan_horizon_hours):
+                return out
             if slot > now + timedelta(hours=4) and _free(slot):
                 out.append(slot)
                 if len(out) == count:
@@ -178,6 +199,8 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("publish"); p.add_argument("job_id")
     p = sub.add_parser("produce"); p.add_argument("--clips-root", default="media/jobs")
     sub.add_parser("status")
+    sub.add_parser("voice")
+    p = sub.add_parser("cartoon"); p.add_argument("job_id"); p.add_argument("--out")
     a = ap.parse_args(argv)
 
     if a.cmd == "plan":
@@ -207,6 +230,13 @@ def main(argv: list[str] | None = None) -> int:
         return 1 if any(j.blocked for j in jobs) else 0
     elif a.cmd == "status":
         status()
+    elif a.cmd == "voice":
+        for j in voice_cartoons():
+            print(j.job_id, j.stage)
+    elif a.cmd == "cartoon":
+        from .agents import cartoon
+        j = Job.load(a.job_id)
+        print(cartoon.render(j, Path(a.out) if a.out else None))
     return 0
 
 

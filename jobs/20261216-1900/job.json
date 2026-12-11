@@ -1,0 +1,248 @@
+{
+  "job_id": "20261216-1900",
+  "stage": "script_ok",
+  "publish_at": "2026-12-16T19:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "title_en": "The Gas Cylinder Shake",
+    "title_ml": "ഗ്യാസ് കുറ്റി കുലുക്കൽ",
+    "premise": "The gas runs out mid-cooking; Achan tilts and shakes the cylinder for one more week of cooking, a family tradition.",
+    "cast": {
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      },
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      },
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      }
+    }
+  },
+  "script": {
+    "hook_text": "ഗ്യാസ് തീർന്നു! ചോറ് പകുതി!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "line_ml": "ചോറ് പകുതി വെന്തപ്പോൾ… പ്ഫ്! ഗ്യാസ് തീർന്നു!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.4,
+              "pose": "shock",
+              "face": "shock",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cylinder",
+              "x": 0.78,
+              "y": 0.76,
+              "s": 0.9
+            }
+          ],
+          "fx": [
+            "exclaim:amma",
+            "lines"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "line_ml": "അമ്മ വിളിച്ചു, ഏയ്, ഗ്യാസ് കഴിഞ്ഞു! ബുക്ക് ചെയ്തിട്ട് പത്ത് ദിവസം ആയി!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.35,
+              "pose": "hips",
+              "face": "angry",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "cylinder",
+              "x": 0.75,
+              "y": 0.76,
+              "s": 0.9
+            }
+          ],
+          "fx": [
+            "sweat:amma"
+          ],
+          "cam": "zoom_in",
+          "speaker": "amma"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "build",
+        "line_ml": "അച്ഛൻ വന്നു, ഒരു ഡോക്ടറെ പോലെ കുറ്റി പരിശോധിച്ചു.",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "think",
+              "face": "neutral",
+              "look": "right"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cylinder",
+              "x": 0.75,
+              "y": 0.76,
+              "s": 0.9
+            }
+          ],
+          "fx": [
+            "question:achan"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "line_ml": "പിന്നെ അച്ഛന്റെ സ്പെഷ്യൽ ടെക്നിക്! ചെരിച്ച്, കുലുക്കി, ഒരു ഡാൻസ്!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "angry",
+              "anim": "shake"
+            },
+            {
+              "who": "appu",
+              "x": 0.85,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cylinder",
+              "hold": "achan",
+              "s": 0.7,
+              "at": 0.45,
+              "anim": "shake"
+            }
+          ],
+          "fx": [
+            "lines"
+          ],
+          "cam": "shake"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "line_ml": "ദാ തീ കത്തി! ആ കുറ്റിയിൽ ഒരാഴ്ച കൂടി പാചകം നടന്നു! ഗ്യാസ് വണ്ടി വന്നപ്പോഴും തീർന്നിട്ടില്ല!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.3,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "bounce",
+              "flip": true
+            },
+            {
+              "who": "achan",
+              "x": 0.72,
+              "pose": "hips",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "lamp",
+              "x": 0.5,
+              "y": 0.62,
+              "s": 0.8
+            }
+          ],
+          "fx": [
+            "sparkle:achan"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "ഗ്യാസ് കുറ്റി കുലുക്കൽ 🔥",
+    "yt_full_title": "ഗ്യാസ് കുറ്റി കുലുക്കൽ 🔥 The Gas Cylinder Shake | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "ഗ്യാസ് തീർന്നാൽ അച്ഛന്റെ സ്പെഷ്യൽ ടെക്നിക്… ചെരിക്കൽ, കുലുക്കൽ! 🔥😂",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിലും ഗ്യാസ് കുറ്റി കുലുക്കാറുണ്ടോ? സത്യം പറ 😂👇",
+    "hashtags": [
+      "#gascylinder",
+      "#keralakitchen",
+      "#middleclass",
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#kerala",
+      "#nostalgia",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "gascylinder",
+      "keralakitchen",
+      "middleclass",
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "kerala",
+      "nostalgia",
+      "nattilekadhakal"
+    ],
+    "caption_full": "ഗ്യാസ് കുറ്റി കുലുക്കൽ 🔥 The Gas Cylinder Shake\n\nഗ്യാസ് തീർന്നാൽ അച്ഛന്റെ സ്പെഷ്യൽ ടെക്നിക്… ചെരിക്കൽ, കുലുക്കൽ! 🔥😂\n\n👉 നിങ്ങളുടെ വീട്ടിലും ഗ്യാസ് കുറ്റി കുലുക്കാറുണ്ടോ? സത്യം പറ 😂👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#gascylinder #keralakitchen #middleclass #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
+    "yt_description": "ഗ്യാസ് തീർന്നാൽ അച്ഛന്റെ സ്പെഷ്യൽ ടെക്നിക്… ചെരിക്കൽ, കുലുക്കൽ! 🔥😂\n\nThe gas runs out mid-cooking; Achan tilts and shakes the cylinder for one more week of cooking, a family tradition.\n\n👉 നിങ്ങളുടെ വീട്ടിലും ഗ്യാസ് കുറ്റി കുലുക്കാറുണ്ടോ? സത്യം പറ 😂👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#gascylinder #keralakitchen #middleclass #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-16T19:00 cartoon job written by hand (old zero-credit format)"
+  ]
+}

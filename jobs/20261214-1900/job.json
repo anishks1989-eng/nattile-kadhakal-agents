@@ -1,0 +1,270 @@
+{
+  "job_id": "20261214-1900",
+  "stage": "script_ok",
+  "publish_at": "2026-12-14T19:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "title_en": "The Gulf Bag",
+    "title_ml": "ഗൾഫ് പെട്ടി",
+    "premise": "Maaman returns from the Gulf; everyone waits for the big suitcase to open. Appu dreams of a video game and gets a pen.",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "maaman": {
+        "type": "man",
+        "shirt": "#ecf0f1",
+        "lower": "#34495e"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      }
+    }
+  },
+  "script": {
+    "hook_text": "ഗൾഫ് പെട്ടി തുറക്കുന്നു!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "line_ml": "ഗൾഫിൽ നിന്ന് മാമൻ വന്നു! വീട് മുഴുവൻ ആ വലിയ പെട്ടിക്ക് ചുറ്റും!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            },
+            {
+              "who": "maaman",
+              "x": 0.7,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "suitcase",
+              "x": 0.5,
+              "y": 0.8,
+              "s": 1.0,
+              "front": true
+            }
+          ],
+          "fx": [
+            "sparkle"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "line_ml": "അപ്പു സ്വപ്നം കണ്ടു, വീഡിയോ ഗെയിം, റിമോട്ട് കാർ, ഒരു വാച്ച്!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.5,
+              "pose": "think",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "watch",
+              "x": 0.25,
+              "y": 0.38,
+              "s": 0.6,
+              "anim": "float"
+            },
+            {
+              "kind": "phone",
+              "x": 0.75,
+              "y": 0.38,
+              "s": 0.6,
+              "anim": "float"
+            }
+          ],
+          "fx": [
+            "hearts:appu"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "build",
+        "line_ml": "ആദ്യം അമ്മയ്ക്ക് സാരി, പിന്നെ എല്ലാവർക്കും സെന്റ്. വീട് മുഴുവൻ ഗൾഫ് മണം!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "happy",
+              "flip": true
+            },
+            {
+              "who": "maaman",
+              "x": 0.72,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "perfume",
+              "hold": "maaman",
+              "s": 0.5,
+              "at": 0.5
+            },
+            {
+              "kind": "suitcase",
+              "x": 0.5,
+              "y": 0.84,
+              "s": 0.9,
+              "front": true
+            }
+          ],
+          "fx": [
+            "sparkle:amma"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "line_ml": "അവസാനം മാമൻ പറഞ്ഞു, അപ്പൂ, നിനക്ക് ഒരു സ്പെഷ്യൽ സാധനം!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "stand",
+              "face": "shock",
+              "flip": true,
+              "anim": "tremble"
+            },
+            {
+              "who": "maaman",
+              "x": 0.7,
+              "pose": "hold",
+              "face": "sly",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "suitcase",
+              "x": 0.5,
+              "y": 0.84,
+              "s": 0.9,
+              "front": true
+            }
+          ],
+          "fx": [
+            "question:appu"
+          ],
+          "cam": "zoom_in",
+          "speaker": "maaman"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "line_ml": "ഒരു പേന! നാല് കളർ ഉള്ള പേന! പക്ഷേ ക്ലാസിൽ അപ്പു ആയിരുന്നു രാജാവ്!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.5,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "pen",
+              "x": 0.5,
+              "y": 0.42,
+              "s": 0.9,
+              "anim": "float"
+            }
+          ],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "ഗൾഫ് പെട്ടി 🧳",
+    "yt_full_title": "ഗൾഫ് പെട്ടി 🧳 The Gulf Bag | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "ഗൾഫ് പെട്ടി തുറക്കുമ്പോൾ ഉള്ള ആ ടെൻഷൻ… അപ്പുവിന് കിട്ടിയത്? 🧳😂",
+    "question_ml": "ഗൾഫിൽ നിന്ന് നിങ്ങൾക്ക് കിട്ടിയ ആദ്യ സമ്മാനം എന്തായിരുന്നു? 🧳👇",
+    "hashtags": [
+      "#gulfmalayali",
+      "#gulfbag",
+      "#90skids",
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#kerala",
+      "#nostalgia",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "gulfmalayali",
+      "gulfbag",
+      "90skids",
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "kerala",
+      "nostalgia",
+      "nattilekadhakal"
+    ],
+    "caption_full": "ഗൾഫ് പെട്ടി 🧳 The Gulf Bag\n\nഗൾഫ് പെട്ടി തുറക്കുമ്പോൾ ഉള്ള ആ ടെൻഷൻ… അപ്പുവിന് കിട്ടിയത്? 🧳😂\n\n👉 ഗൾഫിൽ നിന്ന് നിങ്ങൾക്ക് കിട്ടിയ ആദ്യ സമ്മാനം എന്തായിരുന്നു? 🧳👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#gulfmalayali #gulfbag #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
+    "yt_description": "ഗൾഫ് പെട്ടി തുറക്കുമ്പോൾ ഉള്ള ആ ടെൻഷൻ… അപ്പുവിന് കിട്ടിയത്? 🧳😂\n\nMaaman returns from the Gulf; everyone waits for the big suitcase to open. Appu dreams of a video game and gets a pen.\n\n👉 ഗൾഫിൽ നിന്ന് നിങ്ങൾക്ക് കിട്ടിയ ആദ്യ സമ്മാനം എന്തായിരുന്നു? 🧳👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#gulfmalayali #gulfbag #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-14T19:00 cartoon job written by hand (old zero-credit format)"
+  ]
+}

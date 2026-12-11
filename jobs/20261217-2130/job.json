@@ -1,0 +1,249 @@
+{
+  "job_id": "20261217-2130",
+  "stage": "script_ok",
+  "publish_at": "2026-12-17T21:30:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "title_en": "Be Kind, Rewind",
+    "title_ml": "കാസറ്റ് റീവൈൻഡ്",
+    "premise": "Appu returns a rented video cassette without rewinding; the shop owner lectures him, then plays his own tape, which is also not rewound.",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "shopman": {
+        "type": "man",
+        "shirt": "#e74c3c",
+        "lower": "lungi"
+      }
+    }
+  },
+  "script": {
+    "hook_text": "കാസറ്റ് റീവൈൻഡ് ചെയ്തോ?",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "line_ml": "പണ്ട് വീഡിയോ കാസറ്റ് വാടകയ്ക്ക് എടുക്കുന്നത് ഒരു ഉത്സവം ആയിരുന്നു!",
+        "cartoon": {
+          "bg": "shop",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.5,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cassette",
+              "x": 0.5,
+              "y": 0.42,
+              "s": 0.8,
+              "anim": "float"
+            }
+          ],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "line_ml": "രാത്രി മുഴുവൻ സിനിമ കണ്ടു. രാവിലെ അപ്പു കാസറ്റ് തിരിച്ചു കൊടുക്കാൻ ഓടി.",
+        "cartoon": {
+          "bg": "shop",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.1,
+              "pose": "hold",
+              "face": "happy",
+              "to_x": 0.45,
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cassette",
+              "hold": "appu",
+              "s": 0.5,
+              "at": 0.5
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "build",
+        "line_ml": "കടക്കാരൻ ചേട്ടൻ ചോദിച്ചു, റീവൈൻഡ് ചെയ്തോ? അഞ്ചു രൂപ ഫൈൻ!",
+        "cartoon": {
+          "bg": "shop",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "shopman",
+              "x": 0.72,
+              "pose": "point",
+              "face": "angry",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cassette",
+              "hold": "appu",
+              "s": 0.5,
+              "at": 0.5
+            }
+          ],
+          "fx": [
+            "exclaim:appu"
+          ],
+          "cam": "zoom_in",
+          "speaker": "shopman"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "line_ml": "ചേട്ടൻ ഒരു ക്ലാസ് എടുത്തു, കാസറ്റ് എപ്പോഴും തുടക്കത്തിൽ ആക്കി വെക്കണം!",
+        "cartoon": {
+          "bg": "shop",
+          "time": "day",
+          "chars": [
+            {
+              "who": "shopman",
+              "x": 0.6,
+              "pose": "point",
+              "face": "angry",
+              "look": "left",
+              "anim": "nod"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "stand",
+              "face": "sad",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "cassette",
+              "x": 0.45,
+              "y": 0.42,
+              "s": 0.6,
+              "anim": "float"
+            }
+          ],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "zoom_in",
+          "speaker": "shopman"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "line_ml": "എന്നിട്ട് സ്വന്തം കാസറ്റ് ഇട്ടു… അത് തുടങ്ങിയത് സിനിമയുടെ ക്ലൈമാക്സിൽ നിന്ന്!",
+        "cartoon": {
+          "bg": "shop",
+          "time": "day",
+          "chars": [
+            {
+              "who": "shopman",
+              "x": 0.65,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "hips",
+              "face": "sly",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "tv",
+              "x": 0.45,
+              "y": 0.5,
+              "s": 0.8
+            }
+          ],
+          "fx": [
+            "exclaim:shopman",
+            "lines"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "കാസറ്റ് റീവൈൻഡ് 📼",
+    "yt_full_title": "കാസറ്റ് റീവൈൻഡ് 📼 Be Kind, Rewind | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "കാസറ്റ് റീവൈൻഡ് ചെയ്യാതെ കൊടുത്താൽ ഫൈൻ… പക്ഷേ കടക്കാരന്റെ കാസറ്റോ? 📼😂",
+    "question_ml": "നിങ്ങൾ അവസാനം വാടകയ്ക്ക് എടുത്ത കാസറ്റ് ഏത് സിനിമയായിരുന്നു? 📼👇",
+    "hashtags": [
+      "#videocassette",
+      "#90skids",
+      "#nostalgia",
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#kerala",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "videocassette",
+      "90skids",
+      "nostalgia",
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "kerala",
+      "nattilekadhakal"
+    ],
+    "caption_full": "കാസറ്റ് റീവൈൻഡ് 📼 Be Kind, Rewind\n\nകാസറ്റ് റീവൈൻഡ് ചെയ്യാതെ കൊടുത്താൽ ഫൈൻ… പക്ഷേ കടക്കാരന്റെ കാസറ്റോ? 📼😂\n\n👉 നിങ്ങൾ അവസാനം വാടകയ്ക്ക് എടുത്ത കാസറ്റ് ഏത് സിനിമയായിരുന്നു? 📼👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#videocassette #90skids #nostalgia #malayalam #malayalamcomedy #malayalamcartoon #kerala #nattilekadhakal #reels",
+    "yt_description": "കാസറ്റ് റീവൈൻഡ് ചെയ്യാതെ കൊടുത്താൽ ഫൈൻ… പക്ഷേ കടക്കാരന്റെ കാസറ്റോ? 📼😂\n\nAppu returns a rented video cassette without rewinding; the shop owner lectures him, then plays his own tape, which is also not rewound.\n\n👉 നിങ്ങൾ അവസാനം വാടകയ്ക്ക് എടുത്ത കാസറ്റ് ഏത് സിനിമയായിരുന്നു? 📼👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#videocassette #90skids #nostalgia #malayalam #malayalamcomedy #malayalamcartoon #kerala #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-17T21:30 cartoon job written by hand (old zero-credit format)"
+  ]
+}

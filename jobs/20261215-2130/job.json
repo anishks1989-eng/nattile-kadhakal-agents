@@ -1,0 +1,253 @@
+{
+  "job_id": "20261215-2130",
+  "stage": "script_ok",
+  "publish_at": "2026-12-15T21:30:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "title_en": "The Motor Switch",
+    "title_ml": "മോട്ടോർ സ്വിച്ച്",
+    "premise": "Achan switches on the water motor and posts Appu at the tank tap to shout when it overflows; the whole street ends up shouting.",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      },
+      "neighbour": {
+        "type": "woman",
+        "shirt": "#e67e22",
+        "lower": "saree"
+      }
+    }
+  },
+  "script": {
+    "hook_text": "മോട്ടോർ ഓൺ! ടാങ്ക് കാവൽ!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "line_ml": "രാവിലെ അച്ഛൻ മോട്ടോർ ഓൺ ആക്കി. ഇനി തുടങ്ങുന്നു വീട്ടിലെ ഏറ്റവും വലിയ ഡ്യൂട്ടി!",
+        "cartoon": {
+          "bg": "yard",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.4,
+              "pose": "point",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tap",
+              "x": 0.75,
+              "y": 0.6,
+              "s": 0.8
+            }
+          ],
+          "fx": [
+            "sparkle:achan"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "line_ml": "അപ്പുവിന്റെ ജോലി, ടാങ്ക് നിറഞ്ഞ് വെള്ളം വരുമ്പോൾ ഉറക്കെ വിളിച്ചു പറയണം!",
+        "cartoon": {
+          "bg": "yard",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.4,
+              "pose": "hips",
+              "face": "happy"
+            },
+            {
+              "who": "achan",
+              "x": 0.75,
+              "pose": "point",
+              "face": "neutral",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tap",
+              "x": 0.15,
+              "y": 0.6,
+              "s": 0.8
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "speaker": "achan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "build",
+        "line_ml": "അര മണിക്കൂർ കാത്തിരുന്നു. ഒന്നും വരുന്നില്ല. അപ്പു ഉറക്കം തൂങ്ങി.",
+        "cartoon": {
+          "bg": "yard",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "stand",
+              "face": "sleep",
+              "anim": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tap",
+              "x": 0.15,
+              "y": 0.6,
+              "s": 0.8
+            },
+            {
+              "kind": "chair",
+              "x": 0.45,
+              "y": 0.8,
+              "s": 1.0
+            }
+          ],
+          "fx": [
+            "zzz:appu"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "line_ml": "പെട്ടെന്ന് അയൽവക്കത്തെ ചേച്ചി ഓടി വന്നു വിളിച്ചു, വെള്ളം പോകുന്നേ!",
+        "cartoon": {
+          "bg": "yard",
+          "time": "day",
+          "chars": [
+            {
+              "who": "neighbour",
+              "x": 0.7,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tap",
+              "x": 0.2,
+              "y": 0.6,
+              "s": 0.8,
+              "label": "on"
+            }
+          ],
+          "fx": [
+            "exclaim:neighbour",
+            "lines"
+          ],
+          "cam": "shake",
+          "speaker": "neighbour"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "line_ml": "അച്ഛൻ ഓടി വന്നപ്പോൾ മുറ്റം മുഴുവൻ സ്വിമ്മിംഗ് പൂൾ! അപ്പു അപ്പോഴും നല്ല ഉറക്കത്തിൽ!",
+        "cartoon": {
+          "bg": "yard",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.7,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "stand",
+              "face": "sleep",
+              "anim": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tap",
+              "x": 0.12,
+              "y": 0.6,
+              "s": 0.8,
+              "label": "on"
+            }
+          ],
+          "fx": [
+            "zzz:appu",
+            "exclaim:achan"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "മോട്ടോർ സ്വിച്ച് 💧",
+    "yt_full_title": "മോട്ടോർ സ്വിച്ച് 💧 The Motor Switch | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "മോട്ടോർ ഓൺ ആക്കിയാൽ പിന്നെ ടാങ്ക് കാവൽ… ഓരോ വീട്ടിലും ഒരു അപ്പു ഉണ്ട്! 💧😂",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിലെ മോട്ടോർ ഡ്യൂട്ടി ആരുടേതായിരുന്നു? 💧👇",
+    "hashtags": [
+      "#watertank",
+      "#keralahome",
+      "#middleclass",
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#kerala",
+      "#nostalgia",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "watertank",
+      "keralahome",
+      "middleclass",
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "kerala",
+      "nostalgia",
+      "nattilekadhakal"
+    ],
+    "caption_full": "മോട്ടോർ സ്വിച്ച് 💧 The Motor Switch\n\nമോട്ടോർ ഓൺ ആക്കിയാൽ പിന്നെ ടാങ്ക് കാവൽ… ഓരോ വീട്ടിലും ഒരു അപ്പു ഉണ്ട്! 💧😂\n\n👉 നിങ്ങളുടെ വീട്ടിലെ മോട്ടോർ ഡ്യൂട്ടി ആരുടേതായിരുന്നു? 💧👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#watertank #keralahome #middleclass #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
+    "yt_description": "മോട്ടോർ ഓൺ ആക്കിയാൽ പിന്നെ ടാങ്ക് കാവൽ… ഓരോ വീട്ടിലും ഒരു അപ്പു ഉണ്ട്! 💧😂\n\nAchan switches on the water motor and posts Appu at the tank tap to shout when it overflows; the whole street ends up shouting.\n\n👉 നിങ്ങളുടെ വീട്ടിലെ മോട്ടോർ ഡ്യൂട്ടി ആരുടേതായിരുന്നു? 💧👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#watertank #keralahome #middleclass #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-15T21:30 cartoon job written by hand (old zero-credit format)"
+  ]
+}

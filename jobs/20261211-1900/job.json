@@ -24,7 +24,29 @@
       }
     ],
     "why_it_works": "Every middle-class Malayali viewer instantly remembers the excruciating torture of unpeeling cello tape slowly while Amma watches over their shoulder to save the shiny paper.",
-    "source_idea": ""
+    "source_idea": "",
+    "cast": {
+      "kiran": {
+        "type": "boy",
+        "shirt": "#2ecc71",
+        "lower": "#34495e"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#f1c40f",
+        "lower": "saree"
+      },
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      },
+      "cousin": {
+        "type": "girl",
+        "shirt": "#e84393"
+      }
+    },
+    "format": "cartoon"
   },
   "script": {
     "hook_text": "കവർ കീറരുത്! സൂക്ഷിച്ച് എടുക്ക്!",
@@ -35,35 +57,232 @@
         "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Amma (Sujatha), a 40-year-old Malayali woman in a traditional yellow cotton saree, hair tied in a neat bun, small bindi, dramatically lunging forward to hold the hands of Kiran, a 10-year-old boy with messy black hair wearing a bright green t-shirt, who is holding a bright glossy birthday gift box, expressive shocked face on Kiran, living room background, vertical 9:16 composition.",
         "video_prompt": "Amma gently holding Kiran's hands with wide dramatic expression, camera slow push in, soft ambient living room background sounds, playful atmosphere, no dialogue.",
         "line_ml": "അയ്യോ കവർ കീറരുത്! അത് വേറെ ആളുകൾക്ക് സമ്മാനം കൊടുക്കാൻ വെച്ചതാ!",
-        "on_screen_text": "കവർ കീറരുത്! സൂക്ഷിച്ച് എടുക്ക്!"
+        "on_screen_text": "കവർ കീറരുത്! സൂക്ഷിച്ച് എടുക്ക്!",
+        "cartoon": {
+          "bg": "living_room",
+          "speaker": "amma",
+          "chars": [
+            {
+              "who": "kiran",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.68,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "gift",
+              "hold": "kiran",
+              "s": 0.7,
+              "at": 0.45
+            }
+          ],
+          "fx": [
+            "exclaim:amma",
+            "lines"
+          ],
+          "cam": "punch",
+          "focus_x": 0.5
+        }
       },
       {
         "id": "S2",
         "purpose": "setup",
         "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Kiran, a 10-year-old boy in a bright green t-shirt with messy black hair, carefully peeling transparent sellotape from a glossy wrapping paper millimeter by millimeter with extreme focus, Amma (Sujatha), a 40-year-old Malayali woman in a traditional yellow cotton saree, watching closely like an inspector, vertical 9:16 composition.",
         "video_prompt": "Kiran slowly peeling tape off paper, Amma watching approvingly, gentle subtle head nod, soft background room hum, no dialogue.",
-        "line_ml": "ടേപ്പ് ഓരോ മില്ലീമീറ്ററായി ഇളക്കണം, പേപ്പറിൽ ഒരു വര പോലും വീഴരുത്!"
+        "line_ml": "ടേപ്പ് ഓരോ മില്ലീമീറ്ററായി ഇളക്കണം, പേപ്പറിൽ ഒരു വര പോലും വീഴരുത്!",
+        "cartoon": {
+          "bg": "living_room",
+          "speaker": "amma",
+          "chars": [
+            {
+              "who": "kiran",
+              "x": 0.36,
+              "pose": "hold",
+              "face": "neutral",
+              "flip": true,
+              "anim": "tremble"
+            },
+            {
+              "who": "amma",
+              "x": 0.72,
+              "pose": "point",
+              "face": "angry",
+              "look": "left",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "wrapper",
+              "hold": "kiran",
+              "s": 0.7,
+              "at": 0.45
+            },
+            {
+              "kind": "sign",
+              "x": 0.36,
+              "y": 0.47,
+              "s": 0.6,
+              "label": "1 mm"
+            }
+          ],
+          "fx": [
+            "sweat:kiran"
+          ],
+          "cam": "zoom_in"
+        }
       },
       {
         "id": "S3",
         "purpose": "plan",
         "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Amma (Sujatha), a 40-year-old Malayali woman in a yellow cotton saree, carefully folding the glossy gift wrapper and placing it inside a wooden almirah full of ironed clothes, while Achan (Raman), a 45-year-old Malayali man in a white lungi and navy blue striped shirt with classic thick moustache, watches with a smile while folding a newspaper, vertical 9:16 composition.",
         "video_prompt": "Amma neatly sliding folded paper into shelf, Achan smiling in background, subtle movement, ambient fan sound, no dialogue.",
-        "line_ml": "ഇനി ഇത് അടുത്ത കല്യാണത്തിന് ആർക്കെങ്കിലും കൊടുക്കാൻ അലമാരയിൽ സൂക്ഷിക്കാം!"
+        "line_ml": "ഇനി ഇത് അടുത്ത കല്യാണത്തിന് ആർക്കെങ്കിലും കൊടുക്കാൻ അലമാരയിൽ സൂക്ഷിക്കാം!",
+        "cartoon": {
+          "bg": "bedroom",
+          "speaker": "amma",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.4,
+              "pose": "hold",
+              "face": "happy",
+              "anim": "nod"
+            },
+            {
+              "who": "achan",
+              "x": 0.78,
+              "pose": "stand",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "almirah",
+              "x": 0.13,
+              "y": 0.72,
+              "s": 1.6
+            },
+            {
+              "kind": "wrapper",
+              "hold": "amma",
+              "s": 0.6,
+              "at": 0.5
+            }
+          ],
+          "fx": [
+            "sparkle:amma"
+          ],
+          "cam": "zoom_in"
+        }
       },
       {
         "id": "S4",
         "purpose": "reveal",
         "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala wedding hall background, Kiran, a 10-year-old boy in a bright green t-shirt with messy black hair, sitting at a wedding function with Achan (Raman) in navy blue striped shirt and white lungi, watching a cousin open a gift box wrapped in the exact same glossy shiny wrapper, vertical 9:16 composition.",
         "video_prompt": "Cousin unwrapping gift box carefully, Kiran leaning forward with curiosity, light wedding hall crowd murmur, no dialogue.",
-        "line_ml": "രണ്ടു മാസം കഴിഞ്ഞ് അടുത്ത കല്യാണത്തിന് പോയപ്പോൾ ദാ വരുന്നു ആ സെയിം കവർ!"
+        "line_ml": "രണ്ടു മാസം കഴിഞ്ഞ് അടുത്ത കല്യാണത്തിന് പോയപ്പോൾ ദാ വരുന്നു ആ സെയിം കവർ!",
+        "cartoon": {
+          "bg": "hall",
+          "speaker": "kiran",
+          "chars": [
+            {
+              "who": "kiran",
+              "x": 0.22,
+              "pose": "stand",
+              "face": "neutral",
+              "look": "right"
+            },
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "stand",
+              "face": "neutral",
+              "look": "right"
+            },
+            {
+              "who": "cousin",
+              "x": 0.78,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left",
+              "talk": false
+            }
+          ],
+          "props": [
+            {
+              "kind": "gift",
+              "hold": "cousin",
+              "s": 0.65,
+              "at": 0.45
+            }
+          ],
+          "fx": [
+            "question:kiran"
+          ],
+          "cam": "zoom_in",
+          "focus_x": 0.7
+        }
       },
       {
         "id": "S5",
         "purpose": "twist",
         "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, close-up of the opened gift box showing the same glossy paper, with Kiran's old birthday greeting card still taped on the inside of the wrapper, Kiran, a 10-year-old boy with messy black hair wearing a bright green t-shirt, staring wide-eyed in hilarious shock with hands near his mouth, vertical 9:16 composition.",
         "video_prompt": "Focus shifts from old birthday card taped inside wrapper to Kiran's shocked head-scratching reaction, playful camera shake, soft ambient sound, no dialogue.",
-        "line_ml": "അതിന്റെ ഉള്ളിൽ എന്റെ പഴയ ബർത്ത്ഡേ കാർഡ് വരെ ബാക്കിയുണ്ട്! ചുറ്റിത്തിരിഞ്ഞ് നമുക്ക് തന്നെ കിട്ടി!"
+        "line_ml": "അതിന്റെ ഉള്ളിൽ എന്റെ പഴയ ബർത്ത്ഡേ കാർഡ് വരെ ബാക്കിയുണ്ട്! ചുറ്റിത്തിരിഞ്ഞ് നമുക്ക് തന്നെ കിട്ടി!",
+        "cartoon": {
+          "bg": "hall",
+          "speaker": "kiran",
+          "chars": [
+            {
+              "who": "kiran",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock",
+              "anim": "tremble"
+            },
+            {
+              "who": "cousin",
+              "x": 0.75,
+              "pose": "hold",
+              "face": "neutral",
+              "look": "left",
+              "talk": false
+            }
+          ],
+          "props": [
+            {
+              "kind": "card",
+              "x": 0.55,
+              "y": 0.42,
+              "s": 0.9,
+              "anim": "float"
+            },
+            {
+              "kind": "wrapper",
+              "hold": "cousin",
+              "s": 0.6,
+              "at": 0.45
+            }
+          ],
+          "fx": [
+            "exclaim:kiran",
+            "lines"
+          ],
+          "cam": "punch",
+          "focus_x": 0.4
+        }
       }
     ],
     "yt_title": "ഗിഫ്റ്റ് പേപ്പർ കവറിന്റെ രഹസ്യം! 🎁😂",
@@ -112,7 +331,7 @@
     }
   },
   "clips": [],
-  "final": "",
+  "final": "final.mp4",
   "published": {},
   "checks": [
     {
@@ -133,6 +352,7 @@
     "2026-12-11T10:42:15+05:30 stage -> scripted",
     "2026-12-11T10:42:19+05:30 stage -> script_ok",
     "2026-12-11T10:43:01+05:30 stage -> voiced",
-    "2026-12-11T10:43:01+05:30 stage -> awaiting_clips"
+    "2026-12-11T10:43:01+05:30 stage -> awaiting_clips",
+    "2026-12-11T13:05:00+05:30 re-made as a zero-credit cartoon; posted from the Mac in Chrome"
   ]
 }

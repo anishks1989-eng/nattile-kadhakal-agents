@@ -1,0 +1,241 @@
+{
+  "job_id": "20261219-2130",
+  "stage": "script_ok",
+  "publish_at": "2026-12-19T21:30:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "title_en": "Mosquito Bat Champion",
+    "title_ml": "കൊതുക് ബാറ്റ് ചാമ്പ്യൻ",
+    "premise": "Achan buys an electric mosquito bat and practises like a tennis star all evening; at night the mosquitoes bite only him while everyone else sleeps under the net.",
+    "cast": {
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      },
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      }
+    }
+  },
+  "script": {
+    "hook_text": "അച്ഛന്റെ പുതിയ ആയുധം!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "line_ml": "അച്ഛൻ ഒരു പുതിയ ആയുധം വാങ്ങി വന്നു. കൊതുക് ബാറ്റ്!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "mosquito_bat",
+              "x": 0.72,
+              "y": 0.38,
+              "s": 0.7,
+              "anim": "float"
+            }
+          ],
+          "fx": [
+            "sparkle:achan"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "line_ml": "ഇനി ഈ വീട്ടിൽ ഒരു കൊതുകും ജീവനോടെ ഉണ്ടാവില്ല! അച്ഛൻ പ്രഖ്യാപിച്ചു.",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "point",
+              "face": "angry",
+              "look": "right"
+            },
+            {
+              "who": "appu",
+              "x": 0.18,
+              "pose": "stand",
+              "face": "shock",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "mosquito_bat",
+              "hold": "achan",
+              "s": 0.55,
+              "at": 0.6
+            }
+          ],
+          "fx": [
+            "exclaim:achan"
+          ],
+          "cam": "zoom_in",
+          "speaker": "achan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "build",
+        "line_ml": "വൈകുന്നേരം മുഴുവൻ ടെന്നീസ് സ്റ്റാറിനെ പോലെ പ്രാക്ടീസ്! ടപ്പ് ടപ്പ്!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "happy",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "mosquito_bat",
+              "hold": "achan",
+              "s": 0.6,
+              "at": 0.6,
+              "anim": "shake"
+            }
+          ],
+          "fx": [
+            "lines"
+          ],
+          "cam": "shake"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "line_ml": "രാത്രി അമ്മയും അപ്പുവും കൊതുകുവലയ്ക്കുള്ളിൽ സുഖമായി ഉറങ്ങി.",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "night",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.55,
+              "pose": "stand",
+              "face": "sleep",
+              "anim": "nod"
+            },
+            {
+              "who": "appu",
+              "x": 0.8,
+              "pose": "stand",
+              "face": "sleep",
+              "anim": "nod"
+            }
+          ],
+          "props": [],
+          "fx": [
+            "zzz:appu"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "line_ml": "കൊതുകുകൾ എല്ലാം കൂടി അച്ഛനെ മാത്രം കടിച്ചു. ചാമ്പ്യൻ രാത്രി മുഴുവൻ ഉറങ്ങിയില്ല!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "shock",
+              "face": "sad",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "mosquito_bat",
+              "x": 0.8,
+              "y": 0.7,
+              "s": 0.6
+            }
+          ],
+          "fx": [
+            "sweat:achan",
+            "exclaim:achan"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "കൊതുക് ബാറ്റ് ചാമ്പ്യൻ 🦟",
+    "yt_full_title": "കൊതുക് ബാറ്റ് ചാമ്പ്യൻ 🦟 Mosquito Bat Champion | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "കൊതുക് ബാറ്റുമായി അച്ഛന്റെ യുദ്ധം… പക്ഷേ ജയിച്ചത് കൊതുകുകൾ! 🦟😂",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിലെ കൊതുക് ബാറ്റ് ചാമ്പ്യൻ ആരാ? 🦟👇",
+    "hashtags": [
+      "#mosquito",
+      "#achan",
+      "#keralahome",
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#kerala",
+      "#nostalgia",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "mosquito",
+      "achan",
+      "keralahome",
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "kerala",
+      "nostalgia",
+      "nattilekadhakal"
+    ],
+    "caption_full": "കൊതുക് ബാറ്റ് ചാമ്പ്യൻ 🦟 Mosquito Bat Champion\n\nകൊതുക് ബാറ്റുമായി അച്ഛന്റെ യുദ്ധം… പക്ഷേ ജയിച്ചത് കൊതുകുകൾ! 🦟😂\n\n👉 നിങ്ങളുടെ വീട്ടിലെ കൊതുക് ബാറ്റ് ചാമ്പ്യൻ ആരാ? 🦟👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#mosquito #achan #keralahome #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
+    "yt_description": "കൊതുക് ബാറ്റുമായി അച്ഛന്റെ യുദ്ധം… പക്ഷേ ജയിച്ചത് കൊതുകുകൾ! 🦟😂\n\nAchan buys an electric mosquito bat and practises like a tennis star all evening; at night the mosquitoes bite only him while everyone else sleeps under the net.\n\n👉 നിങ്ങളുടെ വീട്ടിലെ കൊതുക് ബാറ്റ് ചാമ്പ്യൻ ആരാ? 🦟👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#mosquito #achan #keralahome #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-19T21:30 cartoon job written by hand (old zero-credit format)"
+  ]
+}

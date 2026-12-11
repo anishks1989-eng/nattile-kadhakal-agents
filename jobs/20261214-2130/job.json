@@ -1,0 +1,271 @@
+{
+  "job_id": "20261214-2130",
+  "stage": "script_ok",
+  "publish_at": "2026-12-14T21:30:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "title_en": "The Kerchief Booking",
+    "title_ml": "തൂവാല ബുക്കിംഗ്",
+    "premise": "Achan reserves a bus seat by throwing his kerchief through the window; inside, three kerchiefs are already on the same seat.",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      },
+      "uncle": {
+        "type": "grandpa",
+        "shirt": "#f39c12",
+        "lower": "mundu"
+      }
+    }
+  },
+  "script": {
+    "hook_text": "സീറ്റ് പിടിക്കാൻ ഒരു തൂവാല!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "line_ml": "ബസ് സ്റ്റാൻഡിൽ ബസ് വന്നു! ആളുകൾ ഇടിച്ചുകയറുന്നു!",
+        "cartoon": {
+          "bg": "bus",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.3,
+              "pose": "sneak",
+              "face": "angry",
+              "anim": "tremble"
+            },
+            {
+              "who": "appu",
+              "x": 0.65,
+              "pose": "shock",
+              "face": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bus_seat",
+              "x": 0.5,
+              "y": 0.86,
+              "s": 1.2,
+              "front": true
+            }
+          ],
+          "fx": [
+            "lines"
+          ],
+          "cam": "punch"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "line_ml": "അച്ഛന് ഒരു സൂത്രം ഉണ്ട്! ജനലിലൂടെ തൂവാല ഇട്ട് സീറ്റ് ബുക്ക് ചെയ്യും!",
+        "cartoon": {
+          "bg": "bus",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.4,
+              "pose": "point",
+              "face": "sly"
+            }
+          ],
+          "props": [
+            {
+              "kind": "kerchief",
+              "x": 0.72,
+              "y": 0.45,
+              "s": 0.8,
+              "anim": "float"
+            }
+          ],
+          "fx": [
+            "sparkle:achan"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "purpose": "build",
+        "line_ml": "ഹാവൂ! സീറ്റ് നമ്മുടേതായി! അച്ഛൻ അഭിമാനത്തോടെ ഉള്ളിൽ കയറി.",
+        "cartoon": {
+          "bg": "bus",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.35,
+              "pose": "arms_up",
+              "face": "happy",
+              "to_x": 0.55
+            },
+            {
+              "who": "appu",
+              "x": 0.75,
+              "pose": "stand",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bus_seat",
+              "x": 0.45,
+              "y": 0.9,
+              "s": 1.1,
+              "front": true
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "line_ml": "പക്ഷേ ആ സീറ്റിൽ ദാ കിടക്കുന്നു, മൂന്ന് തൂവാലയും ഒരു ബാഗും!",
+        "cartoon": {
+          "bg": "bus",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "bus_seat",
+              "x": 0.65,
+              "y": 0.86,
+              "s": 1.1
+            },
+            {
+              "kind": "kerchief",
+              "x": 0.55,
+              "y": 0.74,
+              "s": 0.5
+            },
+            {
+              "kind": "kerchief",
+              "x": 0.68,
+              "y": 0.72,
+              "s": 0.5
+            },
+            {
+              "kind": "kerchief",
+              "x": 0.8,
+              "y": 0.74,
+              "s": 0.5
+            }
+          ],
+          "fx": [
+            "exclaim:achan"
+          ],
+          "cam": "punch",
+          "focus_x": 0.7
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "line_ml": "അവസാനം സീറ്റിൽ ഇരുന്നത് ആരാണെന്നോ? തൂവാലയൊന്നും ഇടാത്ത ഒരു അപ്പൂപ്പൻ!",
+        "cartoon": {
+          "bg": "bus",
+          "time": "day",
+          "chars": [
+            {
+              "who": "uncle",
+              "x": 0.6,
+              "pose": "stand",
+              "face": "happy",
+              "look": "left",
+              "dy": 0.0
+            },
+            {
+              "who": "achan",
+              "x": 0.25,
+              "pose": "shrug",
+              "face": "sad",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "bus_seat",
+              "x": 0.62,
+              "y": 0.88,
+              "s": 1.1,
+              "front": true
+            }
+          ],
+          "fx": [
+            "sweat:achan"
+          ],
+          "cam": "zoom_in"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "തൂവാല ബുക്കിംഗ് 🚌",
+    "yt_full_title": "തൂവാല ബുക്കിംഗ് 🚌 The Kerchief Booking | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "ജനലിലൂടെ തൂവാല ഇട്ട് സീറ്റ് ബുക്കിംഗ്… ഇത് ഇപ്പോഴും നടക്കുന്നുണ്ടോ? 🚌😂",
+    "question_ml": "ബസിൽ സീറ്റ് പിടിക്കാൻ നിങ്ങൾ എന്താ ഇട്ടിരുന്നത്? തൂവാലയോ ബാഗോ? 🚌👇",
+    "hashtags": [
+      "#ksrtc",
+      "#busjourney",
+      "#keralalife",
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#kerala",
+      "#nostalgia",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "ksrtc",
+      "busjourney",
+      "keralalife",
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "kerala",
+      "nostalgia",
+      "nattilekadhakal"
+    ],
+    "caption_full": "തൂവാല ബുക്കിംഗ് 🚌 The Kerchief Booking\n\nജനലിലൂടെ തൂവാല ഇട്ട് സീറ്റ് ബുക്കിംഗ്… ഇത് ഇപ്പോഴും നടക്കുന്നുണ്ടോ? 🚌😂\n\n👉 ബസിൽ സീറ്റ് പിടിക്കാൻ നിങ്ങൾ എന്താ ഇട്ടിരുന്നത്? തൂവാലയോ ബാഗോ? 🚌👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#ksrtc #busjourney #keralalife #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
+    "yt_description": "ജനലിലൂടെ തൂവാല ഇട്ട് സീറ്റ് ബുക്കിംഗ്… ഇത് ഇപ്പോഴും നടക്കുന്നുണ്ടോ? 🚌😂\n\nAchan reserves a bus seat by throwing his kerchief through the window; inside, three kerchiefs are already on the same seat.\n\n👉 ബസിൽ സീറ്റ് പിടിക്കാൻ നിങ്ങൾ എന്താ ഇട്ടിരുന്നത്? തൂവാലയോ ബാഗോ? 🚌👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#ksrtc #busjourney #keralalife #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-14T21:30 cartoon job written by hand (old zero-credit format)"
+  ]
+}
