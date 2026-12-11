@@ -561,7 +561,9 @@
   },
   "clips": [],
   "final": "",
-  "published": {},
+  "published": {
+    "youtube": "scheduled 2026-12-16T21:30"
+  },
   "checks": [],
   "blocked": "",
   "log": [
@@ -569,6 +571,7 @@
     "2026-12-11T13:23:42+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
     "rewritten as a 10-beat comic cartoon (v2)",
     "2026-12-11T14:40:49+05:30 stage -> voiced",
-    "2026-12-11T15:23:50+05:30 narration re-cut at line starts ['0.0', '7.5', '14.0', '19.4', '24.4', '28.9', '34.2', '38.9', '44.7', '52.2']"
+    "2026-12-11T15:23:50+05:30 narration re-cut at line starts ['0.0', '7.5', '14.0', '19.4', '24.4', '28.9', '34.2', '38.9', '44.7', '52.2']",
+    "2026-12-11T20:50:00+05:30 YouTube scheduled from Chrome"
   ]
 }
