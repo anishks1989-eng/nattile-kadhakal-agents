@@ -1,0 +1,122 @@
+<title>Nattile Kadhakal shop</title>
+<meta name="claude:search" content="A link-in-bio shopping page for the Nattile Kadhakal Malayalam comedy reels. Each reel is a card with its Malayalam and English title and buttons to the everyday products from that story on Amazon India. Turmeric-yellow header with a drawn shelf of 90s Kerala household things, and a search box to find a reel.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, playful but tidy — a link-in-bio page people open from a reel
+   IDEA the steel almirah shelf of a 90s Kerala home: every story's object lives on it
+   PICTURE drawn shelf band with radio, tumblers, jam jar, mosquito bat, suitcase
+   COLOUR turmeric ground band, banana-leaf green ink, red-oxide accent, white cards
+   TYPE Baloo Chettan 2 (Malayalam + display) + Inter
+   LAYOUT band with title over shelf; then search and cards (1 col phone, 2 at 720, 3 wide) */
+:root{color-scheme:light dark;--bg:light-dark(#fffdf6,#0f1a13);--ink:light-dark(#123a22,#e8f3ea);--soft:light-dark(#4d6b57,#a9c4b1);--band:light-dark(#f5b90a,#5a4300);--bandink:light-dark(#1d2a12,#fff1c2);--card:light-dark(#ffffff,#16261b);--line:light-dark(#e6e1cf,#2a3d30);--leaf:light-dark(#1f6b3a,#4fbf78);--oxide:light-dark(#b4432b,#ff8a6b);--btn:light-dark(#f2f7f1,#1d3325)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--band);color:var(--bandink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 24px}
+h1{font:800 clamp(34px,6vw,52px)/1.05 "Baloo Chettan 2",sans-serif;letter-spacing:-.02em;margin:0}
+.ml{font-family:"Baloo Chettan 2",sans-serif}
+.sub{font-size:16px;margin:6px 0 0;max-width:34em}
+.chan{font:700 18px/1.2 "Baloo Chettan 2",sans-serif;white-space:nowrap}
+.shelf{display:block;width:100%;height:clamp(120px,22vw,190px);margin-top:14px}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-block:22px 8px}
+.tools input{font:16px Inter,sans-serif;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);width:min(100%,360px)}
+.tools input:focus{outline:2px solid var(--leaf);outline-offset:1px}
+.disc{font-size:13px;color:var(--soft);margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px;padding-block:12px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:10px}
+.card.latest{border-color:var(--oxide);box-shadow:0 0 0 1px var(--oxide)}
+.top{display:flex;flex-direction:column-reverse;gap:2px}
+.t-ml{font:700 22px/1.2 "Baloo Chettan 2",sans-serif;margin:0}
+.t-en{font-size:14px;color:var(--soft);margin:2px 0 0}
+.date{font-size:13px;color:var(--soft);white-space:nowrap}
+.new{font-size:13px;font-weight:600;color:var(--oxide);white-space:nowrap}
+.items{display:grid;gap:8px;margin-top:2px}
+.items a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;padding:10px 14px;border-radius:10px;background:var(--btn);color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;border:1px solid transparent}
+.items a:hover{border-color:var(--leaf)}
+.items a:focus-visible{outline:2px solid var(--leaf);outline-offset:2px}
+.items a span:last-child{color:var(--leaf);font-weight:600;white-space:nowrap;font-size:14px}
+.empty{padding:28px 0;color:var(--soft)}
+footer{border-top:1px solid var(--line);padding-block:22px 36px;font-size:14px;color:var(--soft)}
+footer a{color:var(--leaf)}
+</style>
+
+<header class="band">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h1>Shop the story</h1>
+        <p class="sub"><span class="ml">കഥയിലെ സാധനങ്ങൾ</span> — the everyday things from each Nattile Kadhakal reel, on Amazon India.</p>
+      </div>
+      <div class="chan">നാട്ടിലെ കഥകൾ</div>
+    </div>
+    <svg class="shelf" id="shelf" role="img" aria-label="A wooden shelf holding a radio, steel tumblers, a jam jar, a mosquito bat and a suitcase"></svg>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap">
+    <div class="tools">
+      <input id="q" type="search" placeholder="Find a reel or product" aria-label="Find a reel or product">
+      <p class="disc">As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    Links open Amazon.in search results for each item. Prices and stock are set by Amazon. New reels every day at 7:00 PM and 9:30 PM.
+  </div>
+</footer>
+
+<script>
+{
+const TAG='nattilekadhak-21';
+const R=[{"id":"20261211-1900","ml":"ഗിഫ്റ്റ് പേപ്പർ കവറിന്റെ രഹസ്യം!","en":"The Reusable Gift Wrap","items":[["Gift wrapping paper rolls","gift wrapping paper roll"],["Reusable gift boxes","gift box set with lid"],["Satin ribbon set","satin ribbon set gift"]]},{"id":"20261211-2130","ml":"അമ്മയുടെ മാസ്റ്റർ കവർ ബാഗ് രഹസ്യം!","en":"The Master Carry Bag","items":[["Foldable shopping bags","reusable foldable shopping bag"],["Jute bags","jute shopping bag"],["Bag organiser for kitchen","plastic bag holder dispenser"]]},{"id":"20261212-1900","ml":"അവധിക്കാല ഹോംവർക്ക്","en":"Holiday Homework","items":[["Kids activity books","kids activity workbook"],["Kids study table","kids study table foldable"],["Pencil & colour kit","kids stationery kit"]]},{"id":"20261212-2130","ml":"ബാർബറുടെ ഒരേയൊരു സ്റ്റൈൽ","en":"The Barber's Only Style","items":[["Hair trimmer","hair trimmer for men"],["Wooden comb","wooden comb neem"],["Barber cape","hair cutting cape"]]},{"id":"20261213-1900","ml":"അമ്മയുടെ സിക്സർ","en":"Amma's Six","items":[["Cricket bat (Kashmir willow)","kashmir willow cricket bat"],["Tennis cricket balls","tennis cricket ball pack"],["Kids cricket set","cricket kit set kids"]]},{"id":"20261213-2130","ml":"രാത്രി പതിനൊന്നിന്റെ ഫോൺ","en":"The 11 PM Phone Call","items":[["Cordless landline phone","cordless landline phone"],["Phone stand","mobile phone stand desk"],["Retro corded phone","retro landline telephone"]]},{"id":"20261214-1900","ml":"ഗൾഫ് പെട്ടി","en":"The Gulf Bag","items":[["Large trolley suitcase","large trolley bag 28 inch"],["Luggage weighing scale","digital luggage weighing scale"],["Luggage straps","luggage belt strap"]]},{"id":"20261214-2130","ml":"തൂവാല ബുക്കിംഗ്","en":"The Kerchief Booking","items":[["Cotton handkerchiefs","cotton handkerchief men pack"],["Travel neck pillow","travel neck pillow"],["Travel pouch","travel organiser pouch"]]},{"id":"20261215-1900","ml":"മാർക്ക് എത്രയാ?","en":"The Marks Question","items":[["School bag","school bag kids"],["Study lamp","led study lamp"],["Exam pad with clip","exam writing pad clipboard"]]},{"id":"20261215-2130","ml":"മോട്ടോർ സ്വിച്ച്","en":"The Motor Switch","items":[["Automatic water level controller","fully automatic water level controller"],["Overhead tank alarm","water tank overflow alarm"],["Timer switch","digital timer switch"]]},{"id":"20261216-1900","ml":"ഗ്യാസ് കുറ്റി കുലുക്കൽ","en":"The Gas Cylinder Shake","items":[["LPG gas level indicator","lpg cylinder gas level indicator"],["Gas cylinder trolley","gas cylinder trolley with wheels"],["Gas leak detector","lpg gas leak detector"]]},{"id":"20261216-2130","ml":"ട്യൂഷൻ മാഷ് അമ്പയർ","en":"The Tuition Umpire","items":[["Kids cricket set","cricket kit set kids"],["Whiteboard for home","whiteboard for kids home"],["Stumps set","cricket stumps set"]]},{"id":"20261217-1900","ml":"സ്റ്റീൽ ഗ്ലാസിലെ പേര്","en":"Name on the Steel Glass","items":[["Steel tumbler set","stainless steel tumbler set"],["Engraving pen","electric engraving pen"],["Steel dinner set","stainless steel dinner set"]]},{"id":"20261217-2130","ml":"കാസറ്റ് റീവൈൻഡ്","en":"Be Kind, Rewind","items":[["Saregama Carvaan","saregama carvaan"],["Cassette player","cassette player"],["Retro Bluetooth speaker","retro bluetooth speaker"]]},{"id":"20261218-1900","ml":"അവസാനത്തെ മീൻ കഷണം","en":"The Last Piece of Fish","items":[["Clay fish curry pot (manchatti)","clay pot for cooking kerala"],["Fish fry masala","kerala fish fry masala"],["Kudampuli","kudampuli malabar tamarind"]]},{"id":"20261218-2130","ml":"ഞായറാഴ്ച എണ്ണ തേപ്പ്","en":"Sunday Oil Bath","items":[["Coconut oil","pure coconut oil"],["Cotton thorthu towel","kerala thorthu towel"],["Wooden comb","wooden comb neem"]]},{"id":"20261219-1900","ml":"പത്രം വായിക്കുന്ന അയൽക്കാരൻ","en":"The Newspaper Neighbour","items":[["Newspaper / magazine stand","newspaper stand magazine rack"],["Tea flask","tea flask steel"],["Reading lamp","reading lamp"]]},{"id":"20261219-2130","ml":"കൊതുക് ബാറ്റ് ചാമ്പ്യൻ","en":"Mosquito Bat Champion","items":[["Rechargeable mosquito bat","rechargeable mosquito racket bat"],["Mosquito net","mosquito net double bed"],["Mosquito trap lamp","mosquito killer lamp"]]},{"id":"20261220-1900","ml":"ജാം കുപ്പിയിലെ രഹസ്യം","en":"The Jam Bottle Secret","items":[["Mixed fruit jam","mixed fruit jam"],["Glass jars with lid","glass jar with airtight lid"],["Kitchen label maker","kitchen jar labels"]]},{"id":"20261220-2130","ml":"അപ്പൂപ്പന്റെ റേഡിയോ മാച്ച്","en":"Grandpa's Radio Match","items":[["FM radio","fm radio portable"],["Saregama Carvaan","saregama carvaan"],["Vintage-style radio","vintage radio bluetooth"]]}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=q=>'https://www.amazon.in/s?k='+encodeURIComponent(q).replace(/%20/g,'+')+'&tag='+TAG;
+// publish time in IST from the id (YYYYMMDD-HHMM)
+const when=id=>Date.UTC(+id.slice(0,4),+id.slice(4,6)-1,+id.slice(6,8),+id.slice(9,11),+id.slice(11,13))-330*60000;
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const label=id=>(+id.slice(6,8))+' '+MON[+id.slice(4,6)-1]+(id.endsWith('1900')?', 7:00 PM':', 9:30 PM');
+const grid=document.getElementById('grid'),q=document.getElementById('q');
+function render(){
+  const now=Date.now(),term=q.value.trim().toLowerCase();
+  const live=R.filter(r=>when(r.id)<=now).sort((a,b)=>b.id.localeCompare(a.id));
+  const list=live.filter(r=>!term||(r.ml+' '+r.en+' '+r.items.map(i=>i[0]).join(' ')).toLowerCase().includes(term));
+  grid.innerHTML=list.length?list.map((r,i)=>`<article class="card${i===0&&!term?' latest':''}">
+    <div class="top"><div><p class="t-ml">${esc(r.ml)}</p><p class="t-en">${esc(r.en)}</p></div>
+    <span class="${i===0&&!term?'new':'date'}">${i===0&&!term?'Latest reel':esc(label(r.id))}</span></div>
+    <div class="items">${r.items.map(([n,k])=>`<a href="${esc(url(k))}" rel="sponsored noopener" target="_blank"><span>${esc(n)}</span><span>Amazon →</span></a>`).join('')}</div>
+  </article>`).join(''):`<p class="empty">No reel matches “${esc(q.value)}”. Try a word like radio, fish or cricket.</p>`;
+}
+q.addEventListener('input',render);render();setInterval(render,60000);
+
+// shelf drawing
+const s=document.getElementById('shelf');
+function draw(){
+  const W=s.clientWidth,H=s.clientHeight,base=H-22,u=Math.min(H/150,W/520);
+  const wood='#8a4b22',woodHi='#a8602f',steel='#c9d1d6',steelSh='#9aa6ad',ink='#1d2a12';
+  const items=[];
+  const slot=W/6;
+  // radio
+  {const x=slot*0.55,w=120*u,h=72*u,y=base-h;items.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${10*u}" fill="#7a2e1d"/><rect x="${x+8*u}" y="${y+10*u}" width="${w*0.5}" height="${h-20*u}" rx="${6*u}" fill="#d9b26a"/>${[0,1,2,3,4].map(i=>`<line x1="${x+12*u}" x2="${x+w*0.5+4*u}" y1="${y+16*u+i*10*u}" y2="${y+16*u+i*10*u}" stroke="#7a2e1d" stroke-width="${2*u}"/>`).join('')}<circle cx="${x+w*0.78}" cy="${y+h*0.38}" r="${11*u}" fill="#2b1209"/><circle cx="${x+w*0.78}" cy="${y+h*0.75}" r="${6*u}" fill="#2b1209"/><line x1="${x+w*0.2}" y1="${y}" x2="${x+w*0.05}" y2="${y-38*u}" stroke="${ink}" stroke-width="${2.5*u}"/>`);}
+  // tumblers
+  {const x0=slot*1.75;[0,1,2].forEach(i=>{const x=x0+i*30*u,h=(48-i*4)*u,y=base-h,w=24*u;items.push(`<path d="M${x} ${y} L${x+w} ${y} L${x+w-3*u} ${base} L${x+3*u} ${base}Z" fill="${steel}"/><path d="M${x+w*0.6} ${y} L${x+w} ${y} L${x+w-3*u} ${base} L${x+w*0.6} ${base}Z" fill="${steelSh}"/><rect x="${x+4*u}" y="${y+4*u}" width="${3*u}" height="${h-10*u}" fill="#fff" opacity=".7"/>`)});}
+  // jam jar
+  {const x=slot*2.75,w=50*u,h=62*u,y=base-h;items.push(`<rect x="${x}" y="${y+10*u}" width="${w}" height="${h-10*u}" rx="${9*u}" fill="#b4432b"/><rect x="${x+4*u}" y="${y}" width="${w-8*u}" height="${14*u}" rx="${3*u}" fill="#e3c04a"/><rect x="${x+8*u}" y="${y+26*u}" width="${w-16*u}" height="${20*u}" rx="${3*u}" fill="#fff4d6"/><rect x="${x+6*u}" y="${y+16*u}" width="${4*u}" height="${h-30*u}" fill="#fff" opacity=".35"/>`);}
+  // mosquito bat
+  {const cx=slot*3.75+20*u,cy=base-80*u,rx=26*u,ry=34*u;let mesh='';for(let i=-3;i<=3;i++){mesh+=`<line x1="${cx+i*7*u}" y1="${cy-ry}" x2="${cx+i*7*u}" y2="${cy+ry}" stroke="#2f8f4e" stroke-width="${1*u}"/>`;mesh+=`<line x1="${cx-rx}" y1="${cy+i*9*u}" x2="${cx+rx}" y2="${cy+i*9*u}" stroke="#2f8f4e" stroke-width="${1*u}"/>`}items.push(`<clipPath id="bc"><ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/></clipPath><g clip-path="url(#bc)">${mesh}</g><ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="none" stroke="#f2b705" stroke-width="${5*u}"/><rect x="${cx-5*u}" y="${cy+ry}" width="${10*u}" height="${base-cy-ry}" rx="${4*u}" fill="#f2b705"/>`);}
+  // suitcase
+  {const w=110*u,h=78*u,x=slot*4.75,y=base-h;items.push(`<path d="M${x+w*0.35} ${y} v${-12*u} h${w*0.3} v${12*u}" fill="none" stroke="${ink}" stroke-width="${4*u}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${8*u}" fill="#1f6b3a"/><rect x="${x}" y="${y+h*0.45}" width="${w}" height="${6*u}" fill="#e3c04a"/><rect x="${x+w*0.15}" y="${y}" width="${5*u}" height="${h}" fill="#164f2b"/><rect x="${x+w*0.8}" y="${y}" width="${5*u}" height="${h}" fill="#164f2b"/>`);}
+  s.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  s.innerHTML=items.join('')+`<rect x="0" y="${base}" width="${W}" height="${12}" fill="${woodHi}"/><rect x="0" y="${base+12}" width="${W}" height="${10}" fill="${wood}"/>`;
+}
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
