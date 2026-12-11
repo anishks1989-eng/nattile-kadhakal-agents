@@ -47,7 +47,8 @@
       }
     },
     "format": "cartoon",
-    "version": 2
+    "version": 2,
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "കല്യാണവീട്ടിൽ ഒരു ഷോക്ക്!",
@@ -558,27 +559,27 @@
     },
     "S2": {
       "file": "vo/S2.wav",
-      "duration": 2.477
+      "duration": 3.988
     },
     "S3": {
       "file": "vo/S3.wav",
-      "duration": 10.04
+      "duration": 4.569
     },
     "S4": {
       "file": "vo/S4.wav",
-      "duration": 3.37
+      "duration": 5.56
     },
     "S5": {
       "file": "vo/S5.wav",
-      "duration": 8.705
+      "duration": 6.569
     },
     "S6": {
       "file": "vo/S6.wav",
-      "duration": 3.903
+      "duration": 5.895
     },
     "S7": {
       "file": "vo/S7.wav",
-      "duration": 3.013
+      "duration": 4.86
     },
     "S8": {
       "file": "vo/S8.wav",
@@ -586,7 +587,7 @@
     },
     "S9": {
       "file": "vo/S9.wav",
-      "duration": 5.984
+      "duration": 5.985
     },
     "S10": {
       "file": "vo/S10.wav",
@@ -619,6 +620,7 @@
     "2026-12-11T13:05:00+05:30 re-made as a zero-credit cartoon; posted from the Mac in Chrome",
     "rewritten as a 10-beat comic cartoon (v2)",
     "rewritten as a 10-beat comic cartoon (v2)",
-    "2026-12-11T14:09:04+05:30 stage -> voiced"
+    "2026-12-11T14:09:04+05:30 stage -> voiced",
+    "2026-12-11T15:16:27+05:30 narration re-cut at line starts ['0.0', '6.9', '11.1', '16.4', '21.8', '29.4', '35.8', '41.0', '47.3', '53.9']"
   ]
 }
