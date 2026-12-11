@@ -1,6 +1,6 @@
 {
   "job_id": "20261211-1900",
-  "stage": "voiced",
+  "stage": "published",
   "publish_at": "2026-12-11T19:00:00+05:30",
   "story": {
     "title_en": "The Reusable Gift Wrap",
@@ -596,7 +596,11 @@
   },
   "clips": [],
   "final": "final.mp4",
-  "published": {},
+  "published": {
+    "youtube": "https://youtube.com/shorts/O5X9LJacVGI",
+    "facebook": "posted 2026-12-11 19:58",
+    "instagram": "posted 2026-12-11 19:58"
+  },
   "checks": [
     {
       "gate": "script",
@@ -621,6 +625,7 @@
     "rewritten as a 10-beat comic cartoon (v2)",
     "rewritten as a 10-beat comic cartoon (v2)",
     "2026-12-11T14:09:04+05:30 stage -> voiced",
-    "2026-12-11T15:16:27+05:30 narration re-cut at line starts ['0.0', '6.9', '11.1', '16.4', '21.8', '29.4', '35.8', '41.0', '47.3', '53.9']"
+    "2026-12-11T15:16:27+05:30 narration re-cut at line starts ['0.0', '6.9', '11.1', '16.4', '21.8', '29.4', '35.8', '41.0', '47.3', '53.9']",
+    "2026-12-11T20:10:00+05:30 uploaded from Chrome: youtube, facebook, instagram"
   ]
 }
