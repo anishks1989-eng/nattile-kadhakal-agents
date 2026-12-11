@@ -1,0 +1,49 @@
+{
+  "job_id": "20261211-1900",
+  "flow": {
+    "aspect": "9:16",
+    "image_model": "Nano Banana",
+    "video_model": "Veo 3.1 - Lite",
+    "mode": "Frames",
+    "resolution": "720p",
+    "count": 1
+  },
+  "style": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, vertical 9:16 composition",
+  "scenes": [
+    {
+      "id": "S1",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Amma (Sujatha), a 40-year-old Malayali woman in a traditional yellow cotton saree, hair tied in a neat bun, small bindi, dramatically lunging forward to hold the hands of Kiran, a 10-year-old boy with messy black hair wearing a bright green t-shirt, who is holding a bright glossy birthday gift box, expressive shocked face on Kiran, living room background, vertical 9:16 composition.",
+      "video_prompt": "Amma gently holding Kiran's hands with wide dramatic expression, camera slow push in, soft ambient living room background sounds, playful atmosphere, no dialogue.",
+      "needed_seconds": 4.32
+    },
+    {
+      "id": "S2",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Kiran, a 10-year-old boy in a bright green t-shirt with messy black hair, carefully peeling transparent sellotape from a glossy wrapping paper millimeter by millimeter with extreme focus, Amma (Sujatha), a 40-year-old Malayali woman in a traditional yellow cotton saree, watching closely like an inspector, vertical 9:16 composition.",
+      "video_prompt": "Kiran slowly peeling tape off paper, Amma watching approvingly, gentle subtle head nod, soft background room hum, no dialogue.",
+      "needed_seconds": 4.51
+    },
+    {
+      "id": "S3",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Amma (Sujatha), a 40-year-old Malayali woman in a yellow cotton saree, carefully folding the glossy gift wrapper and placing it inside a wooden almirah full of ironed clothes, while Achan (Raman), a 45-year-old Malayali man in a white lungi and navy blue striped shirt with classic thick moustache, watches with a smile while folding a newspaper, vertical 9:16 composition.",
+      "video_prompt": "Amma neatly sliding folded paper into shelf, Achan smiling in background, subtle movement, ambient fan sound, no dialogue.",
+      "needed_seconds": 3.96
+    },
+    {
+      "id": "S4",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala wedding hall background, Kiran, a 10-year-old boy in a bright green t-shirt with messy black hair, sitting at a wedding function with Achan (Raman) in navy blue striped shirt and white lungi, watching a cousin open a gift box wrapped in the exact same glossy shiny wrapper, vertical 9:16 composition.",
+      "video_prompt": "Cousin unwrapping gift box carefully, Kiran leaning forward with curiosity, light wedding hall crowd murmur, no dialogue.",
+      "needed_seconds": 5.14
+    },
+    {
+      "id": "S5",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, close-up of the opened gift box showing the same glossy paper, with Kiran's old birthday greeting card still taped on the inside of the wrapper, Kiran, a 10-year-old boy with messy black hair wearing a bright green t-shirt, staring wide-eyed in hilarious shock with hands near his mouth, vertical 9:16 composition.",
+      "video_prompt": "Focus shifts from old birthday card taped inside wrapper to Kiran's shocked head-scratching reaction, playful camera shake, soft ambient sound, no dialogue.",
+      "needed_seconds": 5.44
+    }
+  ],
+  "rules": [
+    "Generate all images first (free), check characters look consistent, then animate each in Frames mode.",
+    "If a clip is blocked by the safety filter, retry once with gentler wording; if still blocked, download the start image instead (the mixer animates stills with a slow push-in).",
+    "Save files as S1.mp4 ... S5.mp4 (or S3.png for a still) and upload to the media branch under jobs/<id>/clips/."
+  ]
+}

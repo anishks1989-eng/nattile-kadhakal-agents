@@ -1,0 +1,49 @@
+{
+  "job_id": "20261211-2130",
+  "flow": {
+    "aspect": "9:16",
+    "image_model": "Nano Banana",
+    "video_model": "Veo 3.1 - Lite",
+    "mode": "Frames",
+    "resolution": "720p",
+    "count": 1
+  },
+  "style": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, vertical 9:16 composition",
+  "scenes": [
+    {
+      "id": "S1",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu: 10-year-old Malayali boy, messy curly hair, wearing a yellow striped t-shirt and shorts, lively mischievous expression, wide-eyed with shock as a giant master plastic bag explodes from behind a kitchen door, spilling dozens of neatly folded colorful plastic covers all over the tiled floor, vertical 9:16 composition",
+      "video_prompt": "Slow motion camera push-in on Appu sitting on the kitchen floor as plastic bags flutter down around him, ambient room sound, subtle plastic rustling, no dialogue.",
+      "needed_seconds": 5.49
+    },
+    {
+      "id": "S2",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu: 10-year-old Malayali boy, messy curly hair, wearing a yellow striped t-shirt and shorts, lively mischievous expression, holding dirty muddy football shoes in the kitchen, looking sneaky towards the master bag behind the wooden door, vertical 9:16 composition",
+      "video_prompt": "Appu tiptoes towards the door with muddy shoes in hand, gentle pan right, subtle footstep sound, ambient kitchen hum, no dialogue.",
+      "needed_seconds": 4.86
+    },
+    {
+      "id": "S3",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu: 10-year-old Malayali boy, messy curly hair, wearing a yellow striped t-shirt and shorts, lively mischievous expression, sitting among piles of plastic covers, proudly holding up a thick colorful plastic cover with high quality finish, vertical 9:16 composition",
+      "video_prompt": "Appu inspecting the thick plastic cover with a victorious grin, camera zooms gently into his face, plastic crinkling sound, no dialogue.",
+      "needed_seconds": 4.29
+    },
+    {
+      "id": "S4",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Amma: 38-year-old Kerala mother, hair tied in a loose bun, wearing a traditional green cotton nighty, dramatic expressive eyebrows, hands on her hips, catching Appu red-handed among the mess, vertical 9:16 composition",
+      "video_prompt": "Amma walks into frame with hands on hips, raising her eyebrows dramatically, static camera angle, background fan noise, no dialogue.",
+      "needed_seconds": 4.93
+    },
+    {
+      "id": "S5",
+      "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Appu: 10-year-old Malayali boy, messy curly hair, wearing a yellow striped t-shirt and shorts, looking disappointed while holding a thin worn-out plastic cover with a small hole, while Amma: 38-year-old Kerala mother, hair tied in a loose bun, wearing a traditional green cotton nighty, stands holding the premium thick cover safely, background filled with scattered covers echoing S1, vertical 9:16 composition",
+      "video_prompt": "Camera slowly tilts up from the holey plastic bag in Appu's hand to his disappointed face, ambient rustle, no dialogue.",
+      "needed_seconds": 5.43
+    }
+  ],
+  "rules": [
+    "Generate all images first (free), check characters look consistent, then animate each in Frames mode.",
+    "If a clip is blocked by the safety filter, retry once with gentler wording; if still blocked, download the start image instead (the mixer animates stills with a slow push-in).",
+    "Save files as S1.mp4 ... S5.mp4 (or S3.png for a still) and upload to the media branch under jobs/<id>/clips/."
+  ]
+}

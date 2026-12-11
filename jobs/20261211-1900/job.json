@@ -1,0 +1,138 @@
+{
+  "job_id": "20261211-1900",
+  "stage": "awaiting_clips",
+  "publish_at": "2026-12-11T19:00:00+05:30",
+  "story": {
+    "title_en": "The Reusable Gift Wrap",
+    "title_ml": "സമ്മാനപ്പൊതി സൂത്രം",
+    "premise": "10-year-old Kiran gets a glossy birthday gift and prepares to rip it open in excitement. Amma immediately stops him like a bomb disposal squad leader, forcing him to unpeel the tape millimeter by millimeter so the paper can be saved for the next family function.",
+    "universal_truth": "Middle-class Malayali moms never allow anyone to tear gift wrapping paper because it must be preserved and reused for future weddings.",
+    "hook": "Amma diving across the living room sofa to grab Kiran's hands with big text: 'കവർ കീറരുത്! അത് വേറെ ആളുകൾക്ക് കൊടുക്കാനുള്ളതാ!'",
+    "twist": "At a neighbor's wedding two months later, Kiran watches his cousin open a present—only to reveal the exact same paper with Kiran's original birthday card still taped inside.",
+    "characters": [
+      {
+        "name": "Kiran",
+        "look": "10-year-old boy, bright green t-shirt, messy black hair, expressive mischievous eyes"
+      },
+      {
+        "name": "Amma (Sujatha)",
+        "look": "40-year-old Malayali woman, traditional yellow cotton saree, hair tied in a neat bun, small bindi"
+      },
+      {
+        "name": "Achan (Raman)",
+        "look": "45-year-old Malayali man, white lungi, navy blue striped shirt, classic thick moustache"
+      }
+    ],
+    "why_it_works": "Every middle-class Malayali viewer instantly remembers the excruciating torture of unpeeling cello tape slowly while Amma watches over their shoulder to save the shiny paper.",
+    "source_idea": ""
+  },
+  "script": {
+    "hook_text": "കവർ കീറരുത്! സൂക്ഷിച്ച് എടുക്ക്!",
+    "scenes": [
+      {
+        "id": "S1",
+        "purpose": "hook",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Amma (Sujatha), a 40-year-old Malayali woman in a traditional yellow cotton saree, hair tied in a neat bun, small bindi, dramatically lunging forward to hold the hands of Kiran, a 10-year-old boy with messy black hair wearing a bright green t-shirt, who is holding a bright glossy birthday gift box, expressive shocked face on Kiran, living room background, vertical 9:16 composition.",
+        "video_prompt": "Amma gently holding Kiran's hands with wide dramatic expression, camera slow push in, soft ambient living room background sounds, playful atmosphere, no dialogue.",
+        "line_ml": "അയ്യോ കവർ കീറരുത്! അത് വേറെ ആളുകൾക്ക് സമ്മാനം കൊടുക്കാൻ വെച്ചതാ!",
+        "on_screen_text": "കവർ കീറരുത്! സൂക്ഷിച്ച് എടുക്ക്!"
+      },
+      {
+        "id": "S2",
+        "purpose": "setup",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Kiran, a 10-year-old boy in a bright green t-shirt with messy black hair, carefully peeling transparent sellotape from a glossy wrapping paper millimeter by millimeter with extreme focus, Amma (Sujatha), a 40-year-old Malayali woman in a traditional yellow cotton saree, watching closely like an inspector, vertical 9:16 composition.",
+        "video_prompt": "Kiran slowly peeling tape off paper, Amma watching approvingly, gentle subtle head nod, soft background room hum, no dialogue.",
+        "line_ml": "ടേപ്പ് ഓരോ മില്ലീമീറ്ററായി ഇളക്കണം, പേപ്പറിൽ ഒരു വര പോലും വീഴരുത്!"
+      },
+      {
+        "id": "S3",
+        "purpose": "plan",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, Amma (Sujatha), a 40-year-old Malayali woman in a yellow cotton saree, carefully folding the glossy gift wrapper and placing it inside a wooden almirah full of ironed clothes, while Achan (Raman), a 45-year-old Malayali man in a white lungi and navy blue striped shirt with classic thick moustache, watches with a smile while folding a newspaper, vertical 9:16 composition.",
+        "video_prompt": "Amma neatly sliding folded paper into shelf, Achan smiling in background, subtle movement, ambient fan sound, no dialogue.",
+        "line_ml": "ഇനി ഇത് അടുത്ത കല്യാണത്തിന് ആർക്കെങ്കിലും കൊടുക്കാൻ അലമാരയിൽ സൂക്ഷിക്കാം!"
+      },
+      {
+        "id": "S4",
+        "purpose": "reveal",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala wedding hall background, Kiran, a 10-year-old boy in a bright green t-shirt with messy black hair, sitting at a wedding function with Achan (Raman) in navy blue striped shirt and white lungi, watching a cousin open a gift box wrapped in the exact same glossy shiny wrapper, vertical 9:16 composition.",
+        "video_prompt": "Cousin unwrapping gift box carefully, Kiran leaning forward with curiosity, light wedding hall crowd murmur, no dialogue.",
+        "line_ml": "രണ്ടു മാസം കഴിഞ്ഞ് അടുത്ത കല്യാണത്തിന് പോയപ്പോൾ ദാ വരുന്നു ആ സെയിം കവർ!"
+      },
+      {
+        "id": "S5",
+        "purpose": "twist",
+        "image_prompt": "Hand-painted cinematic digital illustration, warm cinematic lighting, expressive faces, 1990s-2000s Kerala middle-class setting, close-up of the opened gift box showing the same glossy paper, with Kiran's old birthday greeting card still taped on the inside of the wrapper, Kiran, a 10-year-old boy with messy black hair wearing a bright green t-shirt, staring wide-eyed in hilarious shock with hands near his mouth, vertical 9:16 composition.",
+        "video_prompt": "Focus shifts from old birthday card taped inside wrapper to Kiran's shocked head-scratching reaction, playful camera shake, soft ambient sound, no dialogue.",
+        "line_ml": "അതിന്റെ ഉള്ളിൽ എന്റെ പഴയ ബർത്ത്ഡേ കാർഡ് വരെ ബാക്കിയുണ്ട്! ചുറ്റിത്തിരിഞ്ഞ് നമുക്ക് തന്നെ കിട്ടി!"
+      }
+    ],
+    "yt_title": "ഗിഫ്റ്റ് പേപ്പർ കവറിന്റെ രഹസ്യം! 🎁😂",
+    "caption_ml": "നമ്മുടെ നാട്ടിലെ എല്ലാ വീടുകളിലും നടക്കുന്ന സമ്മാനപ്പൊതി സൂത്രം! 🎁\nനിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ ഗിഫ്റ്റ് കവർ സൂക്ഷിച്ച് വെക്കാറുണ്ടോ?\n\n(AI Generated Video)",
+    "question_ml": "നിങ്ങൾ അവസാനം ഉപയോഗിച്ച ഗിഫ്റ്റ് പേപ്പർ എത്ര തവണ റീസൈക്കിൾ ചെയ്തതാണ്? 🎁👇",
+    "hashtags": [
+      "#malayalam",
+      "#malayalamcomedy",
+      "#keralatradition",
+      "#nostalgia",
+      "#middleclass",
+      "#funnyreels"
+    ],
+    "tags": [
+      "malayalam comedy",
+      "kerala middle class",
+      "gift wrap joke",
+      "malayalam nostalgia",
+      "reels comedy",
+      "nattile kadhakal"
+    ],
+    "caption_full": "ഗിഫ്റ്റ് പേപ്പർ കവറിന്റെ രഹസ്യം! 🎁😂\n\nനമ്മുടെ നാട്ടിലെ എല്ലാ വീടുകളിലും നടക്കുന്ന സമ്മാനപ്പൊതി സൂത്രം! 🎁\nനിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ ഗിഫ്റ്റ് കവർ സൂക്ഷിച്ച് വെക്കാറുണ്ടോ?\n\n(AI Generated Video)\n\n👉 നിങ്ങൾ അവസാനം ഉപയോഗിച്ച ഗിഫ്റ്റ് പേപ്പർ എത്ര തവണ റീസൈക്കിൾ ചെയ്തതാണ്? 🎁👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #keralatradition #nostalgia #middleclass #funnyreels #kerala #nattilekadhakal #funny #reels",
+    "yt_description": "നമ്മുടെ നാട്ടിലെ എല്ലാ വീടുകളിലും നടക്കുന്ന സമ്മാനപ്പൊതി സൂത്രം! 🎁\nനിങ്ങളുടെ വീട്ടിലും ഇതുപോലെ ഗിഫ്റ്റ് കവർ സൂക്ഷിച്ച് വെക്കാറുണ്ടോ?\n\n(AI Generated Video)\n\nനിങ്ങൾ അവസാനം ഉപയോഗിച്ച ഗിഫ്റ്റ് പേപ്പർ എത്ര തവണ റീസൈക്കിൾ ചെയ്തതാണ്? 🎁👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\n\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #keralatradition #nostalgia #middleclass #funnyreels #kerala #nattilekadhakal #funny #shorts",
+    "yt_full_title": "ഗിഫ്റ്റ് പേപ്പർ കവറിന്റെ രഹസ്യം! 🎁😂 #shorts #malayalam #comedy"
+  },
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 3.62
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 3.811
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 3.26
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 4.44
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 4.744
+    }
+  },
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [
+    {
+      "gate": "script",
+      "ok": true,
+      "problems": [],
+      "review": {
+        "approved": true,
+        "problems": [],
+        "hook_strength": 9
+      }
+    }
+  ],
+  "blocked": "",
+  "log": [
+    "2026-12-11T10:41:52+05:30 created",
+    "2026-12-11T10:42:01+05:30 stage -> storied",
+    "2026-12-11T10:42:15+05:30 stage -> scripted",
+    "2026-12-11T10:42:19+05:30 stage -> script_ok",
+    "2026-12-11T10:43:01+05:30 stage -> voiced",
+    "2026-12-11T10:43:01+05:30 stage -> awaiting_clips"
+  ]
+}
