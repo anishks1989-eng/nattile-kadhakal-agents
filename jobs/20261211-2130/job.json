@@ -39,7 +39,8 @@
       }
     },
     "format": "cartoon",
-    "version": 2
+    "version": 2,
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "ഒറ്റ വലി… കവർ മഴ!",
@@ -579,7 +580,7 @@
     },
     "S3": {
       "file": "vo/S3.wav",
-      "duration": 5.479
+      "duration": 5.474
     },
     "S4": {
       "file": "vo/S4.wav",
@@ -595,19 +596,19 @@
     },
     "S7": {
       "file": "vo/S7.wav",
-      "duration": 3.189
+      "duration": 2.497
     },
     "S8": {
       "file": "vo/S8.wav",
-      "duration": 4.161
+      "duration": 4.947
     },
     "S9": {
       "file": "vo/S9.wav",
-      "duration": 5.232
+      "duration": 5.915
     },
     "S10": {
       "file": "vo/S10.wav",
-      "duration": 6.549
+      "duration": 6.298
     }
   },
   "clips": [],
@@ -670,6 +671,7 @@
     "2026-12-11T13:05:00+05:30 re-made as a zero-credit cartoon; posted from the Mac in Chrome",
     "rewritten as a 10-beat comic cartoon (v2)",
     "rewritten as a 10-beat comic cartoon (v2)",
-    "2026-12-11T14:11:12+05:30 stage -> voiced"
+    "2026-12-11T14:11:12+05:30 stage -> voiced",
+    "2026-12-11T15:17:35+05:30 narration re-cut at line starts ['0.0', '4.9', '10.4', '16.3', '23.4', '28.3', '34.2', '37.4', '42.3', '48.7']"
   ]
 }
