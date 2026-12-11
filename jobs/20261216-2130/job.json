@@ -23,15 +23,64 @@
         "shirt": "#ecf0f1",
         "lower": "mundu"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "ട്യൂഷൻ കട്ട്! മാച്ച് ഉണ്ട്!",
+    "hook_text": "അമ്പയർ ആരാണെന്ന് നോക്ക്!",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "ഞായറാഴ്ച ട്യൂഷൻ. പക്ഷേ അതേ സമയം ഫൈനൽ മാച്ച്! അപ്പു ഒരു പ്ലാൻ ഇട്ടു!",
+        "line_ml": "അമ്പയർ വിരൽ ഉയർത്തി. ഔട്ട്! ആദ്യ ബോളിൽ. അമ്പയർ ആരാണെന്നോ? എന്റെ ട്യൂഷൻ മാഷ്!",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "mash",
+              "x": 0.66,
+              "pose": "point",
+              "face": "sly",
+              "look": "left",
+              "flip": true
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "shock",
+              "face": "shock",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "stumps",
+              "x": 0.12,
+              "y": 0.8,
+              "s": 0.6
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഔട്ട്!",
+              "x": 0.66,
+              "y": 0.47,
+              "at": 0.5,
+              "col": "red",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "ഞായറാഴ്ച രാവിലെ ട്യൂഷൻ. അതേ സമയം ഞങ്ങളുടെ ഫൈനൽ മാച്ച്. ഞാൻ ഒരു പ്ലാൻ ഇട്ടു.",
         "cartoon": {
           "bg": "ground",
           "time": "day",
@@ -47,30 +96,69 @@
             {
               "kind": "book",
               "x": 0.2,
-              "y": 0.42,
+              "y": 0.47,
               "s": 0.6,
               "anim": "float"
             },
             {
               "kind": "bat",
               "x": 0.8,
-              "y": 0.42,
+              "y": 0.47,
               "s": 0.6,
               "anim": "float"
             }
           ],
+          "pop": [],
           "fx": [
             "question:appu"
           ],
-          "cam": "punch"
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "വയറുവേദന എന്ന് പറഞ്ഞ് ട്യൂഷൻ കട്ട് ചെയ്ത് നേരെ ഗ്രൗണ്ടിലേക്ക്!",
+        "id": "S3",
+        "line_ml": "\"അമ്മേ, വയറുവേദന!\" ഞാൻ വയറ് പിടിച്ച് ഒരു ഓസ്കാർ പെർഫോമൻസ്!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "sad",
+              "anim": "tremble"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "OSCAR",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 2.4,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "appu"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "അമ്മ അടുക്കളയിലേക്ക് തിരിഞ്ഞതും ഞാൻ ബാറ്റുമായി ജനലിലൂടെ ഗ്രൗണ്ടിലേക്ക്!",
         "cartoon": {
           "bg": "ground",
           "time": "day",
@@ -92,18 +180,27 @@
               "at": 0.5
             }
           ],
-          "fx": [
-            "sparkle:appu"
+          "pop": [
+            {
+              "text": "ശ്ശ്!",
+              "x": 0.6,
+              "y": 0.47,
+              "at": 1.0,
+              "col": "white",
+              "sound": "zip",
+              "size": 118
+            }
           ],
-          "cam": "zoom_in"
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "ടോസ് ഇട്ടു. ഇന്ന് ഒരു സ്പെഷ്യൽ അമ്പയർ ഉണ്ടെന്ന് കൂട്ടുകാർ പറഞ്ഞു.",
+        "id": "S5",
+        "line_ml": "കൂട്ടുകാർ പറഞ്ഞു, \"ഇന്ന് ഫൈനലാ. അതുകൊണ്ട് ഒരു സ്പെഷ്യൽ അമ്പയർ വരുന്നുണ്ട്!\"",
         "cartoon": {
           "bg": "ground",
           "time": "day",
@@ -129,44 +226,46 @@
               "hold": "appu",
               "s": 0.55,
               "at": 0.5
-            },
+            }
+          ],
+          "pop": [
             {
-              "kind": "stumps",
-              "x": 0.12,
-              "y": 0.8,
-              "s": 0.6
+              "text": "സ്പെഷ്യൽ അമ്പയർ?",
+              "x": 0.5,
+              "y": 0.52,
+              "at": 2.0,
+              "style": "label"
             }
           ],
           "fx": [],
           "cam": "zoom_in",
+          "sounds": [],
           "speaker": "friend"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "അമ്പയർ ഗ്രൗണ്ടിലേക്ക് നടന്നു വന്നു… അത് ട്യൂഷൻ മാഷ്!",
+        "id": "S6",
+        "line_ml": "ദൂരെ നിന്ന് വെള്ള ഷർട്ട്, വെള്ള മുണ്ട്, കയ്യിൽ ഒരു വടി. നടന്നു വരുന്നു…",
         "cartoon": {
           "bg": "ground",
           "time": "day",
           "chars": [
             {
               "who": "mash",
-              "x": 0.9,
+              "x": 1.05,
               "pose": "stand",
-              "face": "sly",
-              "to_x": 0.68,
-              "look": "left"
+              "face": "neutral",
+              "look": "left",
+              "to_x": 0.72
             },
             {
               "who": "appu",
               "x": 0.28,
               "pose": "hold",
-              "face": "shock",
-              "flip": true,
-              "anim": "tremble"
+              "face": "neutral",
+              "flip": true
             }
           ],
           "props": [
@@ -177,26 +276,120 @@
               "at": 0.5
             }
           ],
-          "fx": [
-            "exclaim:appu",
-            "lines"
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "drumroll@0"
           ],
-          "cam": "punch"
+          "focus_x": 0.8
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S5",
-        "purpose": "twist",
-        "line_ml": "മാഷ് പറഞ്ഞു, വയറുവേദന മാറിയല്ലോ! ആദ്യ ബോളിൽ തന്നെ, ഔട്ട്!",
+        "id": "S7",
+        "line_ml": "അത് ട്യൂഷൻ മാഷ്! എന്റെ കയ്യിൽ നിന്ന് ബാറ്റ് താഴെ വീണു!",
         "cartoon": {
           "bg": "ground",
           "time": "day",
           "chars": [
             {
               "who": "mash",
-              "x": 0.65,
+              "x": 0.7,
+              "pose": "stand",
+              "face": "sly",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "shock",
+              "face": "shock",
+              "flip": true,
+              "anim": "squash"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bat",
+              "x": 0.3,
+              "y": 0.86,
+              "s": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "മാഷ്!!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 0.4,
+              "col": "red",
+              "sound": "scratch",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "മാഷ് ചിരിച്ചു. \"ആഹാ, വയറുവേദന ഇത്ര പെട്ടെന്ന് മാറിയോ? നല്ല മരുന്ന്!\"",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "mash",
+              "x": 0.66,
+              "pose": "hips",
+              "face": "sly",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "stand",
+              "face": "sad",
+              "flip": true
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഹും!",
+              "x": 0.66,
+              "y": 0.47,
+              "at": 2.8,
+              "col": "white",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "mash"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "ആദ്യ ബോൾ. പന്ത് എന്റെ പാഡിൽ, അല്ല, ബാറ്റിനടുത്ത് പോലും എത്തിയില്ല. മാഷ് വിരൽ ഉയർത്തി, ഔട്ട്!",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "mash",
+              "x": 0.66,
               "pose": "point",
               "face": "sly",
               "look": "left",
@@ -206,29 +399,88 @@
               "who": "appu",
               "x": 0.28,
               "pose": "shrug",
+              "face": "shock",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "ball",
+              "x": 0.45,
+              "y": 0.62,
+              "s": 0.5,
+              "anim": "float"
+            },
+            {
+              "kind": "stumps",
+              "x": 0.12,
+              "y": 0.8,
+              "s": 0.6
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഔട്ട്!",
+              "x": 0.66,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "red",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "മാഷ് പറഞ്ഞു, \"ബാക്കി കളി ട്യൂഷൻ ക്ലാസിൽ!\" അന്ന് ഞാൻ ഫൈനൽ കണ്ടത് ട്യൂഷൻ ജനലിലൂടെ!",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "mash",
+              "x": 0.66,
+              "pose": "point",
+              "face": "happy",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "hold",
               "face": "sad",
               "flip": true
             }
           ],
           "props": [
             {
-              "kind": "stumps",
-              "x": 0.12,
-              "y": 0.8,
-              "s": 0.6
-            },
-            {
-              "kind": "ball",
-              "x": 0.45,
-              "y": 0.55,
-              "s": 0.6,
-              "anim": "float"
+              "kind": "book",
+              "hold": "appu",
+              "s": 0.5,
+              "at": 0.5
             }
           ],
-          "fx": [
-            "sweat:appu"
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.0,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
           ],
+          "fx": [],
           "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
           "speaker": "mash"
         },
         "image_prompt": "",
@@ -272,6 +524,7 @@
   "blocked": "",
   "log": [
     "2026-12-16T21:30 cartoon job written by hand (old zero-credit format)",
-    "2026-12-11T13:23:42+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr"
+    "2026-12-11T13:23:42+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

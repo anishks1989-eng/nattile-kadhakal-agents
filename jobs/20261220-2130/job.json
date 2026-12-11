@@ -8,147 +8,30 @@
     "title_ml": "അപ്പൂപ്പന്റെ റേഡിയോ മാച്ച്",
     "premise": "Grandpa follows the cricket on his radio, shouting at every ball; the whole street gathers, and in the end the commentator says it was a replay of yesterday's match.",
     "cast": {
-      "appooppan": {
-        "type": "grandpa",
-        "shirt": "#f5f6fa",
-        "lower": "mundu"
-      },
       "appu": {
         "type": "boy",
         "shirt": "#f1c40f",
         "lower": "#2c3e50"
+      },
+      "appooppan": {
+        "type": "grandpa",
+        "shirt": "#f5f6fa",
+        "lower": "mundu"
       },
       "neighbour": {
         "type": "man",
         "shirt": "#16a085",
         "lower": "checked"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "റേഡിയോയിൽ ലാസ്റ്റ് ഓവർ!",
+    "hook_text": "ഇന്നലത്തെ മാച്ച്, ഇന്നത്തെ ആഘോഷം!",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "അപ്പൂപ്പന്റെ റേഡിയോയിൽ ക്രിക്കറ്റ് കമന്ററി! ലാസ്റ്റ് ഓവർ!",
-        "cartoon": {
-          "bg": "veranda",
-          "time": "day",
-          "chars": [
-            {
-              "who": "appooppan",
-              "x": 0.45,
-              "pose": "hold",
-              "face": "shock",
-              "anim": "tremble"
-            },
-            {
-              "who": "appu",
-              "x": 0.8,
-              "pose": "stand",
-              "face": "happy",
-              "look": "left"
-            }
-          ],
-          "props": [
-            {
-              "kind": "radio",
-              "hold": "appooppan",
-              "s": 0.6,
-              "at": 0.5
-            }
-          ],
-          "fx": [
-            "exclaim:appooppan"
-          ],
-          "cam": "punch"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "ഓരോ ബോളിനും അപ്പൂപ്പൻ ചാടി എഴുന്നേൽക്കും. ഫോർ! ഔട്ട് അല്ല!",
-        "cartoon": {
-          "bg": "veranda",
-          "time": "day",
-          "chars": [
-            {
-              "who": "appooppan",
-              "x": 0.45,
-              "pose": "arms_up",
-              "face": "happy",
-              "anim": "jump"
-            }
-          ],
-          "props": [
-            {
-              "kind": "radio",
-              "x": 0.78,
-              "y": 0.7,
-              "s": 0.7
-            }
-          ],
-          "fx": [
-            "lines"
-          ],
-          "cam": "shake",
-          "speaker": "appooppan"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "ശബ്ദം കേട്ട് വഴിയിലൂടെ പോയവരെല്ലാം ഉമ്മറത്ത് വന്നു നിന്നു!",
-        "cartoon": {
-          "bg": "veranda",
-          "time": "day",
-          "chars": [
-            {
-              "who": "appooppan",
-              "x": 0.3,
-              "pose": "hold",
-              "face": "happy"
-            },
-            {
-              "who": "neighbour",
-              "x": 0.65,
-              "pose": "stand",
-              "face": "happy",
-              "look": "left"
-            },
-            {
-              "who": "appu",
-              "x": 0.88,
-              "pose": "stand",
-              "face": "happy",
-              "look": "left"
-            }
-          ],
-          "props": [
-            {
-              "kind": "radio",
-              "hold": "appooppan",
-              "s": 0.55,
-              "at": 0.5
-            }
-          ],
-          "fx": [
-            "sparkle"
-          ],
-          "cam": "zoom_in"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "ലാസ്റ്റ് ബോൾ! സിക്സർ! നമ്മൾ ജയിച്ചു! എല്ലാവരും തുള്ളിച്ചാടി!",
+        "line_ml": "ഉമ്മറം മുഴുവൻ ആൾക്കൂട്ടം. സിക്സർ! നമ്മൾ ജയിച്ചു! പക്ഷേ ഒരു ചെറിയ പ്രശ്നം ഉണ്ടായിരുന്നു…",
         "cartoon": {
           "bg": "veranda",
           "time": "day",
@@ -176,19 +59,351 @@
             }
           ],
           "props": [],
-          "fx": [
-            "sparkle",
-            "exclaim:appooppan"
+          "pop": [
+            {
+              "text": "സിക്സർ!!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 0.4,
+              "col": "yellow",
+              "sound": "crash",
+              "size": 118
+            }
           ],
-          "cam": "shake"
+          "fx": [
+            "sparkle"
+          ],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "അപ്പൂപ്പന്റെ റേഡിയോ. തൊണ്ണൂറുകളിൽ ഞങ്ങളുടെ നാട്ടിലെ ഒരേയൊരു ലൈവ് ക്രിക്കറ്റ്!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appooppan",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "radio",
+              "hold": "appooppan",
+              "s": 0.6,
+              "at": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "അപ്പൂപ്പന്റെ റേഡിയോ",
+              "x": 0.45,
+              "y": 0.52,
+              "at": 1.6,
+              "style": "label"
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "ലാസ്റ്റ് ഓവർ. ആറു ബോളിൽ പതിനാല് റൺസ്. അപ്പൂപ്പൻ റേഡിയോ ചെവിയിൽ ചേർത്തു.",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appooppan",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "shock",
+              "anim": "tremble"
+            },
+            {
+              "who": "appu",
+              "x": 0.8,
+              "pose": "stand",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "radio",
+              "hold": "appooppan",
+              "s": 0.6,
+              "at": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "6 ബോൾ 14",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "white",
+              "sound": "drumroll",
+              "size": 90
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "ഓരോ ബോളിനും അപ്പൂപ്പൻ ചാടി എഴുന്നേൽക്കും. \"ഫോർ! ഔട്ട് അല്ല! അമ്പയർ കണ്ണ് പൊട്ടനാ!\"",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appooppan",
+              "x": 0.45,
+              "pose": "arms_up",
+              "face": "angry",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "radio",
+              "x": 0.78,
+              "y": 0.7,
+              "s": 0.7
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഫോർ!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 1.2,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "shake",
+          "sounds": [],
+          "speaker": "appooppan"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
         "id": "S5",
-        "purpose": "twist",
-        "line_ml": "അപ്പോൾ കമന്റേറ്റർ പറഞ്ഞു, ഇത് ഇന്നലത്തെ മത്സരത്തിന്റെ പുനഃസംപ്രേഷണം ആയിരുന്നു!",
+        "line_ml": "ശബ്ദം കേട്ട് വഴിയിലൂടെ പോയവർ ഓരോരുത്തരായി ഉമ്മറത്ത് കയറി. ചായക്കടക്കാരൻ വരെ!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appooppan",
+              "x": 0.25,
+              "pose": "hold",
+              "face": "happy"
+            },
+            {
+              "who": "neighbour",
+              "x": 0.6,
+              "pose": "stand",
+              "face": "happy",
+              "look": "left",
+              "to_x": 0.6
+            },
+            {
+              "who": "appu",
+              "x": 0.85,
+              "pose": "stand",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "radio",
+              "hold": "appooppan",
+              "s": 0.55,
+              "at": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "x20",
+              "x": 0.6,
+              "y": 0.47,
+              "at": 2.4,
+              "col": "white",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "ലാസ്റ്റ് ബോൾ. നാല് റൺസ് വേണം. ആരും ശ്വാസം വിടുന്നില്ല. റേഡിയോയിൽ കരകര ശബ്ദം.",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appooppan",
+              "x": 0.25,
+              "pose": "hold",
+              "face": "shock"
+            },
+            {
+              "who": "neighbour",
+              "x": 0.55,
+              "pose": "stand",
+              "face": "shock"
+            },
+            {
+              "who": "appu",
+              "x": 0.82,
+              "pose": "stand",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "radio",
+              "hold": "appooppan",
+              "s": 0.55,
+              "at": 0.5,
+              "anim": "shake"
+            }
+          ],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "drumroll@0",
+            "scratch@2.0"
+          ]
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "സിക്സർ! ഇന്ത്യ ജയിച്ചു! അപ്പൂപ്പൻ മുണ്ട് മടക്കിക്കുത്തി ഡാൻസ്! നാട്ടുകാർ ലഡ്ഡു വിതരണം!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appooppan",
+              "x": 0.25,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            },
+            {
+              "who": "neighbour",
+              "x": 0.55,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            },
+            {
+              "who": "appu",
+              "x": 0.82,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "WIN!!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 0.4,
+              "col": "green",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle"
+          ],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "അപ്പോൾ റേഡിയോയിൽ ഒരു ശാന്തമായ ശബ്ദം…",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appooppan",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "neutral"
+            },
+            {
+              "who": "neighbour",
+              "x": 0.65,
+              "pose": "stand",
+              "face": "neutral",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "radio",
+              "hold": "appooppan",
+              "s": 0.55,
+              "at": 0.5
+            }
+          ],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "scratch@0"
+          ]
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "\"നിങ്ങൾ കേട്ടുകൊണ്ടിരുന്നത് ഇന്നലത്തെ മത്സരത്തിന്റെ പുനഃസംപ്രേഷണം ആയിരുന്നു.\"",
         "cartoon": {
           "bg": "veranda",
           "time": "day",
@@ -197,7 +412,8 @@
               "who": "appooppan",
               "x": 0.3,
               "pose": "shrug",
-              "face": "shock"
+              "face": "shock",
+              "anim": "squash"
             },
             {
               "who": "neighbour",
@@ -216,10 +432,63 @@
               "anim": "float"
             }
           ],
-          "fx": [
-            "question:appooppan"
+          "pop": [
+            {
+              "text": "ഇന്നലെ?!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.2,
+              "col": "red",
+              "sound": "sad_trombone",
+              "size": 118
+            }
           ],
-          "cam": "punch"
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "അപ്പൂപ്പൻ ഒട്ടും പതറിയില്ല. \"ഇന്നലെ ജയിച്ചതും ജയം തന്നെയാ! ലഡ്ഡു തിരിച്ചു തരണ്ട!\"",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appooppan",
+              "x": 0.35,
+              "pose": "hips",
+              "face": "happy",
+              "pose2": "point"
+            },
+            {
+              "who": "neighbour",
+              "x": 0.72,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
+          "speaker": "appooppan"
         },
         "image_prompt": "",
         "video_prompt": ""
@@ -259,6 +528,7 @@
   "checks": [],
   "blocked": "",
   "log": [
-    "2026-12-20T21:30 cartoon job written by hand (old zero-credit format)"
+    "2026-12-20T21:30 cartoon job written by hand (old zero-credit format)",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

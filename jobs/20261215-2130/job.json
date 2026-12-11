@@ -23,15 +23,67 @@
         "shirt": "#e67e22",
         "lower": "saree"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "മോട്ടോർ ഓൺ! ടാങ്ക് കാവൽ!",
+    "hook_text": "മുറ്റം മുഴുവൻ സ്വിമ്മിംഗ് പൂൾ!",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "രാവിലെ അച്ഛൻ മോട്ടോർ ഓൺ ആക്കി. ഇനി തുടങ്ങുന്നു വീട്ടിലെ ഏറ്റവും വലിയ ഡ്യൂട്ടി!",
+        "line_ml": "മുറ്റം മുഴുവൻ വെള്ളം. ചെരുപ്പുകൾ നീന്തുന്നു. അതിനു നടുവിൽ ഞാൻ, നല്ല ഉറക്കത്തിൽ!",
+        "cartoon": {
+          "bg": "yard",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.4,
+              "pose": "stand",
+              "face": "sleep",
+              "anim": "nod"
+            },
+            {
+              "who": "achan",
+              "x": 0.78,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tap",
+              "x": 0.12,
+              "y": 0.6,
+              "s": 0.8,
+              "label": "on"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ശ്ശ്ശ്!!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 0.4,
+              "col": "blue",
+              "sound": "splash",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "flood",
+            "zzz:appu"
+          ],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "രാവിലെ ഏഴു മണി. അച്ഛൻ മോട്ടോർ ഓൺ ആക്കി. ഇനി വീട്ടിലെ ഏറ്റവും വലിയ ഡ്യൂട്ടി തുടങ്ങുന്നു!",
         "cartoon": {
           "bg": "yard",
           "time": "day",
@@ -51,31 +103,43 @@
               "s": 0.8
             }
           ],
-          "fx": [
-            "sparkle:achan"
+          "pop": [
+            {
+              "text": "മോട്ടോർ ON",
+              "x": 0.6,
+              "y": 0.47,
+              "at": 1.4,
+              "col": "green",
+              "sound": "zip",
+              "size": 118
+            }
           ],
-          "cam": "punch"
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "അപ്പുവിന്റെ ജോലി, ടാങ്ക് നിറഞ്ഞ് വെള്ളം വരുമ്പോൾ ഉറക്കെ വിളിച്ചു പറയണം!",
+        "id": "S3",
+        "line_ml": "ടാങ്ക് നിറഞ്ഞ് വെള്ളം പുറത്ത് വരുമ്പോൾ ഉറക്കെ വിളിച്ചു പറയണം. ആ ഡ്യൂട്ടി എനിക്ക്!",
         "cartoon": {
           "bg": "yard",
           "time": "day",
           "chars": [
             {
               "who": "appu",
-              "x": 0.4,
+              "x": 0.35,
               "pose": "hips",
               "face": "happy"
             },
             {
               "who": "achan",
-              "x": 0.75,
+              "x": 0.72,
               "pose": "point",
               "face": "neutral",
               "look": "left"
@@ -84,22 +148,115 @@
           "props": [
             {
               "kind": "tap",
-              "x": 0.15,
+              "x": 0.12,
               "y": 0.6,
               "s": 0.8
             }
           ],
+          "pop": [
+            {
+              "text": "ടാങ്ക് കാവൽക്കാരൻ",
+              "x": 0.35,
+              "y": 0.52,
+              "at": 1.8,
+              "style": "label"
+            }
+          ],
           "fx": [],
           "cam": "zoom_in",
+          "sounds": [],
           "speaker": "achan"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "അര മണിക്കൂർ കാത്തിരുന്നു. ഒന്നും വരുന്നില്ല. അപ്പു ഉറക്കം തൂങ്ങി.",
+        "id": "S4",
+        "line_ml": "ഞാൻ ടാങ്കിന്റെ പൈപ്പിൽ കണ്ണുംനട്ട് ഇരുന്നു. ഒരു പട്ടാളക്കാരനെ പോലെ!",
+        "cartoon": {
+          "bg": "yard",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "hips",
+              "face": "angry"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tap",
+              "x": 0.15,
+              "y": 0.6,
+              "s": 0.8
+            },
+            {
+              "kind": "chair",
+              "x": 0.45,
+              "y": 0.82,
+              "s": 1.0
+            }
+          ],
+          "pop": [],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "പത്തു മിനിറ്റ്. ഇരുപത് മിനിറ്റ്. അര മണിക്കൂർ. ഒരു തുള്ളി പോലും വരുന്നില്ല.",
+        "cartoon": {
+          "bg": "yard",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "think",
+              "face": "sad"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tap",
+              "x": 0.15,
+              "y": 0.6,
+              "s": 0.8
+            },
+            {
+              "kind": "chair",
+              "x": 0.45,
+              "y": 0.82,
+              "s": 1.0
+            }
+          ],
+          "pop": [
+            {
+              "text": "30 മിനിറ്റ്",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 2.4,
+              "col": "white",
+              "sound": "tick",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "കാറ്റ്, തണൽ, പക്ഷികളുടെ പാട്ട്… എന്റെ കണ്ണുകൾ പതുക്കെ അടഞ്ഞു.",
         "cartoon": {
           "bg": "yard",
           "time": "day",
@@ -122,22 +279,23 @@
             {
               "kind": "chair",
               "x": 0.45,
-              "y": 0.8,
+              "y": 0.82,
               "s": 1.0
             }
           ],
+          "pop": [],
           "fx": [
             "zzz:appu"
           ],
-          "cam": "zoom_in"
+          "cam": "zoom_in",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "പെട്ടെന്ന് അയൽവക്കത്തെ ചേച്ചി ഓടി വന്നു വിളിച്ചു, വെള്ളം പോകുന്നേ!",
+        "id": "S7",
+        "line_ml": "അപ്പോൾ അയൽവക്കത്തെ ശാന്ത ചേച്ചിയുടെ നിലവിളി. \"അയ്യോ! വെള്ളം പോകുന്നേ! മോട്ടോർ ഓഫ് ആക്ക്!\"",
         "cartoon": {
           "bg": "yard",
           "time": "day",
@@ -160,37 +318,41 @@
               "label": "on"
             }
           ],
+          "pop": [
+            {
+              "text": "അയ്യോ!!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 0.6,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
           "fx": [
-            "exclaim:neighbour",
-            "lines"
+            "flood"
           ],
           "cam": "shake",
+          "sounds": [],
           "speaker": "neighbour"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S5",
-        "purpose": "twist",
-        "line_ml": "അച്ഛൻ ഓടി വന്നപ്പോൾ മുറ്റം മുഴുവൻ സ്വിമ്മിംഗ് പൂൾ! അപ്പു അപ്പോഴും നല്ല ഉറക്കത്തിൽ!",
+        "id": "S8",
+        "line_ml": "അച്ഛൻ ലുങ്കി മടക്കിക്കുത്തി ഓടി വന്നു. മുറ്റം മുഴുവൻ സ്വിമ്മിംഗ് പൂൾ!",
         "cartoon": {
           "bg": "yard",
           "time": "day",
           "chars": [
             {
               "who": "achan",
-              "x": 0.7,
+              "x": 0.9,
               "pose": "shock",
               "face": "shock",
-              "look": "left"
-            },
-            {
-              "who": "appu",
-              "x": 0.3,
-              "pose": "stand",
-              "face": "sleep",
-              "anim": "nod"
+              "look": "left",
+              "to_x": 0.65
             }
           ],
           "props": [
@@ -202,12 +364,117 @@
               "label": "on"
             }
           ],
+          "pop": [
+            {
+              "text": "ശ്ശ്ശ്!!",
+              "x": 0.4,
+              "y": 0.5,
+              "at": 1.6,
+              "col": "blue",
+              "sound": "splash",
+              "size": 118
+            }
+          ],
           "fx": [
-            "zzz:appu",
-            "exclaim:achan",
             "flood"
           ],
-          "cam": "punch"
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "ഞാനോ? അപ്പോഴും ആ കസേരയിൽ നല്ല ഉറക്കം. വെള്ളം കാലിൽ തട്ടിയിട്ടും അറിഞ്ഞില്ല!",
+        "cartoon": {
+          "bg": "yard",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.4,
+              "pose": "stand",
+              "face": "sleep",
+              "anim": "nod"
+            },
+            {
+              "who": "achan",
+              "x": 0.78,
+              "pose": "hips",
+              "face": "angry",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "chair",
+              "x": 0.4,
+              "y": 0.84,
+              "s": 1.0
+            }
+          ],
+          "pop": [
+            {
+              "text": "Zzz",
+              "x": 0.4,
+              "y": 0.47,
+              "at": 1.2,
+              "col": "white",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "flood",
+            "zzz:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "അന്ന് മുതൽ പുതിയ നിയമം. മോട്ടോർ ഓൺ ആക്കുമ്പോൾ ടാങ്ക് കാവൽ അമ്മയ്ക്ക്. എനിക്ക്, അമ്മയെ കാവൽ!",
+        "cartoon": {
+          "bg": "yard",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.65,
+              "pose": "point",
+              "face": "angry",
+              "look": "left",
+              "pose2": "hips"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "hips",
+              "face": "sly",
+              "flip": true
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.0,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
+          "speaker": "achan"
         },
         "image_prompt": "",
         "video_prompt": ""
@@ -250,6 +517,7 @@
   "blocked": "",
   "log": [
     "2026-12-15T21:30 cartoon job written by hand (old zero-credit format)",
-    "2026-12-11T13:19:41+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr"
+    "2026-12-11T13:19:41+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

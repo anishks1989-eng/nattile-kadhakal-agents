@@ -23,15 +23,66 @@
         "shirt": "#e67e22",
         "lower": "saree"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "ഓരോ ഗ്ലാസിലും അമ്മയുടെ പേര്!",
+    "hook_text": "പായസ ഗ്ലാസിൽ അമ്മയുടെ പേര്!",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "അമ്മയുടെ ഒരു നിയമം, വീട്ടിലെ ഓരോ സ്റ്റീൽ പാത്രത്തിലും പേര് കൊത്തണം!",
+        "line_ml": "അയൽവക്കത്തെ ചേച്ചി പായസം തന്നു. ഗ്ലാസിൽ കൊത്തിയിരിക്കുന്ന പേര്… സുമതി. എന്റെ അമ്മ!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "neighbour",
+              "x": 0.72,
+              "pose": "stand",
+              "face": "sad",
+              "look": "left",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "x": 0.5,
+              "y": 0.47,
+              "s": 0.8,
+              "label": "സുമതി",
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "?!",
+              "x": 0.3,
+              "y": 0.5,
+              "at": 0.6,
+              "col": "red",
+              "sound": "scratch",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "ഞങ്ങളുടെ വീട്ടിലെ ഓരോ സ്റ്റീൽ പാത്രത്തിലും അമ്മയുടെ പേര് കൊത്തിയിട്ടുണ്ട്. ഗ്ലാസ്, പ്ലേറ്റ്, തവി വരെ!",
         "cartoon": {
           "bg": "kitchen",
           "time": "day",
@@ -64,32 +115,42 @@
               "s": 0.6
             }
           ],
-          "fx": [
-            "sparkle:amma"
+          "pop": [
+            {
+              "text": "സുമതി",
+              "x": 0.8,
+              "y": 0.62,
+              "at": 1.6,
+              "style": "label"
+            }
           ],
-          "cam": "punch"
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "കല്യാണത്തിനും പരിപാടിക്കും കൊടുത്താൽ തിരിച്ചു കിട്ടണ്ടേ? അതാ കാരണം!",
+        "id": "S3",
+        "line_ml": "അമ്മ പറയും, \"കല്യാണത്തിനും പരിപാടിക്കും കൊടുത്താൽ തിരിച്ചു കിട്ടണ്ടേ? പേരില്ലെങ്കിൽ പോയി!\"",
         "cartoon": {
           "bg": "kitchen",
           "time": "day",
           "chars": [
             {
               "who": "amma",
-              "x": 0.35,
+              "x": 0.4,
               "pose": "point",
               "face": "angry",
               "flip": true
             },
             {
               "who": "appu",
-              "x": 0.75,
+              "x": 0.78,
               "pose": "stand",
               "face": "neutral",
               "look": "left"
@@ -99,22 +160,56 @@
             {
               "kind": "glass",
               "x": 0.55,
-              "y": 0.5,
+              "y": 0.47,
               "s": 0.6,
               "anim": "float"
             }
           ],
+          "pop": [],
           "fx": [],
           "cam": "zoom_in",
+          "sounds": [],
           "speaker": "amma"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "അങ്ങനെ ഒരു ദിവസം അയൽവക്കത്തെ വീട്ടിൽ ഒരു പിറന്നാൾ പരിപാടി.",
+        "id": "S4",
+        "line_ml": "എന്നിട്ടും മൂന്ന് വർഷം മുമ്പ് ഒരു ഗ്ലാസ് കാണാതായി. അമ്മ ആ ദുഃഖം ഇപ്പോഴും മറന്നിട്ടില്ല.",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.45,
+              "pose": "think",
+              "face": "sad"
+            }
+          ],
+          "props": [
+            {
+              "kind": "board",
+              "x": 0.78,
+              "y": 0.47,
+              "s": 0.6,
+              "label": "MISSING|ഗ്ലാസ് x1|2023"
+            }
+          ],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "sad_trombone@0.8"
+          ]
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "അങ്ങനെ ഒരു ദിവസം ശാന്ത ചേച്ചിയുടെ മോളുടെ പിറന്നാൾ. ഞങ്ങൾ ഒരുങ്ങി പോയി.",
         "cartoon": {
           "bg": "veranda",
           "time": "day",
@@ -143,18 +238,19 @@
             }
           ],
           "props": [],
+          "pop": [],
           "fx": [
             "sparkle"
           ],
-          "cam": "zoom_in"
+          "cam": "zoom_in",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "ചേച്ചി സ്നേഹത്തോടെ പായസം തന്നു. ഗ്ലാസ് കയ്യിൽ എടുത്തപ്പോൾ…",
+        "id": "S6",
+        "line_ml": "ചേച്ചി സ്നേഹത്തോടെ ചൂട് പായസം കൊണ്ടുവന്നു. നല്ല തിളങ്ങുന്ന സ്റ്റീൽ ഗ്ലാസിൽ.",
         "cartoon": {
           "bg": "living_room",
           "time": "day",
@@ -169,8 +265,40 @@
             {
               "who": "amma",
               "x": 0.3,
-              "pose": "hold",
+              "pose": "stand",
               "face": "happy",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "glass",
+              "hold": "neighbour",
+              "s": 0.55,
+              "at": 0.48
+            }
+          ],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "neighbour"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "അമ്മ ഗ്ലാസ് വാങ്ങി, ഒന്ന് കറക്കി നോക്കി. ഒരു പ്രൊഫഷണൽ ഡിറ്റക്ടീവിനെ പോലെ.",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.35,
+              "pose": "hold",
+              "face": "sly",
               "flip": true
             }
           ],
@@ -182,16 +310,27 @@
               "at": 0.48
             }
           ],
+          "pop": [
+            {
+              "text": "ഡിറ്റക്ടീവ് സുമതി",
+              "x": 0.35,
+              "y": 0.52,
+              "at": 1.6,
+              "style": "label"
+            }
+          ],
           "fx": [],
-          "cam": "zoom_in"
+          "cam": "zoom_in",
+          "sounds": [
+            "drumroll@0"
+          ]
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S5",
-        "purpose": "twist",
-        "line_ml": "അതിൽ എഴുതിയിരിക്കുന്നു, സുമതി! അമ്മയുടെ പേര്! മൂന്ന് വർഷം മുമ്പ് കാണാതായ ഗ്ലാസ്!",
+        "id": "S8",
+        "line_ml": "അടിയിൽ തെളിഞ്ഞു വന്നു, സുമതി! മൂന്ന് വർഷം മുമ്പ് കാണാതായ അതേ ഗ്ലാസ്!",
         "cartoon": {
           "bg": "living_room",
           "time": "day",
@@ -201,6 +340,85 @@
               "x": 0.3,
               "pose": "shock",
               "face": "shock",
+              "flip": true,
+              "anim": "squash"
+            }
+          ],
+          "props": [
+            {
+              "kind": "sign",
+              "x": 0.5,
+              "y": 0.47,
+              "s": 0.8,
+              "label": "സുമതി",
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "കിട്ടി!!",
+              "x": 0.72,
+              "y": 0.5,
+              "at": 2.4,
+              "col": "yellow",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "ചേച്ചി വിയർത്തു. \"അത്… അത്… നിങ്ങളുടെ ഗ്ലാസ് ഞങ്ങളുടെ വീട്ടിൽ ഹോം സ്റ്റേ ചെയ്യുകയായിരുന്നു!\"",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "neighbour",
+              "x": 0.7,
+              "pose": "shrug",
+              "face": "shock",
+              "look": "left",
+              "anim": "tremble"
+            },
+            {
+              "who": "amma",
+              "x": 0.3,
+              "pose": "hips",
+              "face": "sly",
+              "flip": true
+            }
+          ],
+          "props": [],
+          "pop": [],
+          "fx": [
+            "sweat:neighbour"
+          ],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "neighbour"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "അമ്മ പായസം മുഴുവൻ കുടിച്ചു, ഗ്ലാസ് ബാഗിലിട്ടു. \"ഗ്ലാസിന് പായസം ഫ്രീ!\"",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.35,
+              "pose": "hold",
+              "face": "happy",
               "flip": true
             },
             {
@@ -208,25 +426,33 @@
               "x": 0.72,
               "pose": "stand",
               "face": "sad",
-              "look": "left",
-              "anim": "tremble"
+              "look": "left"
             }
           ],
           "props": [
             {
-              "kind": "sign",
-              "x": 0.5,
-              "y": 0.42,
-              "s": 0.8,
-              "label": "സുമതി",
-              "anim": "float"
+              "kind": "glass",
+              "hold": "amma",
+              "s": 0.5,
+              "at": 0.48
             }
           ],
-          "fx": [
-            "exclaim:amma",
-            "sweat:neighbour"
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
           ],
-          "cam": "punch"
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
+          "speaker": "amma"
         },
         "image_prompt": "",
         "video_prompt": ""
@@ -269,6 +495,7 @@
   "blocked": "",
   "log": [
     "2026-12-17T19:00 cartoon job written by hand (old zero-credit format)",
-    "2026-12-11T13:25:43+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr"
+    "2026-12-11T13:25:43+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

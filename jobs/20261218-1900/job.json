@@ -23,193 +23,15 @@
         "shirt": "#2c3e7a",
         "lower": "mundu"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "ഒരു മീൻ കഷണം, മൂന്ന് പേർ!",
+    "hook_text": "അവസാനത്തെ മീൻ കഷണം കൊണ്ടുപോയത്…",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "ഊണ് മേശയിൽ ഒരു കഷണം മീൻ വറുത്തത് മാത്രം ബാക്കി!",
-        "cartoon": {
-          "bg": "dining",
-          "time": "night",
-          "chars": [
-            {
-              "who": "appu",
-              "x": 0.2,
-              "pose": "stand",
-              "face": "shock",
-              "flip": true
-            },
-            {
-              "who": "amma",
-              "x": 0.5,
-              "pose": "stand",
-              "face": "neutral"
-            },
-            {
-              "who": "achan",
-              "x": 0.8,
-              "pose": "stand",
-              "face": "neutral",
-              "look": "left"
-            }
-          ],
-          "props": [
-            {
-              "kind": "fish_plate",
-              "x": 0.5,
-              "y": 0.7,
-              "s": 0.9,
-              "front": true
-            }
-          ],
-          "fx": [
-            "sparkle"
-          ],
-          "cam": "punch"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "അച്ഛൻ പറഞ്ഞു, എനിക്ക് വയറു നിറഞ്ഞു, അപ്പു എടുത്തോ.",
-        "cartoon": {
-          "bg": "dining",
-          "time": "night",
-          "chars": [
-            {
-              "who": "achan",
-              "x": 0.7,
-              "pose": "hold",
-              "face": "happy",
-              "look": "left"
-            },
-            {
-              "who": "appu",
-              "x": 0.3,
-              "pose": "stand",
-              "face": "neutral",
-              "flip": true
-            }
-          ],
-          "props": [
-            {
-              "kind": "fish_plate",
-              "x": 0.5,
-              "y": 0.7,
-              "s": 0.8,
-              "front": true
-            }
-          ],
-          "fx": [],
-          "cam": "zoom_in",
-          "speaker": "achan"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "അപ്പു പറഞ്ഞു, വേണ്ട, അമ്മ എടുത്തോ. അമ്മ പറഞ്ഞു, എനിക്ക് വേണ്ട, അച്ഛൻ എടുത്തോ!",
-        "cartoon": {
-          "bg": "dining",
-          "time": "night",
-          "chars": [
-            {
-              "who": "appu",
-              "x": 0.2,
-              "pose": "point",
-              "face": "happy",
-              "flip": true
-            },
-            {
-              "who": "amma",
-              "x": 0.5,
-              "pose": "point",
-              "face": "happy",
-              "flip": true
-            },
-            {
-              "who": "achan",
-              "x": 0.8,
-              "pose": "shrug",
-              "face": "happy",
-              "look": "left"
-            }
-          ],
-          "props": [
-            {
-              "kind": "fish_plate",
-              "x": 0.5,
-              "y": 0.72,
-              "s": 0.8,
-              "front": true
-            }
-          ],
-          "fx": [
-            "question"
-          ],
-          "cam": "zoom_in"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "പത്ത് മിനിറ്റ് ത്യാഗ മത്സരം! ആരും എടുക്കുന്നില്ല!",
-        "cartoon": {
-          "bg": "dining",
-          "time": "night",
-          "chars": [
-            {
-              "who": "appu",
-              "x": 0.2,
-              "pose": "hips",
-              "face": "angry",
-              "flip": true
-            },
-            {
-              "who": "amma",
-              "x": 0.5,
-              "pose": "hips",
-              "face": "angry"
-            },
-            {
-              "who": "achan",
-              "x": 0.8,
-              "pose": "hips",
-              "face": "angry",
-              "look": "left"
-            }
-          ],
-          "props": [
-            {
-              "kind": "fish_plate",
-              "x": 0.5,
-              "y": 0.72,
-              "s": 0.8,
-              "front": true
-            }
-          ],
-          "fx": [
-            "sweat:achan"
-          ],
-          "cam": "shake"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S5",
-        "purpose": "twist",
-        "line_ml": "അപ്പോഴാണ് മേശക്കടിയിൽ നിന്ന് ഒരാൾ വന്നത്. പൂച്ച! കഷണവും കൊണ്ട് ഒറ്റ ഓട്ടം!",
+        "line_ml": "പത്ത് മിനിറ്റ് ത്യാഗ മത്സരം. ഒടുവിൽ അവസാനത്തെ മീൻ കഷണം കൊണ്ടുപോയത്… ഞങ്ങളുടെ പൂച്ച!",
         "cartoon": {
           "bg": "dining",
           "time": "night",
@@ -247,16 +69,521 @@
             {
               "kind": "fish_plate",
               "x": 0.55,
-              "y": 0.62,
+              "y": 0.6,
               "s": 0.5,
               "anim": "float"
             }
           ],
+          "pop": [
+            {
+              "text": "മ്യാവൂ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 0.4,
+              "col": "yellow",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "ഞായറാഴ്ച ഉച്ചയൂണ്. മീൻ വറുത്തത്. എല്ലാവരും കഴിച്ചു, മേശയിൽ ഒരു കഷണം മാത്രം ബാക്കി.",
+        "cartoon": {
+          "bg": "dining",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "stand",
+              "face": "happy",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "stand",
+              "face": "neutral"
+            },
+            {
+              "who": "achan",
+              "x": 0.8,
+              "pose": "stand",
+              "face": "neutral",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "fish_plate",
+              "x": 0.5,
+              "y": 0.7,
+              "s": 0.9,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "x1",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 2.8,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "എല്ലാവരുടെയും കണ്ണ് ആ കഷണത്തിൽ. പക്ഷേ മലയാളി മര്യാദ, ആരും നേരിട്ട് എടുക്കില്ല!",
+        "cartoon": {
+          "bg": "dining",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "think",
+              "face": "sly",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "think",
+              "face": "sly"
+            },
+            {
+              "who": "achan",
+              "x": 0.8,
+              "pose": "think",
+              "face": "sly",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "fish_plate",
+              "x": 0.5,
+              "y": 0.72,
+              "s": 0.8,
+              "front": true
+            }
+          ],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "drumroll@0.5"
+          ]
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "അച്ഛൻ തുടങ്ങി. \"എനിക്ക് വയറു നിറഞ്ഞു. അപ്പു എടുത്തോ.\"",
+        "cartoon": {
+          "bg": "dining",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.72,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "stand",
+              "face": "neutral",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "fish_plate",
+              "x": 0.5,
+              "y": 0.72,
+              "s": 0.8,
+              "front": true
+            }
+          ],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "achan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "ഞാൻ പറഞ്ഞു, \"വേണ്ട അച്ഛാ, അമ്മ എടുത്തോ.\" അമ്മ പറഞ്ഞു, \"എനിക്ക് വേണ്ട, അച്ഛൻ എടുത്തോ!\"",
+        "cartoon": {
+          "bg": "dining",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "point",
+              "face": "happy",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "point",
+              "face": "happy",
+              "flip": true
+            },
+            {
+              "who": "achan",
+              "x": 0.8,
+              "pose": "shrug",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "fish_plate",
+              "x": 0.5,
+              "y": 0.72,
+              "s": 0.8,
+              "front": true
+            }
+          ],
+          "pop": [],
           "fx": [
-            "exclaim:amma",
+            "question"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "പിന്നെ അത് ഒരു ടെന്നീസ് മാച്ച് ആയി. നീ എടുക്ക്! നീ എടുക്ക്! നിങ്ങൾ എടുക്ക്!",
+        "cartoon": {
+          "bg": "dining",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "point",
+              "face": "angry",
+              "flip": true,
+              "pose2": "hips"
+            },
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "point",
+              "face": "angry",
+              "pose2": "hips"
+            },
+            {
+              "who": "achan",
+              "x": 0.8,
+              "pose": "point",
+              "face": "angry",
+              "look": "left",
+              "pose2": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "fish_plate",
+              "x": 0.5,
+              "y": 0.72,
+              "s": 0.8,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "നീ!",
+              "x": 0.2,
+              "y": 0.47,
+              "at": 0.8,
+              "col": "red",
+              "sound": "pop",
+              "size": 118
+            },
+            {
+              "text": "നീ!",
+              "x": 0.5,
+              "y": 0.52,
+              "at": 1.8,
+              "col": "red",
+              "sound": "pop",
+              "size": 118
+            },
+            {
+              "text": "നിങ്ങൾ!",
+              "x": 0.8,
+              "y": 0.47,
+              "at": 2.8,
+              "col": "red",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "പത്ത് മിനിറ്റ് കഴിഞ്ഞു. ആരും തോൽക്കുന്നില്ല. മീൻ കഷണം തണുത്തു തുടങ്ങി.",
+        "cartoon": {
+          "bg": "dining",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "hips",
+              "face": "angry",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "hips",
+              "face": "angry"
+            },
+            {
+              "who": "achan",
+              "x": 0.8,
+              "pose": "hips",
+              "face": "angry",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "fish_plate",
+              "x": 0.5,
+              "y": 0.72,
+              "s": 0.8,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "10 മിനിറ്റ്",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 1.4,
+              "col": "white",
+              "sound": "tick",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "അപ്പോൾ മേശക്കടിയിൽ നിന്ന് ഒരു ശബ്ദം. മ്യാവൂ…",
+        "cartoon": {
+          "bg": "dining",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "stand",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "stand",
+              "face": "shock"
+            },
+            {
+              "who": "achan",
+              "x": 0.8,
+              "pose": "stand",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cat",
+              "x": 0.5,
+              "y": 0.86,
+              "s": 0.6,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "മ്യാവൂ…",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 1.8,
+              "col": "yellow",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "focus_y": 0.9
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "ഒറ്റ ചാട്ടം! കഷണവും കൊണ്ട് പൂച്ച പറമ്പിലേക്ക്! മൂന്ന് പേരും വായ് തുറന്ന് നിന്നു!",
+        "cartoon": {
+          "bg": "dining",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "shock",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "shock",
+              "face": "shock"
+            },
+            {
+              "who": "achan",
+              "x": 0.8,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cat",
+              "x": 0.9,
+              "y": 0.8,
+              "s": 0.7,
+              "front": true,
+              "anim": "shake"
+            },
+            {
+              "kind": "fish_plate",
+              "x": 0.88,
+              "y": 0.62,
+              "s": 0.4,
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഠപ്പ്!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 0.4,
+              "col": "red",
+              "sound": "zip",
+              "size": 118
+            }
+          ],
+          "fx": [
             "lines"
           ],
-          "cam": "punch"
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "അച്ഛൻ പറഞ്ഞു, \"കണ്ടോ, ത്യാഗം ചെയ്തവന് ഒന്നും കിട്ടില്ല!\" അന്ന് മുതൽ അവസാന കഷണം ആദ്യം എടുക്കുന്നത് പൂച്ചയാ!",
+        "cartoon": {
+          "bg": "dining",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.7,
+              "pose": "shrug",
+              "face": "sad",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "think",
+              "face": "sad",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "cat",
+              "x": 0.48,
+              "y": 0.84,
+              "s": 0.6,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.4,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
+          "speaker": "achan"
         },
         "image_prompt": "",
         "video_prompt": ""
@@ -299,6 +626,7 @@
   "blocked": "",
   "log": [
     "2026-12-18T19:00 cartoon job written by hand (old zero-credit format)",
-    "2026-12-11T13:29:44+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr"
+    "2026-12-11T13:29:44+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

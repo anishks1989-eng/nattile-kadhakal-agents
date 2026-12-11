@@ -1,6 +1,6 @@
 {
   "job_id": "20261212-2130",
-  "stage": "voiced",
+  "stage": "script_ok",
   "publish_at": "2026-12-12T21:30:00+05:30",
   "story": {
     "format": "cartoon",
@@ -23,22 +23,64 @@
         "shirt": "#ecf0f1",
         "lower": "lungi"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "പുതിയ ഹെയർസ്റ്റൈൽ വേണം!",
+    "hook_text": "കണ്ണാടിയിൽ ഒരു കുഞ്ഞ് അച്ഛൻ!",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "അപ്പുവിന് ഒറ്റ ആഗ്രഹം, ഇത്തവണ പുതിയ സ്റ്റൈലിൽ മുടി വെട്ടണം!",
+        "line_ml": "ബാർബർ ഷോപ്പിലെ കണ്ണാടിയിൽ നോക്കിയ ഞാൻ ഞെട്ടി. അവിടെ ഇരിക്കുന്നു, ഒരു കുഞ്ഞ് അച്ഛൻ!",
         "cartoon": {
           "bg": "barber",
           "time": "day",
           "chars": [
             {
               "who": "appu",
-              "x": 0.5,
+              "x": 0.4,
+              "pose": "shock",
+              "face": "shock",
+              "hair": "man",
+              "anim": "tremble"
+            },
+            {
+              "who": "achan",
+              "x": 0.78,
+              "pose": "hips",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "?!",
+              "x": 0.4,
+              "y": 0.47,
+              "at": 0.5,
+              "col": "red",
+              "sound": "scratch",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "രാവിലെ ഞാൻ ഒരു തീരുമാനം എടുത്തിരുന്നു. ഇത്തവണ സിനിമാ ഹീറോയുടെ സ്റ്റൈലിൽ മുടി വെട്ടും!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
               "pose": "arms_up",
               "face": "happy",
               "anim": "bounce"
@@ -46,25 +88,125 @@
           ],
           "props": [
             {
-              "kind": "scissors",
+              "kind": "phone",
               "x": 0.78,
-              "y": 0.45,
-              "s": 0.7,
+              "y": 0.47,
+              "s": 0.6,
               "anim": "float"
             }
           ],
+          "pop": [],
           "fx": [
             "sparkle:appu"
           ],
-          "cam": "punch"
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "അച്ഛൻ ബാർബറോട് പറഞ്ഞു, ചെറുതാക്കി വെട്ടിക്കോ, പതിവുപോലെ.",
+        "id": "S3",
+        "line_ml": "പക്ഷേ ഞങ്ങളുടെ വീട്ടിൽ ഒരു നിയമം ഉണ്ട്. മുടി വെട്ടാൻ അച്ഛനും കൂടെ വരും!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.62,
+              "pose": "point",
+              "face": "neutral",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "stand",
+              "face": "sad",
+              "flip": true
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "നിയമം!",
+              "x": 0.62,
+              "y": 0.47,
+              "at": 2.4,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "ബാർബർ കുട്ടപ്പൻ ചേട്ടൻ. ഇരുപത് വർഷമായി ഒരേ കത്രിക, ഒരേ റേഡിയോ, ഒരേ സ്റ്റൈൽ!",
+        "cartoon": {
+          "bg": "barber",
+          "time": "day",
+          "chars": [
+            {
+              "who": "barber",
+              "x": 0.55,
+              "pose": "hold",
+              "face": "happy",
+              "anim": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "scissors",
+              "hold": "barber",
+              "s": 0.55,
+              "at": 0.55,
+              "anim": "shake"
+            },
+            {
+              "kind": "radio",
+              "x": 0.85,
+              "y": 0.72,
+              "s": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "കുട്ടപ്പൻ ചേട്ടൻ",
+              "x": 0.55,
+              "y": 0.52,
+              "at": 0.3,
+              "style": "label"
+            },
+            {
+              "text": "x20 വർഷം",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 90
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "അച്ഛൻ പറഞ്ഞു, \"ചെറുതാക്കി വെട്ടിക്കോ, പതിവുപോലെ.\" കുട്ടപ്പൻ ചേട്ടൻ തലയാട്ടി.",
         "cartoon": {
           "bg": "barber",
           "time": "day",
@@ -82,7 +224,7 @@
               "pose": "hold",
               "face": "happy",
               "look": "left",
-              "talk": false
+              "anim": "nod"
             }
           ],
           "props": [
@@ -90,20 +232,21 @@
               "kind": "scissors",
               "hold": "barber",
               "s": 0.5,
-              "at": 0.5
+              "at": 0.55
             }
           ],
+          "pop": [],
           "fx": [],
           "cam": "zoom_in",
+          "sounds": [],
           "speaker": "achan"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "അപ്പു രഹസ്യമായി ഫോട്ടോ കാണിച്ചു, ദാ ഇതുപോലെ വേണം ചേട്ടാ!",
+        "id": "S6",
+        "line_ml": "അച്ഛൻ പേപ്പർ വായിക്കാൻ തിരിഞ്ഞ തക്കത്തിന് ഞാൻ ഫോട്ടോ കാണിച്ചു. \"ചേട്ടാ, ദാ ഇതുപോലെ!\"",
         "cartoon": {
           "bg": "barber",
           "time": "day",
@@ -131,28 +274,79 @@
               "at": 0.5
             }
           ],
-          "fx": [
-            "question:barber"
+          "pop": [
+            {
+              "text": "ശ്ശ്!",
+              "x": 0.35,
+              "y": 0.47,
+              "at": 0.6,
+              "col": "white",
+              "sound": "zip",
+              "size": 118
+            }
           ],
-          "cam": "zoom_in"
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "appu"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "ബാർബർ ചിരിച്ചു തലയാട്ടി, ക്ലിക്ക് ക്ലിക്ക്… പത്തു മിനിറ്റ്!",
+        "id": "S7",
+        "line_ml": "ചേട്ടൻ ഫോട്ടോ നോക്കി, എന്നെ നോക്കി, പിന്നെ അച്ഛനെ നോക്കി. \"ശരി മോനേ, മനസ്സിലായി!\"",
+        "cartoon": {
+          "bg": "barber",
+          "time": "day",
+          "chars": [
+            {
+              "who": "barber",
+              "x": 0.6,
+              "pose": "think",
+              "face": "sly",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "arms_up",
+              "face": "happy",
+              "flip": true
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "മനസ്സിലായി!",
+              "x": 0.6,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "green",
+              "sound": "tada",
+              "size": 90
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "barber"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "ക്ലിക്ക് ക്ലിക്ക് ക്ലിക്ക്… പത്തു മിനിറ്റ്. ഞാൻ കണ്ണടച്ച് ഇരുന്നു, ഹീറോ ആകാൻ!",
         "cartoon": {
           "bg": "barber",
           "time": "day",
           "chars": [
             {
               "who": "appu",
-              "x": 0.5,
+              "x": 0.45,
               "pose": "stand",
-              "face": "shock",
-              "anim": "tremble"
+              "face": "sleep"
             },
             {
               "who": "barber",
@@ -166,9 +360,9 @@
           "props": [
             {
               "kind": "chair",
-              "x": 0.5,
-              "y": 0.8,
-              "s": 1.1
+              "x": 0.45,
+              "y": 0.82,
+              "s": 1.0
             },
             {
               "kind": "scissors",
@@ -178,43 +372,115 @@
               "anim": "shake"
             }
           ],
-          "fx": [
-            "sweat:appu"
+          "pop": [
+            {
+              "text": "ക്ലിക്ക്!",
+              "x": 0.45,
+              "y": 0.47,
+              "at": 0.4,
+              "col": "white",
+              "sound": "pop",
+              "size": 118
+            },
+            {
+              "text": "ക്ലിക്ക്!",
+              "x": 0.7,
+              "y": 0.5,
+              "at": 1.0,
+              "col": "white",
+              "sound": "pop",
+              "size": 118
+            }
           ],
-          "cam": "zoom_in"
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S5",
-        "purpose": "twist",
-        "line_ml": "കണ്ണാടിയിൽ നോക്കിയപ്പോൾ, അതാ ഇരിക്കുന്നു, ഒരു കുഞ്ഞ് അച്ഛൻ!",
+        "id": "S9",
+        "line_ml": "കണ്ണ് തുറന്നപ്പോൾ… അതേ മീശയില്ലാത്ത അച്ഛൻ സ്റ്റൈൽ! സൈഡ് പാർട്ടീഷൻ, പിന്നിൽ ഷോർട്ട്!",
         "cartoon": {
           "bg": "barber",
           "time": "day",
           "chars": [
             {
               "who": "appu",
-              "x": 0.3,
+              "x": 0.4,
               "pose": "shock",
               "face": "shock",
-              "hair": "man"
+              "hair": "man",
+              "anim": "squash"
             },
             {
-              "who": "achan",
-              "x": 0.72,
-              "pose": "arms_up",
+              "who": "barber",
+              "x": 0.78,
+              "pose": "hips",
               "face": "happy",
               "look": "left"
             }
           ],
           "props": [],
-          "fx": [
-            "exclaim:appu",
-            "lines"
+          "pop": [
+            {
+              "text": "അയ്യോ!!",
+              "x": 0.4,
+              "y": 0.47,
+              "at": 0.6,
+              "col": "red",
+              "sound": "sad_trombone",
+              "size": 118
+            }
           ],
-          "cam": "punch"
+          "fx": [],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "അച്ഛൻ സന്തോഷത്തോടെ പറഞ്ഞു, \"ഇപ്പോഴാ നീ എന്റെ മോനെ പോലെ ആയത്!\" കുട്ടപ്പൻ ചേട്ടന് ഒറ്റ സ്റ്റൈലേ അറിയൂ!",
+        "cartoon": {
+          "bg": "barber",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.68,
+              "pose": "arms_up",
+              "face": "happy",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "think",
+              "face": "sad",
+              "flip": true,
+              "hair": "man"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.2,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
+          "speaker": "achan"
         },
         "image_prompt": "",
         "video_prompt": ""
@@ -249,28 +515,7 @@
     "caption_full": "ബാർബറുടെ ഒരേയൊരു സ്റ്റൈൽ ✂️ The Barber's Only Style\n\nഫോട്ടോ കാണിച്ച് സ്റ്റൈൽ ചോദിച്ചു… കിട്ടിയത് അച്ഛന്റെ ഇരുപത് വർഷം പഴക്കമുള്ള സ്റ്റൈൽ! ✂️😂\n\n👉 നിങ്ങളുടെ കുട്ടിക്കാലത്തെ ബാർബർ ഷോപ്പ് ഹെയർസ്റ്റൈൽ ഏതായിരുന്നു? 😂👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#haircut #barbershop #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "ഫോട്ടോ കാണിച്ച് സ്റ്റൈൽ ചോദിച്ചു… കിട്ടിയത് അച്ഛന്റെ ഇരുപത് വർഷം പഴക്കമുള്ള സ്റ്റൈൽ! ✂️😂\n\nAppu shows the barber a film-star hairstyle photo; the barber nods and gives him exactly Achan's 20-year-old haircut.\n\n👉 നിങ്ങളുടെ കുട്ടിക്കാലത്തെ ബാർബർ ഷോപ്പ് ഹെയർസ്റ്റൈൽ ഏതായിരുന്നു? 😂👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#haircut #barbershop #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {
-    "S1": {
-      "file": "vo/S1.wav",
-      "duration": 3.609
-    },
-    "S2": {
-      "file": "vo/S2.wav",
-      "duration": 3.03
-    },
-    "S3": {
-      "file": "vo/S3.wav",
-      "duration": 3.128
-    },
-    "S4": {
-      "file": "vo/S4.wav",
-      "duration": 3.45
-    },
-    "S5": {
-      "file": "vo/S5.wav",
-      "duration": 3.54
-    }
-  },
+  "voice": {},
   "clips": [],
   "final": "",
   "published": {},
@@ -278,6 +523,7 @@
   "blocked": "",
   "log": [
     "2026-12-12T21:30 cartoon job written by hand (old zero-credit format)",
-    "2026-12-11T13:06:46+05:30 stage -> voiced"
+    "2026-12-11T13:06:46+05:30 stage -> voiced",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

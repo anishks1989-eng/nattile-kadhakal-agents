@@ -1,6 +1,6 @@
 {
   "job_id": "20261218-2130",
-  "stage": "voiced",
+  "stage": "script_ok",
   "publish_at": "2026-12-18T21:30:00+05:30",
   "story": {
     "format": "cartoon",
@@ -23,15 +23,57 @@
         "shirt": "#3498db",
         "lower": "#7f8c8d"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "ഞായറാഴ്ച രാവിലെ എണ്ണ കുപ്പി!",
+    "hook_text": "എണ്ണ തലയൻ ഗ്രൗണ്ടിലെ ഹീറോ!",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "ഞായറാഴ്ച രാവിലെ അമ്മ എണ്ണ കുപ്പിയുമായി വന്നാൽ, അപ്പുവിന്റെ ഹൃദയം നിലയ്ക്കും!",
+        "line_ml": "പിറ്റേ ഞായറാഴ്ച ഗ്രൗണ്ടിൽ എല്ലാവരുടെയും തലയിൽ എണ്ണ. അതിന് കാരണക്കാരൻ, ഞാൻ!",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "hips",
+              "face": "sly"
+            },
+            {
+              "who": "friend",
+              "x": 0.7,
+              "pose": "arms_up",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "എണ്ണ ടീം!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 0.5,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle"
+          ],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "ഞായറാഴ്ച രാവിലെ അമ്മ എണ്ണക്കുപ്പിയുമായി വന്നാൽ, എന്റെ ഹൃദയം നിലയ്ക്കും!",
         "cartoon": {
           "bg": "yard",
           "time": "day",
@@ -60,18 +102,30 @@
               "at": 0.5
             }
           ],
-          "fx": [
-            "exclaim:appu"
+          "pop": [
+            {
+              "text": "അയ്യോ!",
+              "x": 0.3,
+              "y": 0.47,
+              "at": 2.2,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
           ],
-          "cam": "punch"
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "അര കുപ്പി വെളിച്ചെണ്ണ തലയിൽ! ഇനി ഒരു മണിക്കൂർ കഴിഞ്ഞേ കുളിക്കാവൂ!",
+        "id": "S3",
+        "line_ml": "അര കുപ്പി വെളിച്ചെണ്ണ തലയിൽ! ഇനി ഒരു മണിക്കൂർ കഴിഞ്ഞേ കുളിക്കാവൂ. അതാണ് നിയമം!",
         "cartoon": {
           "bg": "yard",
           "time": "day",
@@ -100,18 +154,70 @@
               "anim": "float"
             }
           ],
+          "pop": [
+            {
+              "text": "1 മണിക്കൂർ",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "white",
+              "sound": "tick",
+              "size": 118
+            }
+          ],
           "fx": [
             "sweat:appu"
           ],
-          "cam": "zoom_in"
+          "cam": "zoom_in",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "പുറത്ത് കൂട്ടുകാർ ക്രിക്കറ്റ് കളിക്കുന്നു! അപ്പു പതുക്കെ ചാടി.",
+        "id": "S4",
+        "line_ml": "പുറത്ത് നിന്ന് ബാറ്റിന്റെ ടക്ക് ടക്ക്. കൂട്ടുകാർ ക്രിക്കറ്റ് തുടങ്ങി!",
+        "cartoon": {
+          "bg": "yard",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "think",
+              "face": "sad"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bat",
+              "x": 0.8,
+              "y": 0.44,
+              "s": 0.6,
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ടക്ക്!",
+              "x": 0.8,
+              "y": 0.52,
+              "at": 1.4,
+              "col": "white",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "അമ്മ അടുക്കളയിലേക്ക് തിരിഞ്ഞതും, ഞാൻ പതുക്കെ മതിൽ ചാടി!",
         "cartoon": {
           "bg": "yard",
           "time": "day",
@@ -125,25 +231,28 @@
               "anim": "tiptoe"
             }
           ],
-          "props": [
+          "props": [],
+          "pop": [
             {
-              "kind": "bat",
-              "x": 0.8,
-              "y": 0.42,
-              "s": 0.6,
-              "anim": "float"
+              "text": "ശ്ശ്!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 1.0,
+              "col": "white",
+              "sound": "zip",
+              "size": 118
             }
           ],
           "fx": [],
-          "cam": "zoom_in"
+          "cam": "zoom_in",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "ഗ്രൗണ്ടിൽ എത്തിയപ്പോൾ എല്ലാവരും നോക്കി. അയ്യോ, കളിയാക്കുമോ?",
+        "id": "S6",
+        "line_ml": "ഗ്രൗണ്ടിൽ എത്തിയപ്പോൾ എല്ലാവരും എന്നെ തുറിച്ചു നോക്കി. തലയിൽ നിന്ന് എണ്ണ ഒലിക്കുന്നു, തിളങ്ങുന്നു!",
         "cartoon": {
           "bg": "ground",
           "time": "day",
@@ -171,18 +280,53 @@
               "s": 0.6
             }
           ],
+          "pop": [],
           "fx": [
-            "question:appu"
+            "sparkle:appu",
+            "sweat:appu"
           ],
-          "cam": "zoom_in"
+          "cam": "zoom_in",
+          "sounds": [
+            "drumroll@0"
+          ]
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S5",
-        "purpose": "twist",
-        "line_ml": "കൂട്ടുകാരൻ പറഞ്ഞു, എടാ, എന്തൊരു ഹെയർസ്റ്റൈൽ! സിനിമാ ഹീറോയെ പോലെ! പിറ്റേ ഞായർ എല്ലാവരും എണ്ണ തേച്ചു വന്നു!",
+        "id": "S7",
+        "line_ml": "ഞാൻ വിചാരിച്ചു, ഇന്ന് കളിയാക്കി കൊല്ലും. പേരും ഇട്ടുകാണും, എണ്ണ അപ്പു!",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.4,
+              "pose": "think",
+              "face": "sad"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "എണ്ണ അപ്പു?",
+              "x": 0.4,
+              "y": 0.52,
+              "at": 2.4,
+              "style": "label"
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "പക്ഷേ കൂട്ടുകാരൻ പറഞ്ഞു, \"എടാ! എന്തൊരു ഹെയർസ്റ്റൈൽ! സിനിമയിലെ ഹീറോയെ പോലെ!\"",
         "cartoon": {
           "bg": "ground",
           "time": "day",
@@ -197,17 +341,114 @@
             {
               "who": "appu",
               "x": 0.3,
+              "pose": "stand",
+              "face": "shock",
+              "flip": true
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഹീറോ!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 2.8,
+              "col": "green",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "friend"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "അന്ന് ഞാൻ അടിച്ചത് മൂന്ന് ഫോർ. പന്ത് പോലും എന്റെ തലയിൽ തട്ടി തെന്നിപ്പോയി!",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
               "pose": "arms_up",
               "face": "happy",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "ball",
+              "x": 0.75,
+              "y": 0.4,
+              "s": 0.6,
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "4! 4! 4!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 1.2,
+              "col": "yellow",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "പിറ്റേ ഞായർ ടീം മുഴുവൻ എണ്ണ തേച്ചു വന്നു. ഗ്രൗണ്ടിൽ വെളിച്ചെണ്ണ മണം. അമ്മമാർ എല്ലാവരും ഹാപ്പി!",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "bounce"
+            },
+            {
+              "who": "friend",
+              "x": 0.7,
+              "pose": "arms_up",
+              "face": "happy",
+              "look": "left",
               "anim": "bounce"
             }
           ],
           "props": [],
-          "fx": [
-            "sparkle:appu"
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.0,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
           ],
-          "cam": "punch",
-          "speaker": "friend"
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9
         },
         "image_prompt": "",
         "video_prompt": ""
@@ -242,28 +483,7 @@
     "caption_full": "ഞായറാഴ്ച എണ്ണ തേപ്പ് 🛁 Sunday Oil Bath\n\nഞായറാഴ്ച എണ്ണ തേപ്പിൽ നിന്ന് രക്ഷപ്പെട്ട അപ്പു… പക്ഷേ ട്വിസ്റ്റ് ഗ്രൗണ്ടിൽ! 🛁😂\n\n👉 ഞായറാഴ്ച എണ്ണ തേച്ചു കുളി നിങ്ങളുടെ വീട്ടിലും ഉണ്ടായിരുന്നോ? 🛁👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#coconutoil #sundaymemories #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "ഞായറാഴ്ച എണ്ണ തേപ്പിൽ നിന്ന് രക്ഷപ്പെട്ട അപ്പു… പക്ഷേ ട്വിസ്റ്റ് ഗ്രൗണ്ടിൽ! 🛁😂\n\nEvery Sunday Amma oils Appu's hair for the head bath; he escapes to play cricket with oily hair and becomes the 'styled' star of the team.\n\n👉 ഞായറാഴ്ച എണ്ണ തേച്ചു കുളി നിങ്ങളുടെ വീട്ടിലും ഉണ്ടായിരുന്നോ? 🛁👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#coconutoil #sundaymemories #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {
-    "S1": {
-      "file": "vo/S1.wav",
-      "duration": 4.65
-    },
-    "S2": {
-      "file": "vo/S2.wav",
-      "duration": 4.45
-    },
-    "S3": {
-      "file": "vo/S3.wav",
-      "duration": 3.853
-    },
-    "S4": {
-      "file": "vo/S4.wav",
-      "duration": 3.401
-    },
-    "S5": {
-      "file": "vo/S5.wav",
-      "duration": 8.64
-    }
-  },
+  "voice": {},
   "clips": [],
   "final": "",
   "published": {},
@@ -271,6 +491,7 @@
   "blocked": "",
   "log": [
     "2026-12-18T21:30 cartoon job written by hand (old zero-credit format)",
-    "2026-12-11T13:30:50+05:30 stage -> voiced"
+    "2026-12-11T13:30:50+05:30 stage -> voiced",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

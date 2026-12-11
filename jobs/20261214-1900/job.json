@@ -13,113 +13,34 @@
         "shirt": "#f1c40f",
         "lower": "#2c3e50"
       },
-      "maaman": {
-        "type": "man",
-        "shirt": "#ecf0f1",
-        "lower": "#34495e"
-      },
       "amma": {
         "type": "woman",
         "shirt": "#27ae60",
         "lower": "saree"
+      },
+      "maaman": {
+        "type": "man",
+        "shirt": "#ecf0f1",
+        "lower": "#34495e"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "ഗൾഫ് പെട്ടി തുറക്കുന്നു!",
+    "hook_text": "ഗൾഫ് പെട്ടിയിൽ എനിക്ക് ഒരു…",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "ഗൾഫിൽ നിന്ന് മാമൻ വന്നു! വീട് മുഴുവൻ ആ വലിയ പെട്ടിക്ക് ചുറ്റും!",
+        "line_ml": "ഗൾഫ് പെട്ടി തുറന്നു. എല്ലാവർക്കും സമ്മാനം. എന്റെ ഊഴം… മാമൻ നീട്ടിയത് ഒരു പേന!",
         "cartoon": {
           "bg": "living_room",
           "time": "day",
           "chars": [
             {
               "who": "appu",
-              "x": 0.25,
-              "pose": "arms_up",
-              "face": "happy",
-              "anim": "jump"
-            },
-            {
-              "who": "maaman",
-              "x": 0.7,
-              "pose": "hold",
-              "face": "happy",
-              "look": "left"
-            }
-          ],
-          "props": [
-            {
-              "kind": "suitcase",
-              "x": 0.5,
-              "y": 0.8,
-              "s": 1.0,
-              "front": true
-            }
-          ],
-          "fx": [
-            "sparkle"
-          ],
-          "cam": "punch"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "അപ്പു സ്വപ്നം കണ്ടു, വീഡിയോ ഗെയിം, റിമോട്ട് കാർ, ഒരു വാച്ച്!",
-        "cartoon": {
-          "bg": "living_room",
-          "time": "day",
-          "chars": [
-            {
-              "who": "appu",
-              "x": 0.5,
-              "pose": "think",
-              "face": "happy"
-            }
-          ],
-          "props": [
-            {
-              "kind": "watch",
-              "x": 0.25,
-              "y": 0.38,
-              "s": 0.6,
-              "anim": "float"
-            },
-            {
-              "kind": "phone",
-              "x": 0.75,
-              "y": 0.38,
-              "s": 0.6,
-              "anim": "float"
-            }
-          ],
-          "fx": [
-            "hearts:appu"
-          ],
-          "cam": "zoom_in"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "ആദ്യം അമ്മയ്ക്ക് സാരി, പിന്നെ എല്ലാവർക്കും സെന്റ്. വീട് മുഴുവൻ ഗൾഫ് മണം!",
-        "cartoon": {
-          "bg": "living_room",
-          "time": "day",
-          "chars": [
-            {
-              "who": "amma",
               "x": 0.3,
-              "pose": "hold",
-              "face": "happy",
+              "pose": "shock",
+              "face": "shock",
               "flip": true
             },
             {
@@ -132,7 +53,7 @@
           ],
           "props": [
             {
-              "kind": "perfume",
+              "kind": "pen",
               "hold": "maaman",
               "s": 0.5,
               "at": 0.5
@@ -145,35 +66,180 @@
               "front": true
             }
           ],
-          "fx": [
-            "sparkle:amma"
+          "pop": [
+            {
+              "text": "പേന?!",
+              "x": 0.3,
+              "y": 0.47,
+              "at": 0.6,
+              "col": "red",
+              "sound": "sad_trombone",
+              "size": 118
+            }
           ],
-          "cam": "zoom_in"
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "അവസാനം മാമൻ പറഞ്ഞു, അപ്പൂ, നിനക്ക് ഒരു സ്പെഷ്യൽ സാധനം!",
+        "id": "S2",
+        "line_ml": "ഒരാഴ്ച മുമ്പേ വീട്ടിൽ ഉത്സവം തുടങ്ങിയിരുന്നു. മാമൻ ഗൾഫിൽ നിന്ന് വരുന്നു!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            },
+            {
+              "who": "amma",
+              "x": 0.7,
+              "pose": "wave",
+              "face": "happy",
+              "look": "left",
+              "anim": "wave"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "GULF!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 1.4,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle"
+          ],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "ഞാൻ ലിസ്റ്റ് ഉണ്ടാക്കി. വീഡിയോ ഗെയിം, റിമോട്ട് കാർ, ഒരു ഡിജിറ്റൽ വാച്ച്!",
         "cartoon": {
           "bg": "living_room",
           "time": "day",
           "chars": [
             {
               "who": "appu",
+              "x": 0.45,
+              "pose": "think",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "watch",
+              "x": 0.2,
+              "y": 0.47,
+              "s": 0.6,
+              "anim": "float"
+            },
+            {
+              "kind": "phone",
+              "x": 0.8,
+              "y": 0.47,
+              "s": 0.6,
+              "anim": "float"
+            }
+          ],
+          "pop": [],
+          "fx": [
+            "hearts:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "മാമൻ എത്തി! കയ്യിൽ ആ വലിയ പെട്ടി, കയറിട്ട് കെട്ടിയത്!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "maaman",
+              "x": 0.9,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left",
+              "to_x": 0.62
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "arms_up",
+              "face": "happy",
+              "flip": true,
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "suitcase",
+              "hold": "maaman",
+              "s": 0.6,
+              "at": 0.4
+            }
+          ],
+          "pop": [
+            {
+              "text": "വന്നു!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 1.6,
+              "col": "green",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "പെട്ടി തുറന്നതും വീട് മുഴുവൻ ഒരു മണം. ഗൾഫ് സെന്റിന്റെ മണം!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
               "x": 0.3,
               "pose": "stand",
-              "face": "shock",
-              "flip": true,
-              "anim": "tremble"
+              "face": "happy",
+              "flip": true
             },
             {
               "who": "maaman",
               "x": 0.7,
               "pose": "hold",
-              "face": "sly",
+              "face": "happy",
               "look": "left"
             }
           ],
@@ -184,28 +250,174 @@
               "y": 0.84,
               "s": 0.9,
               "front": true
+            },
+            {
+              "kind": "perfume",
+              "hold": "maaman",
+              "s": 0.5,
+              "at": 0.5
             }
           ],
+          "pop": [],
           "fx": [
-            "question:appu"
+            "sparkle"
           ],
           "cam": "zoom_in",
+          "sounds": [
+            "zip@0.3"
+          ]
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "അമ്മയ്ക്ക് സാരി, അച്ഛന് വാച്ച്, അമ്മൂമ്മയ്ക്ക് ടാങ്ക് പൗഡർ, അയൽക്കാർക്ക് വരെ സോപ്പ്!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.25,
+              "pose": "hold",
+              "face": "happy",
+              "flip": true
+            },
+            {
+              "who": "maaman",
+              "x": 0.7,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "perfume",
+              "hold": "amma",
+              "s": 0.45,
+              "at": 0.5
+            },
+            {
+              "kind": "watch",
+              "x": 0.5,
+              "y": 0.47,
+              "s": 0.55,
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "x10",
+              "x": 0.5,
+              "y": 0.52,
+              "at": 2.8,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "അവസാനം മാമൻ പറഞ്ഞു, \"അപ്പൂ, നിനക്ക് ഒരു സ്പെഷ്യൽ സാധനം!\" എന്റെ ഹൃദയം ഡും ഡും!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "maaman",
+              "x": 0.68,
+              "pose": "hold",
+              "face": "sly",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "stand",
+              "face": "shock",
+              "flip": true,
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "suitcase",
+              "x": 0.5,
+              "y": 0.86,
+              "s": 0.8,
+              "front": true
+            }
+          ],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "drumroll@0"
+          ],
           "speaker": "maaman"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S5",
-        "purpose": "twist",
-        "line_ml": "ഒരു പേന! നാല് കളർ ഉള്ള പേന! പക്ഷേ ക്ലാസിൽ അപ്പു ആയിരുന്നു രാജാവ്!",
+        "id": "S8",
+        "line_ml": "ഒരു പേന. നാല് കളർ ഉള്ള ഒരു പേന. ഞാൻ ചിരിച്ചു… പുറമേ മാത്രം.",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.4,
+              "pose": "hold",
+              "face": "sad"
+            }
+          ],
+          "props": [
+            {
+              "kind": "pen",
+              "hold": "appu",
+              "s": 0.6,
+              "at": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹും…",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 2.0,
+              "col": "white",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "പക്ഷേ പിറ്റേന്ന് ക്ലാസിൽ കളി മാറി. ക്ലിക്ക് ചെയ്താൽ ചുവപ്പ്, പച്ച, നീല! എല്ലാവരും എന്റെ ചുറ്റും!",
         "cartoon": {
           "bg": "classroom",
           "time": "day",
           "chars": [
             {
               "who": "appu",
-              "x": 0.5,
+              "x": 0.45,
               "pose": "arms_up",
               "face": "happy",
               "anim": "bounce"
@@ -214,16 +426,76 @@
           "props": [
             {
               "kind": "pen",
-              "x": 0.5,
-              "y": 0.42,
-              "s": 0.9,
+              "x": 0.45,
+              "y": 0.44,
+              "s": 0.8,
               "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "WOW!",
+              "x": 0.75,
+              "y": 0.52,
+              "at": 2.4,
+              "col": "green",
+              "sound": "tada",
+              "size": 118
             }
           ],
           "fx": [
             "sparkle:appu"
           ],
-          "cam": "punch"
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "ഒരു പേന കൊണ്ട് ഞാൻ ക്ലാസിലെ രാജാവായി. വീഡിയോ ഗെയിം ഉള്ളവന് പോലും കിട്ടാത്ത പദവി!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "hips",
+              "face": "sly"
+            }
+          ],
+          "props": [
+            {
+              "kind": "pen",
+              "x": 0.75,
+              "y": 0.47,
+              "s": 0.6
+            }
+          ],
+          "pop": [
+            {
+              "text": "ക്ലാസിലെ രാജാവ്",
+              "x": 0.45,
+              "y": 0.52,
+              "at": 1.0,
+              "style": "label"
+            },
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9
         },
         "image_prompt": "",
         "video_prompt": ""
@@ -266,6 +538,7 @@
   "blocked": "",
   "log": [
     "2026-12-14T19:00 cartoon job written by hand (old zero-credit format)",
-    "2026-12-11T13:13:40+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr"
+    "2026-12-11T13:13:40+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

@@ -18,161 +18,15 @@
         "shirt": "#e74c3c",
         "lower": "lungi"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "കാസറ്റ് റീവൈൻഡ് ചെയ്തോ?",
+    "hook_text": "കടക്കാരന്റെ കാസറ്റ് തുടങ്ങിയത്…",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "പണ്ട് വീഡിയോ കാസറ്റ് വാടകയ്ക്ക് എടുക്കുന്നത് ഒരു ഉത്സവം ആയിരുന്നു!",
-        "cartoon": {
-          "bg": "shop",
-          "time": "day",
-          "chars": [
-            {
-              "who": "appu",
-              "x": 0.5,
-              "pose": "arms_up",
-              "face": "happy",
-              "anim": "jump"
-            }
-          ],
-          "props": [
-            {
-              "kind": "cassette",
-              "x": 0.5,
-              "y": 0.42,
-              "s": 0.8,
-              "anim": "float"
-            }
-          ],
-          "fx": [
-            "sparkle:appu"
-          ],
-          "cam": "punch"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "രാത്രി മുഴുവൻ സിനിമ കണ്ടു. രാവിലെ അപ്പു കാസറ്റ് തിരിച്ചു കൊടുക്കാൻ ഓടി.",
-        "cartoon": {
-          "bg": "shop",
-          "time": "day",
-          "chars": [
-            {
-              "who": "appu",
-              "x": 0.1,
-              "pose": "hold",
-              "face": "happy",
-              "to_x": 0.45,
-              "anim": "bounce"
-            }
-          ],
-          "props": [
-            {
-              "kind": "cassette",
-              "hold": "appu",
-              "s": 0.5,
-              "at": 0.5
-            }
-          ],
-          "fx": [],
-          "cam": "zoom_in"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "കടക്കാരൻ ചേട്ടൻ ചോദിച്ചു, റീവൈൻഡ് ചെയ്തോ? അഞ്ചു രൂപ ഫൈൻ!",
-        "cartoon": {
-          "bg": "shop",
-          "time": "day",
-          "chars": [
-            {
-              "who": "appu",
-              "x": 0.3,
-              "pose": "hold",
-              "face": "shock",
-              "flip": true
-            },
-            {
-              "who": "shopman",
-              "x": 0.72,
-              "pose": "point",
-              "face": "angry",
-              "look": "left"
-            }
-          ],
-          "props": [
-            {
-              "kind": "cassette",
-              "hold": "appu",
-              "s": 0.5,
-              "at": 0.5
-            }
-          ],
-          "fx": [
-            "exclaim:appu"
-          ],
-          "cam": "zoom_in",
-          "speaker": "shopman"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "ചേട്ടൻ ഒരു ക്ലാസ് എടുത്തു, കാസറ്റ് എപ്പോഴും തുടക്കത്തിൽ ആക്കി വെക്കണം!",
-        "cartoon": {
-          "bg": "shop",
-          "time": "day",
-          "chars": [
-            {
-              "who": "shopman",
-              "x": 0.6,
-              "pose": "point",
-              "face": "angry",
-              "look": "left",
-              "anim": "nod"
-            },
-            {
-              "who": "appu",
-              "x": 0.25,
-              "pose": "stand",
-              "face": "sad",
-              "flip": true
-            }
-          ],
-          "props": [
-            {
-              "kind": "cassette",
-              "x": 0.45,
-              "y": 0.42,
-              "s": 0.6,
-              "anim": "float"
-            }
-          ],
-          "fx": [
-            "sweat:appu"
-          ],
-          "cam": "zoom_in",
-          "speaker": "shopman"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S5",
-        "purpose": "twist",
-        "line_ml": "എന്നിട്ട് സ്വന്തം കാസറ്റ് ഇട്ടു… അത് തുടങ്ങിയത് സിനിമയുടെ ക്ലൈമാക്സിൽ നിന്ന്!",
+        "line_ml": "കടക്കാരൻ ചേട്ടൻ എന്നെ ഉപദേശിച്ച് സ്വന്തം കാസറ്റ് ഇട്ടു. സിനിമ തുടങ്ങിയത്… ക്ലൈമാക്സിൽ നിന്ന്!",
         "cartoon": {
           "bg": "shop",
           "time": "day",
@@ -200,11 +54,393 @@
               "s": 0.8
             }
           ],
-          "fx": [
-            "exclaim:shopman",
-            "lines"
+          "pop": [
+            {
+              "text": "ക്ലൈമാക്സ്!",
+              "x": 0.65,
+              "y": 0.5,
+              "at": 0.6,
+              "col": "red",
+              "sound": "scratch",
+              "size": 118
+            }
           ],
-          "cam": "punch"
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "തൊണ്ണൂറുകളിൽ ഞായറാഴ്ച എന്നാൽ ഒരു കാര്യം. വീഡിയോ കാസറ്റ് വാടകയ്ക്ക് എടുക്കൽ!",
+        "cartoon": {
+          "bg": "shop",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.5,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cassette",
+              "x": 0.5,
+              "y": 0.44,
+              "s": 0.8,
+              "anim": "float"
+            }
+          ],
+          "pop": [],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "ഒരു ദിവസത്തേക്ക് പത്ത് രൂപ. കടക്കാരൻ ചേട്ടന്റെ ഒരൊറ്റ നിയമം, \"കാസറ്റ് റീവൈൻഡ് ചെയ്ത് തിരിച്ചു തരണം!\"",
+        "cartoon": {
+          "bg": "shop",
+          "time": "day",
+          "chars": [
+            {
+              "who": "shopman",
+              "x": 0.65,
+              "pose": "point",
+              "face": "angry",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "stand",
+              "face": "neutral",
+              "flip": true
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "REWIND!",
+              "x": 0.65,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "shopman"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "അന്ന് രാത്രി വീട് മുഴുവൻ ടിവിക്ക് മുന്നിൽ. സിനിമ കഴിഞ്ഞപ്പോൾ എല്ലാവരും ഉറങ്ങിപ്പോയി.",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.4,
+              "pose": "stand",
+              "face": "sleep",
+              "anim": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tv",
+              "x": 0.75,
+              "y": 0.62,
+              "s": 0.8
+            }
+          ],
+          "pop": [],
+          "fx": [
+            "zzz:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "രാവിലെ ഞാൻ ഓടി കാസറ്റ് തിരിച്ചു കൊടുത്തു. പക്ഷേ റീവൈൻഡ്? മറന്നു!",
+        "cartoon": {
+          "bg": "shop",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.1,
+              "pose": "hold",
+              "face": "happy",
+              "to_x": 0.4,
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cassette",
+              "hold": "appu",
+              "s": 0.5,
+              "at": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "മറന്നു!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 2.2,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "ചേട്ടൻ കാസറ്റ് മെഷീനിൽ ഇട്ടു നോക്കി. \"റീവൈൻഡ് ചെയ്തില്ല! അഞ്ച് രൂപ ഫൈൻ!\"",
+        "cartoon": {
+          "bg": "shop",
+          "time": "day",
+          "chars": [
+            {
+              "who": "shopman",
+              "x": 0.65,
+              "pose": "point",
+              "face": "angry",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "stand",
+              "face": "shock",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "cassette",
+              "x": 0.45,
+              "y": 0.47,
+              "s": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "₹5 ഫൈൻ",
+              "x": 0.65,
+              "y": 0.5,
+              "at": 2.6,
+              "col": "red",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "shopman"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "പിന്നെ ഒരു മണിക്കൂർ ക്ലാസ്. \"കാസറ്റ് എപ്പോഴും തുടക്കത്തിൽ ആക്കണം! അതാണ് മര്യാദ!\"",
+        "cartoon": {
+          "bg": "shop",
+          "time": "day",
+          "chars": [
+            {
+              "who": "shopman",
+              "x": 0.6,
+              "pose": "point",
+              "face": "angry",
+              "look": "left",
+              "anim": "nod",
+              "pose2": "shrug"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "stand",
+              "face": "sleep",
+              "flip": true
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "1 മണിക്കൂർ",
+              "x": 0.6,
+              "y": 0.47,
+              "at": 2.4,
+              "col": "white",
+              "sound": "tick",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "zzz:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "shopman"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "ക്ലാസ് കഴിഞ്ഞ് ചേട്ടൻ കടയിലെ ടിവിയിൽ സ്വന്തം ഫേവറിറ്റ് കാസറ്റ് ഇട്ടു. എല്ലാവർക്കും കാണിക്കാൻ.",
+        "cartoon": {
+          "bg": "shop",
+          "time": "day",
+          "chars": [
+            {
+              "who": "shopman",
+              "x": 0.62,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cassette",
+              "hold": "shopman",
+              "s": 0.5,
+              "at": 0.5
+            },
+            {
+              "kind": "tv",
+              "x": 0.25,
+              "y": 0.5,
+              "s": 0.7
+            }
+          ],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "shopman"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "പ്ലേ അമർത്തി. ടിവിയിൽ വന്നത്… \"ശുഭം\"! സിനിമയുടെ അവസാനം!",
+        "cartoon": {
+          "bg": "shop",
+          "time": "day",
+          "chars": [
+            {
+              "who": "shopman",
+              "x": 0.65,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left",
+              "anim": "squash"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tv",
+              "x": 0.3,
+              "y": 0.5,
+              "s": 0.8
+            }
+          ],
+          "pop": [
+            {
+              "text": "ശുഭം",
+              "x": 0.3,
+              "y": 0.47,
+              "at": 1.6,
+              "col": "white",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "ഞാൻ പറഞ്ഞു, \"ചേട്ടാ, അഞ്ച് രൂപ ഫൈൻ!\" അന്ന് മുതൽ ആ കടയിൽ റീവൈൻഡ് നിയമം ഇല്ല!",
+        "cartoon": {
+          "bg": "shop",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "hips",
+              "face": "sly",
+              "flip": true,
+              "pose2": "point"
+            },
+            {
+              "who": "shopman",
+              "x": 0.7,
+              "pose": "shrug",
+              "face": "sad",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
+          "speaker": "appu"
         },
         "image_prompt": "",
         "video_prompt": ""
@@ -245,6 +481,7 @@
   "blocked": "",
   "log": [
     "2026-12-17T21:30 cartoon job written by hand (old zero-credit format)",
-    "2026-12-11T13:27:43+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr"
+    "2026-12-11T13:27:43+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

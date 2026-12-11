@@ -23,15 +23,58 @@
         "shirt": "#27ae60",
         "lower": "saree"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "അച്ഛന്റെ പുതിയ ആയുധം!",
+    "hook_text": "കൊതുക് ബാറ്റ് ചാമ്പ്യന്റെ രാത്രി!",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "അച്ഛൻ ഒരു പുതിയ ആയുധം വാങ്ങി വന്നു. കൊതുക് ബാറ്റ്!",
+        "line_ml": "രാത്രി മൂന്ന് മണി. വീട്ടിലെ കൊതുക് ബാറ്റ് ചാമ്പ്യൻ ഉറങ്ങാതെ ചൊറിഞ്ഞ് ഇരിക്കുന്നു. എന്റെ അച്ഛൻ!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "shock",
+              "face": "sad",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "mosquito_bat",
+              "x": 0.8,
+              "y": 0.7,
+              "s": 0.6
+            }
+          ],
+          "pop": [
+            {
+              "text": "3 AM",
+              "x": 0.45,
+              "y": 0.47,
+              "at": 0.5,
+              "col": "white",
+              "sound": "tick",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sweat:achan"
+          ],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "അന്ന് വൈകുന്നേരം അച്ഛൻ ഒരു പുതിയ ആയുധം വാങ്ങി വന്നു. ഇലക്ട്രിക് കൊതുക് ബാറ്റ്!",
         "cartoon": {
           "bg": "living_room",
           "time": "day",
@@ -47,24 +90,36 @@
           "props": [
             {
               "kind": "mosquito_bat",
-              "x": 0.72,
-              "y": 0.38,
+              "x": 0.75,
+              "y": 0.42,
               "s": 0.7,
               "anim": "float"
             }
           ],
-          "fx": [
-            "sparkle:achan"
+          "pop": [
+            {
+              "text": "NEW!",
+              "x": 0.75,
+              "y": 0.52,
+              "at": 2.4,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
           ],
-          "cam": "punch"
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "ഇനി ഈ വീട്ടിൽ ഒരു കൊതുകും ജീവനോടെ ഉണ്ടാവില്ല! അച്ഛൻ പ്രഖ്യാപിച്ചു.",
+        "id": "S3",
+        "line_ml": "\"ഇനി ഈ വീട്ടിൽ ഒരു കൊതുകും ജീവനോടെ ഉണ്ടാവില്ല!\" അച്ഛൻ പ്രഖ്യാപിച്ചു.",
         "cartoon": {
           "bg": "living_room",
           "time": "day",
@@ -92,19 +147,18 @@
               "at": 0.6
             }
           ],
-          "fx": [
-            "exclaim:achan"
-          ],
+          "pop": [],
+          "fx": [],
           "cam": "zoom_in",
+          "sounds": [],
           "speaker": "achan"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "വൈകുന്നേരം മുഴുവൻ ടെന്നീസ് സ്റ്റാറിനെ പോലെ പ്രാക്ടീസ്! ടപ്പ് ടപ്പ്!",
+        "id": "S4",
+        "line_ml": "വൈകുന്നേരം മുഴുവൻ പ്രാക്ടീസ്. ഫോർഹാൻഡ്, ബാക്ക്ഹാൻഡ്, ജമ്പ് സ്മാഷ്!",
         "cartoon": {
           "bg": "living_room",
           "time": "day",
@@ -126,18 +180,118 @@
               "anim": "shake"
             }
           ],
-          "fx": [
-            "lines"
+          "pop": [
+            {
+              "text": "ടപ്പ്!",
+              "x": 0.25,
+              "y": 0.47,
+              "at": 1.0,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            },
+            {
+              "text": "ടപ്പ്!",
+              "x": 0.75,
+              "y": 0.52,
+              "at": 2.4,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            }
           ],
-          "cam": "shake"
+          "fx": [],
+          "cam": "shake",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "രാത്രി അമ്മയും അപ്പുവും കൊതുകുവലയ്ക്കുള്ളിൽ സുഖമായി ഉറങ്ങി.",
+        "id": "S5",
+        "line_ml": "ഓരോ കൊതുകിനെ അടിക്കുമ്പോഴും ടിക്ക് എന്ന് ഒരു ശബ്ദം. അച്ഛന് അത് ഒരു മ്യൂസിക് പോലെ!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "mosquito_bat",
+              "x": 0.75,
+              "y": 0.42,
+              "s": 0.6,
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "x47",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "green",
+              "sound": "zip",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:achan"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "രാത്രി ആയി. അമ്മ കൊതുകുവല കെട്ടി. \"വേണ്ട, എനിക്ക് ബാറ്റ് ഉണ്ട്!\" അച്ഛൻ വലയ്ക്ക് പുറത്ത് കിടന്നു.",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "night",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.55,
+              "pose": "stand",
+              "face": "neutral"
+            },
+            {
+              "who": "achan",
+              "x": 0.2,
+              "pose": "hips",
+              "face": "sly",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "mosquito_bat",
+              "hold": "achan",
+              "s": 0.5,
+              "at": 0.6
+            }
+          ],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "achan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "വലയ്ക്കുള്ളിൽ ഞാനും അമ്മയും സുഖമായി ഉറങ്ങി. പുറത്ത് യുദ്ധം തുടങ്ങി.",
         "cartoon": {
           "bg": "bedroom",
           "time": "night",
@@ -158,43 +312,151 @@
             }
           ],
           "props": [],
+          "pop": [],
           "fx": [
             "zzz:appu"
           ],
-          "cam": "zoom_in"
+          "cam": "zoom_in",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S5",
-        "purpose": "twist",
-        "line_ml": "കൊതുകുകൾ എല്ലാം കൂടി അച്ഛനെ മാത്രം കടിച്ചു. ചാമ്പ്യൻ രാത്രി മുഴുവൻ ഉറങ്ങിയില്ല!",
+        "id": "S8",
+        "line_ml": "കൊതുകുകൾ ഒരു ടീം ആയി വന്നു. ഒരു ഭാഗത്ത് അടിക്കുമ്പോൾ മറ്റേ ഭാഗത്ത് കടി!",
         "cartoon": {
           "bg": "living_room",
           "time": "night",
           "chars": [
             {
               "who": "achan",
-              "x": 0.45,
-              "pose": "shock",
-              "face": "sad",
-              "anim": "tremble"
+              "x": 0.5,
+              "pose": "hold",
+              "face": "angry",
+              "anim": "shake"
             }
           ],
           "props": [
             {
               "kind": "mosquito_bat",
-              "x": 0.8,
-              "y": 0.7,
-              "s": 0.6
+              "hold": "achan",
+              "s": 0.6,
+              "at": 0.6,
+              "anim": "shake"
             }
           ],
-          "fx": [
-            "sweat:achan",
-            "exclaim:achan"
+          "pop": [
+            {
+              "text": "ആഹ്!",
+              "x": 0.25,
+              "y": 0.47,
+              "at": 1.0,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            },
+            {
+              "text": "ഔ!",
+              "x": 0.75,
+              "y": 0.52,
+              "at": 2.2,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
           ],
-          "cam": "punch"
+          "fx": [],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "രാവിലെ അച്ഛന്റെ കയ്യിലും കാലിലും മുഖത്തും ചുവന്ന കുത്തുകൾ. സ്കോർ, കൊതുക് നൂറ്, അച്ഛൻ നാല്പത്തിയേഴ്!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "shrug",
+              "face": "sad"
+            }
+          ],
+          "props": [
+            {
+              "kind": "board",
+              "x": 0.78,
+              "y": 0.47,
+              "s": 0.6,
+              "label": "SCORE|കൊതുക് 100|അച്ഛൻ 47"
+            }
+          ],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "sad_trombone@1.0"
+          ]
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "അന്ന് രാത്രി കൊതുകുവലയിൽ ഒരാൾ കൂടി ഉണ്ടായിരുന്നു. കയ്യിൽ ബാറ്റും പിടിച്ച്, ചാമ്പ്യൻ!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "night",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "sad",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.6,
+              "pose": "stand",
+              "face": "sly"
+            },
+            {
+              "who": "appu",
+              "x": 0.85,
+              "pose": "stand",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "mosquito_bat",
+              "hold": "achan",
+              "s": 0.5,
+              "at": 0.6
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9
         },
         "image_prompt": "",
         "video_prompt": ""
@@ -236,6 +498,7 @@
   "checks": [],
   "blocked": "",
   "log": [
-    "2026-12-19T21:30 cartoon job written by hand (old zero-credit format)"
+    "2026-12-19T21:30 cartoon job written by hand (old zero-credit format)",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

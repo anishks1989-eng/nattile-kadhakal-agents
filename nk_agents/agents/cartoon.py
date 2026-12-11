@@ -1044,6 +1044,7 @@ class Scene:
                 q = q.rotate(math.sin(k * 7) * 4 + float(p.get("tilt", -6)), resample=Image.BICUBIC, expand=True)
             px = float(p.get("x", 0.5)) * W - q.width / 2
             py = float(p.get("y", 0.42)) * H - q.height / 2
+            px = max(8, min(W - q.width - 8, px)) if q.width < W - 16 else (W - q.width) / 2
             im.alpha_composite(q, (int(px), int(py)))
         # text band (keeps the Malayalam readable on busy walls)
         im.alpha_composite(TEXT_BAND, (0, 0))

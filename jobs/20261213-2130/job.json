@@ -1,6 +1,6 @@
 {
   "job_id": "20261213-2130",
-  "stage": "voiced",
+  "stage": "script_ok",
   "publish_at": "2026-12-13T21:30:00+05:30",
   "story": {
     "format": "cartoon",
@@ -23,132 +23,15 @@
         "shirt": "#27ae60",
         "lower": "saree"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "രാത്രി 10:59! ആരും അനങ്ങരുത്!",
+    "hook_text": "10:59! ഫോൺ ബെല്ലടിക്കുന്നു!",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "പണ്ട് ഗൾഫിലേക്ക് ഫോൺ വിളിക്കാൻ രാത്രി പതിനൊന്ന് കഴിയണം, അപ്പോൾ റേറ്റ് കുറവാ!",
-        "cartoon": {
-          "bg": "living_room",
-          "time": "night",
-          "chars": [
-            {
-              "who": "achan",
-              "x": 0.35,
-              "pose": "think",
-              "face": "neutral",
-              "flip": true
-            },
-            {
-              "who": "appu",
-              "x": 0.72,
-              "pose": "stand",
-              "face": "neutral",
-              "look": "left"
-            }
-          ],
-          "props": [
-            {
-              "kind": "landline",
-              "x": 0.55,
-              "y": 0.68,
-              "s": 0.7
-            },
-            {
-              "kind": "table",
-              "x": 0.55,
-              "y": 0.82,
-              "s": 0.9
-            }
-          ],
-          "fx": [],
-          "cam": "punch"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "അച്ഛൻ വാച്ചിൽ നോക്കി ഫോണിനടുത്ത് കാവൽ ഇരുന്നു.",
-        "cartoon": {
-          "bg": "living_room",
-          "time": "night",
-          "chars": [
-            {
-              "who": "achan",
-              "x": 0.4,
-              "pose": "hold",
-              "face": "neutral",
-              "flip": true,
-              "anim": "tremble"
-            }
-          ],
-          "props": [
-            {
-              "kind": "watch",
-              "hold": "achan",
-              "s": 0.5,
-              "at": 0.5
-            },
-            {
-              "kind": "landline",
-              "x": 0.72,
-              "y": 0.68,
-              "s": 0.7
-            },
-            {
-              "kind": "table",
-              "x": 0.72,
-              "y": 0.82,
-              "s": 0.9
-            }
-          ],
-          "fx": [
-            "sweat:achan"
-          ],
-          "cam": "zoom_in"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "അമ്മ പറയാനുള്ള കാര്യങ്ങൾ ഒരു കടലാസിൽ എഴുതി വെച്ചു. മൂന്ന് മിനിറ്റ് മാത്രം!",
-        "cartoon": {
-          "bg": "living_room",
-          "time": "night",
-          "chars": [
-            {
-              "who": "amma",
-              "x": 0.45,
-              "pose": "hold",
-              "face": "happy"
-            }
-          ],
-          "props": [
-            {
-              "kind": "envelope",
-              "hold": "amma",
-              "s": 0.55,
-              "at": 0.45
-            }
-          ],
-          "fx": [],
-          "cam": "zoom_in"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "പത്ത് അമ്പത്തൊമ്പത്… പെട്ടെന്ന് ഫോൺ ബെല്ലടിച്ചു! ട്രിങ് ട്രിങ്!",
+        "line_ml": "രാത്രി പത്ത് അമ്പത്തൊമ്പത്. ട്രിങ് ട്രിങ്! വീട്ടിലെ എല്ലാവരും ഫോണിലേക്ക് ചാടി!",
         "cartoon": {
           "bg": "living_room",
           "time": "night",
@@ -158,7 +41,8 @@
               "x": 0.3,
               "pose": "shock",
               "face": "shock",
-              "flip": true
+              "flip": true,
+              "anim": "jump"
             },
             {
               "who": "amma",
@@ -183,19 +67,237 @@
               "s": 0.9
             }
           ],
-          "fx": [
-            "exclaim:achan",
-            "lines"
+          "pop": [
+            {
+              "text": "ട്രിങ്!!",
+              "x": 0.52,
+              "y": 0.48,
+              "at": 0.2,
+              "col": "yellow",
+              "sound": "ring",
+              "size": 118
+            }
           ],
-          "cam": "shake"
+          "fx": [],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "തൊണ്ണൂറുകളിൽ ഗൾഫിലേക്ക് ഫോൺ വിളിക്കാൻ ഒരു നിയമം ഉണ്ട്. രാത്രി പതിനൊന്ന് കഴിയണം, അപ്പോൾ റേറ്റ് പകുതി!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "point",
+              "face": "neutral"
+            }
+          ],
+          "props": [
+            {
+              "kind": "board",
+              "x": 0.78,
+              "y": 0.47,
+              "s": 0.7,
+              "label": "STD RATE|11 PM: 50%"
+            }
+          ],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "അന്ന് രാത്രി ഗൾഫിലെ മാമനെ വിളിക്കാൻ തീരുമാനിച്ചു. അച്ഛൻ ഫോണിനടുത്ത് കസേരയിട്ട് കാവലിരുന്നു.",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.42,
+              "pose": "hold",
+              "face": "neutral",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "watch",
+              "hold": "achan",
+              "s": 0.5,
+              "at": 0.5
+            },
+            {
+              "kind": "landline",
+              "x": 0.75,
+              "y": 0.68,
+              "s": 0.7
+            },
+            {
+              "kind": "table",
+              "x": 0.75,
+              "y": 0.82,
+              "s": 0.9
+            }
+          ],
+          "pop": [],
+          "fx": [
+            "sweat:achan"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "അമ്മ പറയാനുള്ള കാര്യങ്ങൾ ഒരു ലിസ്റ്റ് ആക്കി. മൂന്ന് മിനിറ്റിൽ പതിനാറ് കാര്യങ്ങൾ!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "board",
+              "hold": "amma",
+              "s": 0.6,
+              "at": 0.55,
+              "label": "LIST|1. സുഖമാണോ|2. പൈസ|3. സോപ്പ്"
+            }
+          ],
+          "pop": [
+            {
+              "text": "x16",
+              "x": 0.78,
+              "y": 0.47,
+              "at": 2.8,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
         "id": "S5",
-        "purpose": "twist",
-        "line_ml": "ഗൾഫിലെ മാമനാ! അവിടെയും എല്ലാവരും റേറ്റ് കുറയാൻ കാത്തിരിക്കുകയായിരുന്നു!",
+        "line_ml": "ഞാനും ഒരുങ്ങി. മാമനോട് ഒരു വാച്ച് ചോദിക്കണം. ഡയലോഗ് പ്രാക്ടീസ് ചെയ്തു, പത്ത് തവണ!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "think",
+              "face": "sly"
+            }
+          ],
+          "props": [
+            {
+              "kind": "watch",
+              "x": 0.75,
+              "y": 0.45,
+              "s": 0.6,
+              "anim": "float"
+            }
+          ],
+          "pop": [],
+          "fx": [
+            "hearts:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "പത്ത് അമ്പത്തിയെട്ട്. ടിക്… ടിക്… ടിക്… എല്ലാവരും ശ്വാസം അടക്കി ഇരുന്നു.",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.25,
+              "pose": "stand",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "stand",
+              "face": "shock"
+            },
+            {
+              "who": "appu",
+              "x": 0.78,
+              "pose": "stand",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "landline",
+              "x": 0.5,
+              "y": 0.78,
+              "s": 0.6,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "10:58",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 0.3,
+              "col": "white",
+              "sound": "tick",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "tick@1.5"
+          ]
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "പെട്ടെന്ന് ഫോൺ ബെല്ലടിച്ചു! അച്ഛൻ ചാടി എടുത്തു. \"ഹലോ?\"",
         "cartoon": {
           "bg": "living_room",
           "time": "night",
@@ -204,17 +306,9 @@
               "who": "achan",
               "x": 0.4,
               "pose": "hold",
-              "face": "happy",
+              "face": "shock",
               "flip": true,
-              "talk": false
-            },
-            {
-              "who": "appu",
-              "x": 0.75,
-              "pose": "arms_up",
-              "face": "happy",
-              "look": "left",
-              "anim": "bounce"
+              "anim": "squash"
             }
           ],
           "props": [
@@ -225,10 +319,166 @@
               "at": 0.6
             }
           ],
-          "fx": [
-            "sparkle:achan"
+          "pop": [
+            {
+              "text": "ട്രിങ്!!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 0.2,
+              "col": "yellow",
+              "sound": "ring",
+              "size": 118
+            }
           ],
-          "cam": "zoom_in"
+          "fx": [],
+          "cam": "punch",
+          "sounds": [],
+          "speaker": "achan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "അപ്പുറത്ത് മാമൻ! \"എടാ, ഞാൻ തന്നെ വിളിച്ചു. ഇവിടെയും റേറ്റ് കുറയാൻ കാത്തിരിക്കുകയായിരുന്നു!\"",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.4,
+              "pose": "hold",
+              "face": "happy",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "landline",
+              "hold": "achan",
+              "s": 0.5,
+              "at": 0.6
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "പിന്നെ മൂന്ന് മിനിറ്റ് മത്സരം! അമ്മ ലിസ്റ്റ് വായിച്ചു, അച്ഛൻ വാച്ചിൽ നോക്കി, ആരും എന്നെ നോക്കിയില്ല!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "happy",
+              "flip": true
+            },
+            {
+              "who": "achan",
+              "x": 0.62,
+              "pose": "hold",
+              "face": "angry",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.88,
+              "pose": "stand",
+              "face": "sad",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "landline",
+              "hold": "amma",
+              "s": 0.45,
+              "at": 0.6
+            },
+            {
+              "kind": "watch",
+              "hold": "achan",
+              "s": 0.45,
+              "at": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "3:00",
+              "x": 0.6,
+              "y": 0.47,
+              "at": 2.0,
+              "col": "red",
+              "sound": "tick",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "ഒടുവിൽ എന്റെ ഊഴം. ഞാൻ ഹലോ പറഞ്ഞതും, ടക്ക്! ലൈൻ കട്ട്! വാച്ച് ചോദിക്കാൻ ഇപ്പോഴും കാത്തിരിക്കുന്നു!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "shock",
+              "anim": "squash"
+            }
+          ],
+          "props": [
+            {
+              "kind": "landline",
+              "hold": "appu",
+              "s": 0.5,
+              "at": 0.6
+            }
+          ],
+          "pop": [
+            {
+              "text": "ടക്ക്!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 2.4,
+              "col": "red",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
+          "speaker": "appu"
         },
         "image_prompt": "",
         "video_prompt": ""
@@ -261,28 +511,7 @@
     "caption_full": "രാത്രി പതിനൊന്നിന്റെ ഫോൺ ☎️ The 11 PM Phone Call\n\nഗൾഫിലേക്ക് വിളിക്കാൻ രാത്രി പതിനൊന്ന് വരെ കാത്തിരുന്ന ആ കാലം! ☎️😂\n\n👉 നിങ്ങളുടെ വീട്ടിലെ ആദ്യത്തെ ലാൻഡ്‌ലൈൻ നമ്പർ ഓർമ്മയുണ്ടോ? ☎️👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#landline #gulfmalayali #nostalgia #malayalam #malayalamcomedy #malayalamcartoon #kerala #nattilekadhakal #reels",
     "yt_description": "ഗൾഫിലേക്ക് വിളിക്കാൻ രാത്രി പതിനൊന്ന് വരെ കാത്തിരുന്ന ആ കാലം! ☎️😂\n\nThe family waits for the cheap night rate to call the Gulf uncle; at 10:59 the phone rings and it is the uncle calling them.\n\n👉 നിങ്ങളുടെ വീട്ടിലെ ആദ്യത്തെ ലാൻഡ്‌ലൈൻ നമ്പർ ഓർമ്മയുണ്ടോ? ☎️👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#landline #gulfmalayali #nostalgia #malayalam #malayalamcomedy #malayalamcartoon #kerala #nattilekadhakal #shorts"
   },
-  "voice": {
-    "S1": {
-      "file": "vo/S1.wav",
-      "duration": 5.97
-    },
-    "S2": {
-      "file": "vo/S2.wav",
-      "duration": 3.31
-    },
-    "S3": {
-      "file": "vo/S3.wav",
-      "duration": 4.62
-    },
-    "S4": {
-      "file": "vo/S4.wav",
-      "duration": 4.36
-    },
-    "S5": {
-      "file": "vo/S5.wav",
-      "duration": 4.9
-    }
-  },
+  "voice": {},
   "clips": [],
   "final": "",
   "published": {},
@@ -291,6 +520,7 @@
   "log": [
     "2026-12-13T21:30 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:11:39+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
-    "2026-12-11T13:50:59+05:30 stage -> voiced"
+    "2026-12-11T13:50:59+05:30 stage -> voiced",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

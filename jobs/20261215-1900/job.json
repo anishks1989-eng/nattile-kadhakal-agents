@@ -23,154 +23,15 @@
         "shirt": "#16a085",
         "lower": "saree"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "മോനേ, മാർക്ക് എത്രയാ?",
+    "hook_text": "മാമാ, മാമന്റെ മോന്റെ മാർക്ക്?",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "കല്യാണവീട്ടിൽ കയറിയതേ ഉള്ളൂ… ആദ്യ ചോദ്യം, മോനേ, മാർക്ക് എത്രയാ?",
-        "cartoon": {
-          "bg": "hall",
-          "time": "day",
-          "chars": [
-            {
-              "who": "appu",
-              "x": 0.3,
-              "pose": "stand",
-              "face": "shock",
-              "flip": true
-            },
-            {
-              "who": "uncle",
-              "x": 0.72,
-              "pose": "point",
-              "face": "happy",
-              "look": "left"
-            }
-          ],
-          "props": [],
-          "fx": [
-            "question:uncle"
-          ],
-          "cam": "punch",
-          "speaker": "uncle"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "അമ്മായി ചോദിച്ചു, വല്യമ്മ ചോദിച്ചു, ഫോട്ടോഗ്രാഫർ വരെ ചോദിച്ചു!",
-        "cartoon": {
-          "bg": "hall",
-          "time": "day",
-          "chars": [
-            {
-              "who": "aunty",
-              "x": 0.25,
-              "pose": "point",
-              "face": "happy",
-              "flip": true
-            },
-            {
-              "who": "appu",
-              "x": 0.55,
-              "pose": "stand",
-              "face": "sad",
-              "anim": "tremble"
-            },
-            {
-              "who": "uncle",
-              "x": 0.85,
-              "pose": "point",
-              "face": "happy",
-              "look": "left"
-            }
-          ],
-          "props": [],
-          "fx": [
-            "sweat:appu"
-          ],
-          "cam": "zoom_in"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "ഏറ്റവും ഉച്ചത്തിൽ ചോദിച്ചത് ദിവാകരൻ മാമൻ. എഞ്ചിനീയറിങ് എൻട്രൻസ് എഴുതുന്നില്ലേ?",
-        "cartoon": {
-          "bg": "hall",
-          "time": "day",
-          "chars": [
-            {
-              "who": "uncle",
-              "x": 0.6,
-              "pose": "point",
-              "face": "angry",
-              "look": "left"
-            },
-            {
-              "who": "appu",
-              "x": 0.25,
-              "pose": "stand",
-              "face": "sad",
-              "flip": true
-            }
-          ],
-          "props": [],
-          "fx": [
-            "exclaim:uncle"
-          ],
-          "cam": "zoom_in",
-          "speaker": "uncle"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "അപ്പു ചിരിച്ചു കൊണ്ട് ചോദിച്ചു, മാമാ, മാമന്റെ മോന്റെ മാർക്ക് എത്രയാ?",
-        "cartoon": {
-          "bg": "hall",
-          "time": "day",
-          "chars": [
-            {
-              "who": "appu",
-              "x": 0.3,
-              "pose": "hips",
-              "face": "sly",
-              "flip": true
-            },
-            {
-              "who": "uncle",
-              "x": 0.72,
-              "pose": "stand",
-              "face": "shock",
-              "look": "left",
-              "anim": "tremble"
-            }
-          ],
-          "props": [],
-          "fx": [
-            "sweat:uncle"
-          ],
-          "cam": "punch",
-          "speaker": "appu"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S5",
-        "purpose": "twist",
-        "line_ml": "മാമൻ പെട്ടെന്ന് ഓർത്തു, അയ്യോ, സദ്യ തുടങ്ങി! പിന്നെ മാമനെ കണ്ടിട്ടില്ല!",
+        "line_ml": "ഞാൻ ഒറ്റ ചോദ്യം ചോദിച്ചു. ദിവാകരൻ മാമൻ സദ്യ പോലും കഴിക്കാതെ ഓടി രക്ഷപ്പെട്ടു!",
         "cartoon": {
           "bg": "hall",
           "time": "day",
@@ -185,10 +46,10 @@
             },
             {
               "who": "appu",
-              "x": 0.25,
-              "pose": "arms_up",
-              "face": "happy",
-              "anim": "bounce"
+              "x": 0.22,
+              "pose": "hips",
+              "face": "sly",
+              "flip": true
             }
           ],
           "props": [
@@ -199,10 +60,398 @@
               "s": 0.8
             }
           ],
+          "pop": [
+            {
+              "text": "ഓട്ടം!",
+              "x": 0.6,
+              "y": 0.47,
+              "at": 0.8,
+              "col": "red",
+              "sound": "zip",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "കഥ തുടങ്ങുന്നത് കല്യാണവീട്ടിൽ കാല് കുത്തിയ നിമിഷം. ആദ്യ ചോദ്യം, \"മോനേ, മാർക്ക് എത്രയാ?\"",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "stand",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "aunty",
+              "x": 0.7,
+              "pose": "point",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "മാർക്ക്?",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "yellow",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK",
+          "speaker": "aunty"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "അമ്മായി ചോദിച്ചു. വല്യമ്മ ചോദിച്ചു. ചായ തന്ന ചേട്ടൻ ചോദിച്ചു. ഫോട്ടോഗ്രാഫർ വരെ ചോദിച്ചു!",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "aunty",
+              "x": 0.2,
+              "pose": "point",
+              "face": "happy",
+              "flip": true
+            },
+            {
+              "who": "appu",
+              "x": 0.5,
+              "pose": "stand",
+              "face": "sad",
+              "anim": "tremble"
+            },
+            {
+              "who": "uncle",
+              "x": 0.82,
+              "pose": "point",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "x15",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "red",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "ഞാൻ എണ്ണി. ഒരു മണിക്കൂറിൽ പതിനഞ്ച് തവണ! ഇതിലും ഭേദം പരീക്ഷ തന്നെയാ!",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "think",
+              "face": "sad"
+            }
+          ],
+          "props": [
+            {
+              "kind": "board",
+              "x": 0.75,
+              "y": 0.47,
+              "s": 0.6,
+              "label": "ചോദ്യം|x 15"
+            }
+          ],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "tick@0.5"
+          ]
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "പിന്നെ വന്നു ഫൈനൽ ബോസ്. ദിവാകരൻ മാമൻ. ഏറ്റവും ഉച്ചത്തിൽ, എല്ലാവരും കേൾക്കെ.",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "uncle",
+              "x": 0.65,
+              "pose": "hips",
+              "face": "sly",
+              "look": "left",
+              "to_x": 0.6
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ദിവാകരൻ മാമൻ",
+              "x": 0.6,
+              "y": 0.52,
+              "at": 0.6,
+              "style": "label"
+            },
+            {
+              "text": "BOSS",
+              "x": 0.6,
+              "y": 0.47,
+              "at": 2.8,
+              "col": "red",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "\"മാർക്ക് എത്രയാ? എൻട്രൻസ് എഴുതുന്നില്ലേ? ഡോക്ടറോ എഞ്ചിനീയറോ? എന്റെ മോൻ ഒക്കെ…\"",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "uncle",
+              "x": 0.62,
+              "pose": "point",
+              "face": "angry",
+              "look": "left",
+              "pose2": "shrug"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "stand",
+              "face": "sad",
+              "flip": true
+            }
+          ],
+          "props": [],
+          "pop": [],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "uncle"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "അപ്പോൾ എനിക്കൊരു ബുദ്ധി തോന്നി. ഞാൻ ചിരിച്ചു കൊണ്ട് ചോദിച്ചു…",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.35,
+              "pose": "think",
+              "face": "sly",
+              "flip": true
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഐഡിയ!",
+              "x": 0.35,
+              "y": 0.47,
+              "at": 1.4,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
           "fx": [
             "sparkle:appu"
           ],
-          "cam": "zoom_in"
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "\"മാമാ, മാമന്റെ മോൻ ഇത്തവണ എത്ര വിഷയത്തിന് പാസായി?\"",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "hips",
+              "face": "sly",
+              "flip": true
+            },
+            {
+              "who": "uncle",
+              "x": 0.7,
+              "pose": "stand",
+              "face": "shock",
+              "look": "left",
+              "anim": "tremble"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "?!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 2.2,
+              "col": "red",
+              "sound": "scratch",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": [],
+          "speaker": "appu"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "കല്യാണവീട് മുഴുവൻ നിശബ്ദം. നാദസ്വരം പോലും ഒന്ന് നിന്നു. എല്ലാ കണ്ണുകളും മാമനിലേക്ക്!",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "aunty",
+              "x": 0.2,
+              "pose": "stand",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "uncle",
+              "x": 0.55,
+              "pose": "stand",
+              "face": "shock",
+              "look": "left",
+              "anim": "tremble"
+            },
+            {
+              "who": "appu",
+              "x": 0.85,
+              "pose": "hips",
+              "face": "sly",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [],
+          "fx": [
+            "sweat:uncle"
+          ],
+          "cam": "zoom_in",
+          "sounds": [
+            "drumroll@0"
+          ]
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "മാമൻ പെട്ടെന്ന് ഓർത്തു, \"അയ്യോ, സദ്യ തുടങ്ങി!\" അതിനു ശേഷം മാമൻ എന്നോട് മാർക്ക് ചോദിച്ചിട്ടില്ല!",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "uncle",
+              "x": 0.55,
+              "pose": "sneak",
+              "face": "shock",
+              "to_x": 1.15,
+              "anim": "tiptoe"
+            },
+            {
+              "who": "appu",
+              "x": 0.22,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "plate",
+              "x": 0.78,
+              "y": 0.78,
+              "s": 0.8
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.0,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
+          "speaker": "uncle"
         },
         "image_prompt": "",
         "video_prompt": ""
@@ -245,6 +494,7 @@
   "blocked": "",
   "log": [
     "2026-12-15T19:00 cartoon job written by hand (old zero-credit format)",
-    "2026-12-11T13:17:41+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr"
+    "2026-12-11T13:17:41+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

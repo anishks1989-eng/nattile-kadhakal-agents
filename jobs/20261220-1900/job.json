@@ -18,15 +18,61 @@
         "shirt": "#27ae60",
         "lower": "saree"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "ജാം കുപ്പി! ആരും കാണുന്നില്ല!",
+    "hook_text": "ജാം ആണെന്ന് കരുതി ഒരു സ്പൂൺ!",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "അടുക്കളയിലെ മുകളിലെ തട്ടിൽ ഒരു ജാം കുപ്പി! അപ്പുവിന്റെ കണ്ണ് തിളങ്ങി!",
+        "line_ml": "വായിൽ തീ! കണ്ണിൽ വെള്ളം! ജാം ആണെന്ന് കരുതി ഞാൻ തിന്നത്… അമ്മയുടെ കടുമാങ്ങാ അച്ചാർ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "shock",
+              "face": "shock",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "jar",
+              "x": 0.78,
+              "y": 0.6,
+              "s": 0.6,
+              "label": "#e74c3c",
+              "anim": "shake"
+            }
+          ],
+          "pop": [
+            {
+              "text": "എരിവ്!!",
+              "x": 0.45,
+              "y": 0.47,
+              "at": 0.4,
+              "col": "red",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sweat:appu",
+            "lines"
+          ],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "അടുക്കളയിലെ മുകളിലെ തട്ടിൽ ഒരു ജാം കുപ്പി. ചുവന്ന അടപ്പ്. ലേബലിൽ സ്ട്രോബെറി!",
         "cartoon": {
           "bg": "kitchen",
           "time": "day",
@@ -43,23 +89,60 @@
             {
               "kind": "jar",
               "x": 0.72,
-              "y": 0.32,
+              "y": 0.42,
               "s": 0.6,
               "label": "#e74c3c"
             }
           ],
+          "pop": [],
           "fx": [
             "hearts:appu"
           ],
-          "cam": "punch"
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "അമ്മ കുളിക്കാൻ പോയ തക്കം നോക്കി അപ്പു കസേര വലിച്ചു കയറി.",
+        "id": "S3",
+        "line_ml": "ഞാൻ ഒരു പ്ലാൻ ഉണ്ടാക്കി. അമ്മ കുളിക്കാൻ പോകുന്ന പതിനഞ്ച് മിനിറ്റ്. അതാണ് എന്റെ സമയം!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "think",
+              "face": "sly"
+            }
+          ],
+          "props": [
+            {
+              "kind": "board",
+              "x": 0.78,
+              "y": 0.47,
+              "s": 0.55,
+              "label": "PLAN|15 മിനിറ്റ്"
+            }
+          ],
+          "pop": [],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "അമ്മ പോയി. ഞാൻ കസേര വലിച്ചു, മുകളിൽ കയറി, കുപ്പി എടുത്തു. മിഷൻ ജാം!",
         "cartoon": {
           "bg": "kitchen",
           "time": "day",
@@ -82,21 +165,32 @@
             {
               "kind": "jar",
               "x": 0.72,
-              "y": 0.32,
+              "y": 0.42,
               "s": 0.6,
               "label": "#e74c3c"
             }
           ],
+          "pop": [
+            {
+              "text": "MISSION",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "yellow",
+              "sound": "zip",
+              "size": 118
+            }
+          ],
           "fx": [],
-          "cam": "zoom_in"
+          "cam": "zoom_in",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "ഒരു സ്പൂൺ നിറയെ എടുത്തു വായിലിട്ടു…",
+        "id": "S5",
+        "line_ml": "അടപ്പ് തുറന്നു. ഒരു വലിയ സ്പൂൺ നിറയെ എടുത്തു. നേരെ വായിലേക്ക്!",
         "cartoon": {
           "bg": "kitchen",
           "time": "day",
@@ -117,18 +211,19 @@
               "label": "#e74c3c"
             }
           ],
-          "fx": [
-            "sparkle:appu"
-          ],
-          "cam": "zoom_in"
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "drumroll@0"
+          ]
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "അയ്യോ! എരിവ്! ഇത് ജാം അല്ല, അമ്മയുടെ മാങ്ങാ അച്ചാർ!",
+        "id": "S6",
+        "line_ml": "ഒരു സെക്കൻഡ്… രണ്ട് സെക്കൻഡ്… അയ്യോ! ഇത് ജാം അല്ല! കടുമാങ്ങാ അച്ചാർ!",
         "cartoon": {
           "bg": "kitchen",
           "time": "day",
@@ -138,41 +233,133 @@
               "x": 0.45,
               "pose": "shock",
               "face": "shock",
-              "anim": "jump"
+              "anim": "squash"
             }
           ],
           "props": [
             {
               "kind": "jar",
-              "x": 0.75,
+              "x": 0.78,
               "y": 0.6,
               "s": 0.6,
               "label": "#e74c3c",
               "anim": "shake"
             }
           ],
+          "pop": [
+            {
+              "text": "അയ്യോ!!",
+              "x": 0.45,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "red",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
           "fx": [
-            "exclaim:appu",
-            "sweat:appu",
-            "lines"
+            "sweat:appu"
           ],
           "cam": "shake",
-          "speaker": "appu"
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S5",
-        "purpose": "twist",
-        "line_ml": "അമ്മ വന്നു ചിരിച്ചു. ജാം കുപ്പിയിൽ ജാം ഇരിക്കുന്ന മലയാളി വീട് ഉണ്ടോ മോനേ?",
+        "id": "S7",
+        "line_ml": "വെള്ളം! വെള്ളം! ഞാൻ അടുക്കള മുഴുവൻ ഓടി. ഫ്രിഡ്ജിലെ കുപ്പി തുറന്നു…",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "arms_up",
+              "face": "shock",
+              "to_x": 0.6,
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "fridge",
+              "x": 0.85,
+              "y": 0.66,
+              "s": 1.2
+            }
+          ],
+          "pop": [
+            {
+              "text": "വെള്ളം!",
+              "x": 0.4,
+              "y": 0.47,
+              "at": 0.8,
+              "col": "blue",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "അത് വെള്ളമല്ല, അമ്മയുടെ ഉപ്പുവെള്ളം! മാങ്ങ ഇടാൻ വെച്ചത്!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "shock",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bottle",
+              "hold": "appu",
+              "s": 0.5,
+              "at": 0.6,
+              "label": "#74b9ff"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഉപ്പ്!!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 1.6,
+              "col": "red",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "അപ്പോൾ അമ്മ വന്നു, തല തുവർത്തിക്കൊണ്ട്. എന്നെ നോക്കി, കുപ്പിയെ നോക്കി, ചിരിച്ചു.",
         "cartoon": {
           "bg": "kitchen",
           "time": "day",
           "chars": [
             {
               "who": "amma",
-              "x": 0.7,
+              "x": 0.72,
               "pose": "hips",
               "face": "happy",
               "look": "left"
@@ -188,16 +375,69 @@
           "props": [
             {
               "kind": "jar",
+              "x": 0.5,
+              "y": 0.7,
+              "s": 0.5,
+              "label": "#e74c3c"
+            }
+          ],
+          "pop": [],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "\"മോനേ, ജാം കുപ്പിയിൽ ജാം ഇരിക്കുന്ന ഒരു മലയാളി വീട് ഈ ലോകത്ത് ഉണ്ടോ?\"",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.68,
+              "pose": "point",
+              "face": "happy",
+              "look": "left",
+              "pose2": "hips"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "think",
+              "face": "sad",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "jar",
               "hold": "amma",
               "s": 0.5,
               "at": 0.55,
               "label": "#e74c3c"
             }
           ],
-          "fx": [
-            "sweat:appu"
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
           ],
-          "cam": "punch",
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
           "speaker": "amma"
         },
         "image_prompt": "",
@@ -240,6 +480,7 @@
   "checks": [],
   "blocked": "",
   "log": [
-    "2026-12-20T19:00 cartoon job written by hand (old zero-credit format)"
+    "2026-12-20T19:00 cartoon job written by hand (old zero-credit format)",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

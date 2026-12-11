@@ -1,6 +1,6 @@
 {
   "job_id": "20261212-1900",
-  "stage": "voiced",
+  "stage": "script_ok",
   "publish_at": "2026-12-12T19:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -24,19 +24,68 @@
         "lower": "mundu"
       },
       "teacher": {
-        "type": "woman",
+        "type": "grandma",
         "shirt": "#8e44ad",
         "lower": "saree"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "നാളെ സ്കൂൾ! ഹോംവർക്ക് സീറോ!",
+    "hook_text": "ടീച്ചർ കയ്യക്ഷരം തിരിച്ചറിഞ്ഞു!",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "വെക്കേഷന്റെ അവസാന രാത്രി… അപ്പു ഓർത്തു, ഹോംവർക്ക് ഒരു പേജ് പോലും എഴുതിയിട്ടില്ല!",
+        "line_ml": "ടീച്ചർ എന്റെ ഹോംവർക്ക് ബുക്ക് തുറന്നു… എന്നിട്ട് ചോദിച്ചു, ഇത് നിന്റെ അച്ഛൻ രാമൻ എഴുതിയതല്ലേ?",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "teacher",
+              "x": 0.68,
+              "pose": "hold",
+              "face": "sly",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "shock",
+              "face": "shock",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "teacher",
+              "s": 0.6,
+              "at": 0.48
+            }
+          ],
+          "pop": [
+            {
+              "text": "?!",
+              "x": 0.28,
+              "y": 0.48,
+              "at": 0.4,
+              "col": "red",
+              "sound": "scratch",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": [],
+          "speaker": "teacher"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "കഥ തുടങ്ങുന്നത് വെക്കേഷന്റെ അവസാന രാത്രി. നാളെ സ്കൂൾ തുറക്കും. ഹോംവർക്ക്, ഒരു പേജ് പോലും എഴുതിയിട്ടില്ല!",
         "cartoon": {
           "bg": "bedroom",
           "time": "night",
@@ -52,46 +101,101 @@
           "props": [
             {
               "kind": "book_stack",
-              "x": 0.75,
+              "x": 0.78,
               "y": 0.8,
-              "s": 1.0,
+              "s": 1.1,
               "front": true
             }
           ],
-          "fx": [
-            "exclaim:appu",
-            "lines"
+          "pop": [
+            {
+              "text": "0 പേജ്!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
           ],
-          "cam": "punch"
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "പിന്നെ വീട് മുഴുവൻ ഒരു ഫാക്ടറി ആയി. അമ്മ കണക്ക്, അച്ഛൻ കോപ്പി എഴുത്ത്!",
+        "id": "S3",
+        "line_ml": "അമ്മ കണ്ടതും ഒരു നിമിഷം നിശബ്ദത. പിന്നെ ഒരു പ്രഖ്യാപനം, \"ഇന്ന് ഈ വീട്ടിൽ ആരും ഉറങ്ങില്ല!\"",
         "cartoon": {
           "bg": "living_room",
           "time": "night",
           "chars": [
             {
               "who": "amma",
-              "x": 0.22,
+              "x": 0.62,
+              "pose": "point",
+              "face": "angry",
+              "look": "left",
+              "pose2": "hips"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "stand",
+              "face": "sad",
+              "flip": true
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ആരും ഉറങ്ങില്ല!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "red",
+              "sound": "crash",
+              "size": 80
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "amma"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "വീട് ഒരു ഫാക്ടറി ആയി. അമ്മ കണക്ക്, ഞാൻ ചിത്രം വര, അച്ഛന് കിട്ടിയത് നാല്പത് പേജ് കോപ്പി എഴുത്ത്!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.2,
               "pose": "hold",
-              "face": "angry"
+              "face": "neutral",
+              "flip": true
             },
             {
               "who": "appu",
               "x": 0.5,
               "pose": "hold",
-              "face": "sad"
+              "face": "happy"
             },
             {
               "who": "achan",
               "x": 0.8,
               "pose": "hold",
-              "face": "neutral",
+              "face": "sad",
               "look": "left"
             }
           ],
@@ -115,16 +219,27 @@
               "at": 0.45
             }
           ],
+          "pop": [
+            {
+              "text": "40 പേജ്",
+              "x": 0.8,
+              "y": 0.47,
+              "at": 3.8,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
           "fx": [],
-          "cam": "zoom_in"
+          "cam": "zoom_in",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "രാത്രി രണ്ടു മണിക്ക് അച്ഛൻ നാല്പത് പേജ് കോപ്പി എഴുതി തീർത്തു!",
+        "id": "S5",
+        "line_ml": "രാത്രി രണ്ടു മണി. അച്ഛൻ എഴുതുന്നു, ഉറങ്ങുന്നു, വീണ്ടും എഴുതുന്നു!",
         "cartoon": {
           "bg": "living_room",
           "time": "night",
@@ -139,38 +254,94 @@
           ],
           "props": [
             {
-              "kind": "book_stack",
-              "x": 0.82,
-              "y": 0.8,
-              "s": 1.0,
-              "front": true
-            },
-            {
               "kind": "book",
               "hold": "achan",
               "s": 0.6,
               "at": 0.45
+            },
+            {
+              "kind": "book_stack",
+              "x": 0.84,
+              "y": 0.82,
+              "s": 0.9,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "2:00 AM",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 0.3,
+              "col": "white",
+              "sound": "tick",
+              "size": 118
             }
           ],
           "fx": [
             "zzz:achan"
           ],
-          "cam": "zoom_in"
+          "cam": "zoom_in",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "പിറ്റേന്ന് ടീച്ചർ ബുക്ക് തുറന്നു നോക്കി, എല്ലാവരും ശ്വാസം അടക്കി നിന്നു.",
+        "id": "S6",
+        "line_ml": "രാവിലെ ആറു മണിക്ക് അവസാന പേജ് തീർന്നു. അച്ഛൻ പറഞ്ഞു, \"മോനേ, ഇത് ആരോടും പറയരുത്!\"",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.6,
+              "pose": "arms_up",
+              "face": "happy",
+              "look": "left",
+              "anim": "jump"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "arms_up",
+              "face": "happy",
+              "flip": true
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "തീർന്നു!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 1.6,
+              "col": "green",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle"
+          ],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "achan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "സ്കൂളിൽ ടീച്ചർ ഓരോ ബുക്കും പരിശോധിക്കുന്നു. എന്റെ ഊഴം എത്തിയപ്പോൾ ഹൃദയം ഡും ഡും!",
         "cartoon": {
           "bg": "classroom",
           "time": "day",
           "chars": [
             {
               "who": "teacher",
-              "x": 0.65,
+              "x": 0.68,
               "pose": "hold",
               "face": "neutral",
               "look": "left"
@@ -191,50 +362,161 @@
               "at": 0.48
             }
           ],
+          "pop": [
+            {
+              "text": "ഡും ഡും",
+              "x": 0.28,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "red",
+              "sound": "drumroll",
+              "size": 90
+            }
+          ],
           "fx": [
             "sweat:appu"
           ],
-          "cam": "zoom_in"
+          "cam": "zoom_in",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S5",
-        "purpose": "twist",
-        "line_ml": "ടീച്ചർ പറഞ്ഞു, അപ്പൂ, കൈയക്ഷരം കൊള്ളാം! പക്ഷേ ഇത് നിന്റെ അച്ഛന്റെ പോലെ ഉണ്ടല്ലോ!",
+        "id": "S8",
+        "line_ml": "ടീച്ചർ കണ്ണട ശരിയാക്കി. \"ഈ 'ക' എഴുതുന്ന രീതി… ഇത് ഞാൻ ഇരുപത്തഞ്ചു കൊല്ലം മുമ്പ് കണ്ടിട്ടുണ്ടല്ലോ!\"",
         "cartoon": {
           "bg": "classroom",
           "time": "day",
           "chars": [
             {
               "who": "teacher",
-              "x": 0.65,
-              "pose": "point",
+              "x": 0.66,
+              "pose": "think",
               "face": "sly",
-              "look": "left",
-              "flip": true
+              "look": "left"
             },
             {
               "who": "appu",
               "x": 0.28,
-              "pose": "shrug",
-              "face": "shock"
+              "pose": "stand",
+              "face": "shock",
+              "flip": true
             }
           ],
           "props": [
             {
-              "kind": "book",
-              "x": 0.45,
-              "y": 0.45,
-              "s": 0.7,
+              "kind": "board",
+              "x": 0.5,
+              "y": 0.47,
+              "s": 0.8,
+              "label": "HOMEWORK|ക ഖ ഗ ഘ",
               "anim": "float"
             }
           ],
-          "fx": [
-            "question:appu"
-          ],
+          "pop": [],
+          "fx": [],
           "cam": "punch",
+          "sounds": [],
+          "speaker": "teacher"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "അപ്പോഴാണ് ആ സത്യം അറിഞ്ഞത്. എന്റെ ടീച്ചർ തന്നെയായിരുന്നു അച്ഛന്റെയും ക്ലാസ് ടീച്ചർ!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "teacher",
+              "x": 0.66,
+              "pose": "point",
+              "face": "happy",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "shock",
+              "face": "shock"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "1999",
+              "x": 0.66,
+              "y": 0.47,
+              "at": 1.0,
+              "col": "white",
+              "sound": "pop",
+              "size": 118
+            },
+            {
+              "text": "അച്ഛന്റെയും ടീച്ചർ",
+              "x": 0.66,
+              "y": 0.52,
+              "at": 3.0,
+              "style": "label"
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "ടീച്ചർ ചിരിച്ചു. \"നിന്റെ അച്ഛനോട് പറ, ഇത്തവണയും അക്ഷരത്തെറ്റ് ഉണ്ട്!\" അച്ഛന് കിട്ടി, ഏഴ് മാർക്ക്!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "teacher",
+              "x": 0.66,
+              "pose": "hips",
+              "face": "happy",
+              "look": "left",
+              "pose2": "point"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "think",
+              "face": "sad",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "board",
+              "x": 0.3,
+              "y": 0.47,
+              "s": 0.6,
+              "label": "അച്ഛൻ|7/10"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.66,
+              "y": 0.47,
+              "at": 4.0,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
           "speaker": "teacher"
         },
         "image_prompt": "",
@@ -270,28 +552,7 @@
     "caption_full": "അവധിക്കാല ഹോംവർക്ക് 📚 Holiday Homework\n\nവെക്കേഷന്റെ അവസാന രാത്രി… വീട് മുഴുവൻ ഹോംവർക്ക് ഫാക്ടറി! പക്ഷേ ടീച്ചർ കണ്ടുപിടിച്ചത്? 😂\n\n👉 നിങ്ങളുടെ ഹോംവർക്ക് ആരാണ് എഴുതി തന്നിരുന്നത്? സത്യം പറ 😂👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#schoolmemories #90skids #homework #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "വെക്കേഷന്റെ അവസാന രാത്രി… വീട് മുഴുവൻ ഹോംവർക്ക് ഫാക്ടറി! പക്ഷേ ടീച്ചർ കണ്ടുപിടിച്ചത്? 😂\n\nOn the last night of the vacation the whole family finishes Appu's holiday homework; the teacher praises the handwriting, which is Achan's.\n\n👉 നിങ്ങളുടെ ഹോംവർക്ക് ആരാണ് എഴുതി തന്നിരുന്നത്? സത്യം പറ 😂👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#schoolmemories #90skids #homework #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {
-    "S1": {
-      "file": "vo/S1.wav",
-      "duration": 6.311
-    },
-    "S2": {
-      "file": "vo/S2.wav",
-      "duration": 5.03
-    },
-    "S3": {
-      "file": "vo/S3.wav",
-      "duration": 4.026
-    },
-    "S4": {
-      "file": "vo/S4.wav",
-      "duration": 3.548
-    },
-    "S5": {
-      "file": "vo/S5.wav",
-      "duration": 5.27
-    }
-  },
+  "voice": {},
   "clips": [],
   "final": "",
   "published": {},
@@ -299,6 +560,7 @@
   "blocked": "",
   "log": [
     "2026-12-12T19:00 cartoon job written by hand (old zero-credit format)",
-    "2026-12-11T13:03:17+05:30 stage -> voiced"
+    "2026-12-11T13:03:17+05:30 stage -> voiced",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

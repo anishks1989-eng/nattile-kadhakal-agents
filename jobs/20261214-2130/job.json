@@ -23,124 +23,15 @@
         "shirt": "#f39c12",
         "lower": "mundu"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "സീറ്റ് പിടിക്കാൻ ഒരു തൂവാല!",
+    "hook_text": "സീറ്റിൽ നാല് തൂവാല!",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "ബസ് സ്റ്റാൻഡിൽ ബസ് വന്നു! ആളുകൾ ഇടിച്ചുകയറുന്നു!",
-        "cartoon": {
-          "bg": "bus",
-          "time": "day",
-          "chars": [
-            {
-              "who": "achan",
-              "x": 0.3,
-              "pose": "sneak",
-              "face": "angry",
-              "anim": "tremble"
-            },
-            {
-              "who": "appu",
-              "x": 0.65,
-              "pose": "shock",
-              "face": "shock"
-            }
-          ],
-          "props": [
-            {
-              "kind": "bus_seat",
-              "x": 0.5,
-              "y": 0.86,
-              "s": 1.2,
-              "front": true
-            }
-          ],
-          "fx": [
-            "lines"
-          ],
-          "cam": "punch"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "അച്ഛന് ഒരു സൂത്രം ഉണ്ട്! ജനലിലൂടെ തൂവാല ഇട്ട് സീറ്റ് ബുക്ക് ചെയ്യും!",
-        "cartoon": {
-          "bg": "bus",
-          "time": "day",
-          "chars": [
-            {
-              "who": "achan",
-              "x": 0.4,
-              "pose": "point",
-              "face": "sly"
-            }
-          ],
-          "props": [
-            {
-              "kind": "kerchief",
-              "x": 0.72,
-              "y": 0.45,
-              "s": 0.8,
-              "anim": "float"
-            }
-          ],
-          "fx": [
-            "sparkle:achan"
-          ],
-          "cam": "zoom_in"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "ഹാവൂ! സീറ്റ് നമ്മുടേതായി! അച്ഛൻ അഭിമാനത്തോടെ ഉള്ളിൽ കയറി.",
-        "cartoon": {
-          "bg": "bus",
-          "time": "day",
-          "chars": [
-            {
-              "who": "achan",
-              "x": 0.35,
-              "pose": "arms_up",
-              "face": "happy",
-              "to_x": 0.55
-            },
-            {
-              "who": "appu",
-              "x": 0.75,
-              "pose": "stand",
-              "face": "happy",
-              "look": "left"
-            }
-          ],
-          "props": [
-            {
-              "kind": "bus_seat",
-              "x": 0.45,
-              "y": 0.9,
-              "s": 1.1,
-              "front": true
-            }
-          ],
-          "fx": [],
-          "cam": "zoom_in"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "പക്ഷേ ആ സീറ്റിൽ ദാ കിടക്കുന്നു, മൂന്ന് തൂവാലയും ഒരു ബാഗും!",
+        "line_ml": "ബസിലെ ഒരൊറ്റ സീറ്റിൽ നാല് തൂവാല, ഒരു ബാഗ്, ഒരു കുട. അതിൽ ഇരിക്കുന്നത് ആരാണെന്നോ?",
         "cartoon": {
           "bg": "bus",
           "time": "day",
@@ -163,51 +54,424 @@
             {
               "kind": "kerchief",
               "x": 0.55,
-              "y": 0.74,
-              "s": 0.5
-            },
-            {
-              "kind": "kerchief",
-              "x": 0.68,
               "y": 0.72,
               "s": 0.5
             },
             {
               "kind": "kerchief",
+              "x": 0.68,
+              "y": 0.7,
+              "s": 0.5
+            },
+            {
+              "kind": "kerchief",
               "x": 0.8,
-              "y": 0.74,
+              "y": 0.72,
               "s": 0.5
             }
           ],
-          "fx": [
-            "exclaim:achan"
+          "pop": [
+            {
+              "text": "x4",
+              "x": 0.68,
+              "y": 0.5,
+              "at": 0.6,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            }
           ],
+          "fx": [],
           "cam": "punch",
-          "focus_x": 0.7
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "ഞായറാഴ്ച, കല്യാണത്തിന് പോകാൻ ബസ് സ്റ്റാൻഡിൽ. ബസ് വന്നതും ജനക്കൂട്ടം ഇരച്ചുകയറി!",
+        "cartoon": {
+          "bg": "bus",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.3,
+              "pose": "sneak",
+              "face": "angry",
+              "anim": "tremble"
+            },
+            {
+              "who": "appu",
+              "x": 0.65,
+              "pose": "shock",
+              "face": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bus_seat",
+              "x": 0.5,
+              "y": 0.88,
+              "s": 1.2,
+              "front": true
+            }
+          ],
+          "pop": [],
+          "fx": [
+            "lines"
+          ],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "അച്ഛൻ പറഞ്ഞു, \"പേടിക്കേണ്ട. എനിക്കൊരു സീക്രട്ട് ടെക്നിക് ഉണ്ട്!\"",
+        "cartoon": {
+          "bg": "bus",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "hips",
+              "face": "sly",
+              "pose2": "point"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ടെക്നിക്!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 2.2,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "achan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "ജനലിലൂടെ തൂവാല എറിഞ്ഞു. ഠപ്പ്! നേരെ സീറ്റിൽ! സീറ്റ് ബുക്ക്ഡ്!",
+        "cartoon": {
+          "bg": "bus",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.35,
+              "pose": "point",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "kerchief",
+              "x": 0.72,
+              "y": 0.5,
+              "s": 0.8,
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ബുക്ക്ഡ്!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 1.8,
+              "col": "green",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
         "id": "S5",
-        "purpose": "twist",
-        "line_ml": "അവസാനം സീറ്റിൽ ഇരുന്നത് ആരാണെന്നോ? തൂവാലയൊന്നും ഇടാത്ത ഒരു അപ്പൂപ്പൻ!",
+        "line_ml": "അച്ഛൻ അഭിമാനത്തോടെ എന്റെ കൈ പിടിച്ച് ഉള്ളിലേക്ക്. ആൾക്കൂട്ടത്തിനിടയിലൂടെ നീന്തി!",
+        "cartoon": {
+          "bg": "bus",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.2,
+              "pose": "arms_up",
+              "face": "happy",
+              "to_x": 0.55
+            },
+            {
+              "who": "appu",
+              "x": 0.05,
+              "pose": "stand",
+              "face": "shock",
+              "to_x": 0.35
+            }
+          ],
+          "props": [
+            {
+              "kind": "bus_seat",
+              "x": 0.5,
+              "y": 0.9,
+              "s": 1.1,
+              "front": true
+            }
+          ],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "zip@0.5"
+          ]
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "സീറ്റിൽ എത്തിയപ്പോൾ… അച്ഛന്റെ തൂവാലയ്ക്ക് മുകളിൽ വേറെ മൂന്ന് തൂവാല! ഒരു ബാഗും!",
+        "cartoon": {
+          "bg": "bus",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock",
+              "flip": true,
+              "anim": "squash"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bus_seat",
+              "x": 0.65,
+              "y": 0.86,
+              "s": 1.1
+            },
+            {
+              "kind": "kerchief",
+              "x": 0.55,
+              "y": 0.72,
+              "s": 0.5
+            },
+            {
+              "kind": "kerchief",
+              "x": 0.68,
+              "y": 0.7,
+              "s": 0.5
+            },
+            {
+              "kind": "kerchief",
+              "x": 0.8,
+              "y": 0.72,
+              "s": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "?!",
+              "x": 0.3,
+              "y": 0.47,
+              "at": 0.8,
+              "col": "red",
+              "sound": "scratch",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "പിന്നെ ഒരു കോടതി. \"എന്റെ തൂവാലയാ ആദ്യം!\" \"എന്റെ ബാഗാ ഭാരം കൂടിയത്!\"",
+        "cartoon": {
+          "bg": "bus",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.25,
+              "pose": "point",
+              "face": "angry",
+              "flip": true
+            },
+            {
+              "who": "uncle",
+              "x": 0.78,
+              "pose": "point",
+              "face": "angry",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bus_seat",
+              "x": 0.52,
+              "y": 0.88,
+              "s": 1.0,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "വഴക്ക്!",
+              "x": 0.52,
+              "y": 0.47,
+              "at": 1.4,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "അഞ്ചു മിനിറ്റ് വാദം. കണ്ടക്ടർ പോലും ടിക്കറ്റ് മറന്ന് കേസ് കേട്ടു നിന്നു.",
+        "cartoon": {
+          "bg": "bus",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.2,
+              "pose": "shrug",
+              "face": "angry",
+              "flip": true
+            },
+            {
+              "who": "uncle",
+              "x": 0.8,
+              "pose": "shrug",
+              "face": "angry",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.5,
+              "pose": "stand",
+              "face": "shock",
+              "scale": 0.9
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "5 മിനിറ്റ്",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 1.0,
+              "col": "white",
+              "sound": "tick",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "തിരിഞ്ഞു നോക്കിയപ്പോൾ, ഒരു തൂവാലയും ഇടാത്ത ഒരു അപ്പൂപ്പൻ സുഖമായി ആ സീറ്റിൽ ഇരിക്കുന്നു!",
         "cartoon": {
           "bg": "bus",
           "time": "day",
           "chars": [
             {
               "who": "uncle",
-              "x": 0.6,
+              "x": 0.62,
               "pose": "stand",
               "face": "happy",
-              "look": "left",
-              "dy": 0.0
+              "look": "left"
             },
             {
               "who": "achan",
-              "x": 0.25,
-              "pose": "shrug",
+              "x": 0.22,
+              "pose": "shock",
+              "face": "shock",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "bus_seat",
+              "x": 0.62,
+              "y": 0.88,
+              "s": 1.1,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹേ?!",
+              "x": 0.22,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "red",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "അപ്പൂപ്പൻ പറഞ്ഞു, \"മക്കളേ, നിങ്ങൾ തൂവാല എറിയുമ്പോൾ ഞാൻ ഡോറിലൂടെ കയറി!\" രണ്ടു മണിക്കൂർ ഞങ്ങൾ നിന്നു പോയി!",
+        "cartoon": {
+          "bg": "bus",
+          "time": "day",
+          "chars": [
+            {
+              "who": "uncle",
+              "x": 0.62,
+              "pose": "hips",
+              "face": "sly",
+              "look": "left"
+            },
+            {
+              "who": "achan",
+              "x": 0.22,
+              "pose": "think",
               "face": "sad",
               "flip": true
             }
@@ -221,10 +485,22 @@
               "front": true
             }
           ],
-          "fx": [
-            "sweat:achan"
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.2,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
           ],
-          "cam": "zoom_in"
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
+          "speaker": "uncle"
         },
         "image_prompt": "",
         "video_prompt": ""
@@ -267,6 +543,7 @@
   "blocked": "",
   "log": [
     "2026-12-14T21:30 cartoon job written by hand (old zero-credit format)",
-    "2026-12-11T13:15:40+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr"
+    "2026-12-11T13:15:40+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }

@@ -1,6 +1,6 @@
 {
   "job_id": "20261213-1900",
-  "stage": "voiced",
+  "stage": "script_ok",
   "publish_at": "2026-12-13T19:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -13,25 +13,81 @@
         "shirt": "#f1c40f",
         "lower": "#2c3e50"
       },
-      "amma": {
-        "type": "woman",
-        "shirt": "#e84393",
-        "lower": "saree"
-      },
       "friend": {
         "type": "boy",
         "shirt": "#3498db",
         "lower": "#7f8c8d"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#e84393",
+        "lower": "saree"
       }
-    }
+    },
+    "version": 2
   },
   "script": {
-    "hook_text": "ലാസ്റ്റ് ബോൾ! ആറ് റൺസ് വേണം!",
+    "hook_text": "അമ്മ അടിച്ചു സിക്സർ!",
     "scenes": [
       {
         "id": "S1",
-        "purpose": "hook",
-        "line_ml": "ലാസ്റ്റ് ബോൾ, ജയിക്കാൻ ആറ് റൺസ്! മൈതാനം മുഴുവൻ ശ്വാസം അടക്കി നിൽക്കുന്നു!",
+        "line_ml": "പന്ത് ആകാശത്തേക്ക്… ഞങ്ങളുടെ ഗ്രൗണ്ടിലെ ഏറ്റവും വലിയ സിക്സർ! അടിച്ചത്, എന്റെ അമ്മ!",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "arms_up",
+              "face": "angry",
+              "anim": "jump"
+            },
+            {
+              "who": "appu",
+              "x": 0.18,
+              "pose": "shock",
+              "face": "shock",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "bat",
+              "x": 0.62,
+              "y": 0.4,
+              "s": 0.7,
+              "anim": "shake"
+            },
+            {
+              "kind": "ball",
+              "x": 0.85,
+              "y": 0.32,
+              "s": 0.6,
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "സിക്സർ!!",
+              "x": 0.6,
+              "y": 0.48,
+              "at": 0.4,
+              "col": "yellow",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "പക്ഷേ ആദ്യം മുതൽ പറയാം. ഞായറാഴ്ച, ഫൈനൽ മാച്ച്. ലാസ്റ്റ് ബോൾ, ജയിക്കാൻ ആറ് റൺസ്!",
         "cartoon": {
           "bg": "ground",
           "time": "day",
@@ -72,33 +128,78 @@
               "at": 0.5
             }
           ],
-          "fx": [
-            "sweat:appu"
+          "pop": [
+            {
+              "text": "6 റൺസ്",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "white",
+              "sound": "drumroll",
+              "size": 118
+            }
           ],
-          "cam": "punch"
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0"
+          ],
+          "tag": "FLASHBACK"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S2",
-        "purpose": "setup",
-        "line_ml": "അപ്പോഴാണ് വരവ്… അപ്പൂ! ചോറ് തണുക്കുന്നു! ഇപ്പോൾ വന്നില്ലെങ്കിൽ…!",
+        "id": "S3",
+        "line_ml": "ബാറ്റ് പിടിച്ചിരിക്കുന്നത് ഞാൻ. കൈ വിറയ്ക്കുന്നു. ഗ്രൗണ്ട് മുഴുവൻ നിശബ്ദം.",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "shock",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bat",
+              "hold": "appu",
+              "s": 0.6,
+              "at": 0.5
+            }
+          ],
+          "pop": [],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "അപ്പോഴാണ് ദൂരെ നിന്ന് ഒരു വിളി. \"അപ്പൂ…! ചോറ് തണുക്കുന്നു!\"",
         "cartoon": {
           "bg": "ground",
           "time": "day",
           "chars": [
             {
               "who": "amma",
-              "x": 0.7,
+              "x": 0.95,
               "pose": "hips",
               "face": "angry",
               "look": "left",
-              "to_x": 0.55
+              "to_x": 0.7
             },
             {
               "who": "appu",
-              "x": 0.25,
+              "x": 0.28,
               "pose": "hold",
               "face": "shock",
               "flip": true
@@ -112,19 +213,28 @@
               "at": 0.5
             }
           ],
-          "fx": [
-            "exclaim:appu"
+          "pop": [
+            {
+              "text": "അപ്പൂ…!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 0.8,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
           ],
+          "fx": [],
           "cam": "zoom_in",
+          "sounds": [],
           "speaker": "amma"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S3",
-        "purpose": "build",
-        "line_ml": "ഒരു ബോൾ കൂടി അമ്മേ, പ്ലീസ്! അമ്മ ബാറ്റ് പിടിച്ചു വാങ്ങി.",
+        "id": "S5",
+        "line_ml": "ഞാൻ പറഞ്ഞു, \"അമ്മേ, ഒരൊറ്റ ബോൾ! ലാസ്റ്റ് ബോൾ!\" അമ്മ നേരെ ഗ്രൗണ്ടിലേക്ക് നടന്നു വന്നു.",
         "cartoon": {
           "bg": "ground",
           "time": "day",
@@ -138,10 +248,52 @@
             },
             {
               "who": "amma",
-              "x": 0.62,
+              "x": 0.85,
+              "pose": "hips",
+              "face": "angry",
+              "look": "left",
+              "to_x": 0.62
+            }
+          ],
+          "props": [
+            {
+              "kind": "bat",
+              "hold": "appu",
+              "s": 0.6,
+              "at": 0.5
+            }
+          ],
+          "pop": [],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "appu"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "അമ്മ ബാറ്റ് പിടിച്ചു വാങ്ങി. \"ഇതാണോ നിന്റെ കളി? ഒരു ബോളിന് ഇത്ര നേരമോ?\"",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.6,
               "pose": "hold",
               "face": "angry",
               "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "stand",
+              "face": "shock",
+              "flip": true
             }
           ],
           "props": [
@@ -152,60 +304,75 @@
               "at": 0.5
             }
           ],
-          "fx": [
-            "question:appu"
+          "pop": [
+            {
+              "text": "ഹും!",
+              "x": 0.6,
+              "y": 0.47,
+              "at": 1.0,
+              "col": "red",
+              "sound": "pop",
+              "size": 118
+            }
           ],
+          "fx": [],
           "cam": "zoom_in",
-          "speaker": "appu"
-        },
-        "image_prompt": "",
-        "video_prompt": ""
-      },
-      {
-        "id": "S4",
-        "purpose": "reveal",
-        "line_ml": "ഇതാണോ നിന്റെ കളി? ഇങ്ങനെയാ അടിക്കേണ്ടത്! എന്നു പറഞ്ഞ് ഒറ്റ അടി!",
-        "cartoon": {
-          "bg": "ground",
-          "time": "day",
-          "chars": [
-            {
-              "who": "amma",
-              "x": 0.5,
-              "pose": "arms_up",
-              "face": "angry",
-              "anim": "jump"
-            }
-          ],
-          "props": [
-            {
-              "kind": "bat",
-              "x": 0.62,
-              "y": 0.42,
-              "s": 0.7,
-              "anim": "shake"
-            },
-            {
-              "kind": "ball",
-              "x": 0.85,
-              "y": 0.25,
-              "s": 0.6,
-              "anim": "float"
-            }
-          ],
-          "fx": [
-            "lines"
-          ],
-          "cam": "shake",
+          "sounds": [],
           "speaker": "amma"
         },
         "image_prompt": "",
         "video_prompt": ""
       },
       {
-        "id": "S5",
-        "purpose": "twist",
-        "line_ml": "ബോൾ ആകാശം കടന്നു! സിക്സർ! മാച്ച് ജയിച്ചു! അമ്മ ബാറ്റ് തിരിച്ചു തന്നു, ഇനി ചോറുണ്ണാൻ വാ!",
+        "id": "S7",
+        "line_ml": "ബൗളർ പേടിച്ച് ഒരു സ്ലോ ബോൾ എറിഞ്ഞു. അമ്മ ബാറ്റ് ഉയർത്തി…",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "friend",
+              "x": 0.2,
+              "pose": "point",
+              "face": "shock",
+              "flip": true
+            },
+            {
+              "who": "amma",
+              "x": 0.62,
+              "pose": "arms_up",
+              "face": "angry",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "ball",
+              "x": 0.4,
+              "y": 0.58,
+              "s": 0.5,
+              "anim": "float"
+            },
+            {
+              "kind": "bat",
+              "x": 0.72,
+              "y": 0.4,
+              "s": 0.6
+            }
+          ],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "drumroll@0"
+          ]
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "ടപ്പ്! പന്ത് തെങ്ങിന്റെ മുകളിലൂടെ, അപ്പുറത്തെ പറമ്പിലേക്ക്! സിക്സർ! ഞങ്ങൾ ജയിച്ചു!",
         "cartoon": {
           "bg": "ground",
           "time": "day",
@@ -214,12 +381,12 @@
               "who": "appu",
               "x": 0.25,
               "pose": "arms_up",
-              "face": "shock",
+              "face": "happy",
               "anim": "jump"
             },
             {
               "who": "friend",
-              "x": 0.5,
+              "x": 0.52,
               "pose": "arms_up",
               "face": "happy",
               "anim": "jump"
@@ -233,11 +400,121 @@
             }
           ],
           "props": [],
-          "fx": [
-            "sparkle",
-            "exclaim:appu"
+          "pop": [
+            {
+              "text": "ടപ്പ്!!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 0.2,
+              "col": "yellow",
+              "sound": "crash",
+              "size": 118
+            },
+            {
+              "text": "WIN!",
+              "x": 0.3,
+              "y": 0.52,
+              "at": 2.8,
+              "col": "green",
+              "sound": "tada",
+              "size": 118
+            }
           ],
-          "cam": "punch"
+          "fx": [
+            "sparkle"
+          ],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "പിന്നെയാണ് അറിഞ്ഞത്. പണ്ട് സ്കൂളിൽ അമ്മയായിരുന്നു ഗേൾസ് ക്രിക്കറ്റ് ടീമിന്റെ ക്യാപ്റ്റൻ!",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.55,
+              "pose": "hips",
+              "face": "sly",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bat",
+              "x": 0.8,
+              "y": 0.55,
+              "s": 0.6
+            }
+          ],
+          "pop": [
+            {
+              "text": "CAPTAIN, 1996",
+              "x": 0.55,
+              "y": 0.52,
+              "at": 1.8,
+              "style": "label"
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "അമ്മ ബാറ്റ് തിരിച്ചു തന്നു. \"കളി ജയിച്ചില്ലേ? ഇനി ചോറുണ്ണാൻ വാ, പത്ത് സെക്കൻഡ്!\"",
+        "cartoon": {
+          "bg": "ground",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.65,
+              "pose": "point",
+              "face": "happy",
+              "look": "left",
+              "pose2": "hips"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "hold",
+              "face": "shock",
+              "flip": true
+            }
+          ],
+          "props": [
+            {
+              "kind": "bat",
+              "hold": "appu",
+              "s": 0.55,
+              "at": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "10 സെക്കൻഡ്!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "red",
+              "sound": "rimshot",
+              "size": 90
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
+          "speaker": "amma"
         },
         "image_prompt": "",
         "video_prompt": ""
@@ -272,28 +549,7 @@
     "caption_full": "അമ്മയുടെ സിക്സർ 🏏 Amma's Six\n\nലാസ്റ്റ് ബോൾ, ആറ് റൺസ് വേണം… അപ്പോഴാണ് അമ്മയുടെ എൻട്രി! 🏏😂\n\n👉 കളിക്കുമ്പോൾ അമ്മ ചോറുണ്ണാൻ വിളിച്ചാൽ നിങ്ങൾ എന്തു ചെയ്യും? 😂🏏👇\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#cricket #gullycricket #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #reels",
     "yt_description": "ലാസ്റ്റ് ബോൾ, ആറ് റൺസ് വേണം… അപ്പോഴാണ് അമ്മയുടെ എൻട്രി! 🏏😂\n\nLast ball, six needed; Amma storms in to call Appu for lunch, takes the bat to make a point and hits the ball out of the ground.\n\n👉 കളിക്കുമ്പോൾ അമ്മ ചോറുണ്ണാൻ വിളിച്ചാൽ നിങ്ങൾ എന്തു ചെയ്യും? 😂🏏👇\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#cricket #gullycricket #90skids #malayalam #malayalamcomedy #malayalamcartoon #kerala #nostalgia #nattilekadhakal #shorts"
   },
-  "voice": {
-    "S1": {
-      "file": "vo/S1.wav",
-      "duration": 4.76
-    },
-    "S2": {
-      "file": "vo/S2.wav",
-      "duration": 5.09
-    },
-    "S3": {
-      "file": "vo/S3.wav",
-      "duration": 3.811
-    },
-    "S4": {
-      "file": "vo/S4.wav",
-      "duration": 4.058
-    },
-    "S5": {
-      "file": "vo/S5.wav",
-      "duration": 5.67
-    }
-  },
+  "voice": {},
   "clips": [],
   "final": "",
   "published": {},
@@ -302,6 +558,7 @@
   "log": [
     "2026-12-13T19:00 cartoon job written by hand (old zero-credit format)",
     "2026-12-11T13:09:39+05:30 voice failed, will retry: Gemini gemini-3.8-flash-tts HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your curr",
-    "2026-12-11T13:40:16+05:30 stage -> voiced"
+    "2026-12-11T13:40:16+05:30 stage -> voiced",
+    "rewritten as a 10-beat comic cartoon (v2)"
   ]
 }
