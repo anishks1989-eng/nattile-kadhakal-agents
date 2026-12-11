@@ -528,7 +528,11 @@
   },
   "clips": [],
   "final": "",
-  "published": {},
+  "published": {
+    "youtube": "scheduled 2026-12-18T21:30",
+    "facebook": "scheduled 2026-12-18T21:30",
+    "instagram": "scheduled 2026-12-18T21:30"
+  },
   "checks": [],
   "blocked": "",
   "log": [
@@ -536,6 +540,7 @@
     "2026-12-11T13:30:50+05:30 stage -> voiced",
     "rewritten as a 10-beat comic cartoon (v2)",
     "2026-12-11T14:54:19+05:30 stage -> voiced",
-    "2026-12-11T15:26:03+05:30 narration re-cut at line starts ['0.0', '8.0', '14.7', '24.6', '30.7', '37.8', '45.4', '53.0', '60.0', '64.9']"
+    "2026-12-11T15:26:03+05:30 narration re-cut at line starts ['0.0', '8.0', '14.7', '24.6', '30.7', '37.8', '45.4', '53.0', '60.0', '64.9']",
+    "2026-12-11T21:50:00+05:30 scheduled from Chrome on YouTube/Facebook/Instagram"
   ]
 }

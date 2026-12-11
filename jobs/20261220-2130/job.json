@@ -566,13 +566,18 @@
   },
   "clips": [],
   "final": "",
-  "published": {},
+  "published": {
+    "youtube": "scheduled 2026-12-20T21:30",
+    "facebook": "scheduled 2026-12-20T21:30",
+    "instagram": "scheduled 2026-12-20T21:30"
+  },
   "checks": [],
   "blocked": "",
   "log": [
     "2026-12-20T21:30 cartoon job written by hand (old zero-credit format)",
     "rewritten as a 10-beat comic cartoon (v2)",
     "2026-12-11T15:08:23+05:30 stage -> voiced",
-    "2026-12-11T15:27:10+05:30 narration re-cut at line starts ['0.0', '7.0', '12.4', '18.1', '25.0', '30.5', '37.2', '44.8', '47.2', '51.5']"
+    "2026-12-11T15:27:10+05:30 narration re-cut at line starts ['0.0', '7.0', '12.4', '18.1', '25.0', '30.5', '37.2', '44.8', '47.2', '51.5']",
+    "2026-12-11T21:50:00+05:30 scheduled from Chrome on YouTube/Facebook/Instagram"
   ]
 }

@@ -663,7 +663,11 @@
   },
   "clips": [],
   "final": "",
-  "published": {},
+  "published": {
+    "youtube": "scheduled 2026-12-18T19:00",
+    "facebook": "scheduled 2026-12-18T19:00",
+    "instagram": "scheduled 2026-12-18T19:00"
+  },
   "checks": [],
   "blocked": "",
   "log": [
@@ -672,6 +676,7 @@
     "rewritten as a 10-beat comic cartoon (v2)",
     "2026-12-11T14:49:55+05:30 stage -> voiced",
     "2026-12-11T15:25:45+05:30 align failed, will retry: could not convert string to float: 'N/A'",
-    "2026-12-11T20:13:10+05:30 narration re-cut at line starts ['0.0', '11.1', '20.5', '29.4', '35.5', '45.3', '52.3', '58.7', '63.3', '72.1']"
+    "2026-12-11T20:13:10+05:30 narration re-cut at line starts ['0.0', '11.1', '20.5', '29.4', '35.5', '45.3', '52.3', '58.7', '63.3', '72.1']",
+    "2026-12-11T21:50:00+05:30 scheduled from Chrome on YouTube/Facebook/Instagram"
   ]
 }
