@@ -1,6 +1,6 @@
 {
   "job_id": "20261214-1300",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-14T13:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -38,7 +38,8 @@
         "Electric rice cooker",
         "electric rice cooker"
       ]
-    ]
+    ],
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "പതിനൊന്നാമത്തെ വിസിൽ!",
@@ -536,13 +537,56 @@
     "caption_full": "കുക്കർ വിസിൽ എണ്ണൽ 🍚 The Cooker Whistle Count\n\nമൂന്ന് വിസിൽ എണ്ണാൻ അപ്പുവിനെ ഏൽപ്പിച്ചു… ക്രിക്കറ്റ് കണ്ട് എണ്ണം തെറ്റി! 🍚😂\n\n👉 കുക്കർ വിസിൽ എണ്ണൽ നിങ്ങളുടെ വീട്ടിൽ ആരുടെ ഡ്യൂട്ടിയാ? 🍚👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
     "yt_description": "മൂന്ന് വിസിൽ എണ്ണാൻ അപ്പുവിനെ ഏൽപ്പിച്ചു… ക്രിക്കറ്റ് കണ്ട് എണ്ണം തെറ്റി! 🍚😂\n\n👉 കുക്കർ വിസിൽ എണ്ണൽ നിങ്ങളുടെ വീട്ടിൽ ആരുടെ ഡ്യൂട്ടിയാ? 🍚👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 4.858
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 5.291
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 4.08
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 3.537
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 6.633
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 4.537
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 4.904
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 3.307
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 4.244
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 5.282
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
   "checks": [],
   "blocked": "",
   "log": [
-    "2026-12-14T13:00 shop-the-story cartoon written (v2, 10 beats)"
+    "2026-12-14T13:00 shop-the-story cartoon written (v2, 10 beats)",
+    "2026-12-12T19:52:09+05:30 stage -> voiced",
+    "2026-12-12T19:52:50+05:30 narration re-cut at line starts ['0.0', '5.2', '10.8', '14.7', '18.5', '25.5', '31.0', '36.3', '40.0', '44.8']"
   ]
 }
