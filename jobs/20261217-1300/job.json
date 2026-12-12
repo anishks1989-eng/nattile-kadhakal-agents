@@ -1,6 +1,6 @@
 {
   "job_id": "20261217-1300",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-17T13:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -43,7 +43,8 @@
         "Travel perfume atomiser",
         "refillable perfume atomizer"
       ]
-    ]
+    ],
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "വീട് മുഴുവൻ അത്തറിന്റെ മണം!",
@@ -546,13 +547,56 @@
     "caption_full": "ഗൾഫ് മാമന്റെ അത്തർ 🌸 Gulf Mama's Perfume\n\nമാമൻ കൊണ്ടുവന്ന അത്തർ കുപ്പി… വീട്ടുകാർ മുഴുവൻ അടിച്ചു, മാമന് ബാക്കി കിട്ടിയത്? 🌸😂\n\n👉 ഗൾഫിൽ നിന്ന് വരുന്നവർ നിങ്ങൾക്ക് കൊണ്ടുവരുന്ന ഫേവറിറ്റ് സാധനം എന്താ? 🌸👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
     "yt_description": "മാമൻ കൊണ്ടുവന്ന അത്തർ കുപ്പി… വീട്ടുകാർ മുഴുവൻ അടിച്ചു, മാമന് ബാക്കി കിട്ടിയത്? 🌸😂\n\n👉 ഗൾഫിൽ നിന്ന് വരുന്നവർ നിങ്ങൾക്ക് കൊണ്ടുവരുന്ന ഫേവറിറ്റ് സാധനം എന്താ? 🌸👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 6.138
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 3.742
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 3.937
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 3.338
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 2.855
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 5.53
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 6.34
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 5.186
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 4.442
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 7.097
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
   "checks": [],
   "blocked": "",
   "log": [
-    "2026-12-17T13:00 shop-the-story cartoon written (v2, 10 beats)"
+    "2026-12-17T13:00 shop-the-story cartoon written (v2, 10 beats)",
+    "2026-12-12T19:58:30+05:30 stage -> voiced",
+    "2026-12-12T19:58:55+05:30 narration re-cut at line starts ['0.0', '6.5', '10.7', '14.9', '19.0', '22.6', '28.0', '35.0', '40.8', '45.6']"
   ]
 }
