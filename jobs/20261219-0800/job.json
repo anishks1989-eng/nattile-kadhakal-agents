@@ -1,6 +1,6 @@
 {
   "job_id": "20261219-0800",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-19T08:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -38,7 +38,8 @@
         "Waterproof school bag",
         "waterproof school bag"
       ]
-    ]
+    ],
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "ബുക്ക് തുറന്നപ്പോൾ വെള്ളച്ചാട്ടം!",
@@ -509,13 +510,56 @@
     "caption_full": "ചോരുന്ന വാട്ടർ ബോട്ടിൽ 💧 The Leaky Water Bottle\n\nഅപ്പുവിന്റെ ബാഗിൽ എല്ലാ ദിവസവും ഒരു മിനി വെള്ളപ്പൊക്കം… ടീച്ചറുടെ മുന്നിൽ ബുക്ക് തുറന്നപ്പോൾ! 💧😂\n\n👉 നിങ്ങളുടെ സ്കൂൾ ബാഗിലും ഇങ്ങനെ ഒരു വെള്ളപ്പൊക്കം ഉണ്ടായിട്ടുണ്ടോ? 💧👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
     "yt_description": "അപ്പുവിന്റെ ബാഗിൽ എല്ലാ ദിവസവും ഒരു മിനി വെള്ളപ്പൊക്കം… ടീച്ചറുടെ മുന്നിൽ ബുക്ക് തുറന്നപ്പോൾ! 💧😂\n\n👉 നിങ്ങളുടെ സ്കൂൾ ബാഗിലും ഇങ്ങനെ ഒരു വെള്ളപ്പൊക്കം ഉണ്ടായിട്ടുണ്ടോ? 💧👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 5.793
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 4.232
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 5.288
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 4.023
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 4.04
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 4.759
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 5.576
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 4.649
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 2.908
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 5.617
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
   "checks": [],
   "blocked": "",
   "log": [
-    "2026-12-19T08:00 shop-the-story cartoon written (v2, 10 beats)"
+    "2026-12-19T08:00 shop-the-story cartoon written (v2, 10 beats)",
+    "2026-12-12T20:01:49+05:30 stage -> voiced",
+    "2026-12-12T20:02:30+05:30 narration re-cut at line starts ['0.0', '6.3', '11.3', '17.1', '21.1', '25.9', '30.9', '36.9', '42.2', '45.7']"
   ]
 }
