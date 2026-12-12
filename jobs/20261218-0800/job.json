@@ -1,6 +1,6 @@
 {
   "job_id": "20261218-0800",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-18T08:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -38,7 +38,8 @@
         "Sunrise alarm lamp",
         "sunrise alarm clock light"
       ]
-    ]
+    ],
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "അലാറം ഓടിപ്പോകുന്നു!",
@@ -493,13 +494,56 @@
     "caption_full": "സ്നൂസ് ചാമ്പ്യൻ ⏰ The Snooze Champion\n\nപത്ത് അലാറം, പത്ത് സ്നൂസ്… അപ്പുവിനെ ഉണർത്താൻ അമ്മ കണ്ടെത്തിയ വഴി! ⏰😂\n\n👉 നിങ്ങൾ ഒരു ദിവസം എത്ര തവണ സ്നൂസ് അടിക്കും? സത്യം പറ ⏰👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
     "yt_description": "പത്ത് അലാറം, പത്ത് സ്നൂസ്… അപ്പുവിനെ ഉണർത്താൻ അമ്മ കണ്ടെത്തിയ വഴി! ⏰😂\n\n👉 നിങ്ങൾ ഒരു ദിവസം എത്ര തവണ സ്നൂസ് അടിക്കും? സത്യം പറ ⏰👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 4.962
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 4.248
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 4.115
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 3.957
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 5.25
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 4.364
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 5.262
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 5.864
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 4.946
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 6.354
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
   "checks": [],
   "blocked": "",
   "log": [
-    "2026-12-18T08:00 shop-the-story cartoon written (v2, 10 beats)"
+    "2026-12-18T08:00 shop-the-story cartoon written (v2, 10 beats)",
+    "2026-12-12T19:59:35+05:30 stage -> voiced",
+    "2026-12-12T19:59:57+05:30 narration re-cut at line starts ['0.0', '5.3', '9.7', '14.7', '19.5', '24.4', '29.0', '34.3', '41.2', '46.5']"
   ]
 }
