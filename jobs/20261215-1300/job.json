@@ -1,6 +1,6 @@
 {
   "job_id": "20261215-1300",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-15T13:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -38,7 +38,8 @@
         "Electric lunch box",
         "electric lunch box"
       ]
-    ]
+    ],
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "ഉച്ചയ്ക്ക് ആവി പറക്കുന്ന ചോറ്!",
@@ -514,13 +515,56 @@
     "caption_full": "തണുത്ത ചോറിന്റെ രഹസ്യം 🍱 The Cold Lunch Mystery\n\nഉച്ചയ്ക്ക് അപ്പുവിന്റെ ചോറ് തണുത്ത് കല്ല് പോലെ… ക്ലാസിലെ ഒരുത്തന്റേത് മാത്രം ആവി പറക്കുന്നു! 🍱😂\n\n👉 സ്കൂളിൽ നിങ്ങളുടെ ചോറ്റുപാത്രം ഏതായിരുന്നു? 🍱👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
     "yt_description": "ഉച്ചയ്ക്ക് അപ്പുവിന്റെ ചോറ് തണുത്ത് കല്ല് പോലെ… ക്ലാസിലെ ഒരുത്തന്റേത് മാത്രം ആവി പറക്കുന്നു! 🍱😂\n\n👉 സ്കൂളിൽ നിങ്ങളുടെ ചോറ്റുപാത്രം ഏതായിരുന്നു? 🍱👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 7.299
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 4.264
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 3.29
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 6.164
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 4.922
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 4.489
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 7.594
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 4.483
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 4.492
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 5.789
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
   "checks": [],
   "blocked": "",
   "log": [
-    "2026-12-15T13:00 shop-the-story cartoon written (v2, 10 beats)"
+    "2026-12-15T13:00 shop-the-story cartoon written (v2, 10 beats)",
+    "2026-12-12T19:54:20+05:30 stage -> voiced",
+    "2026-12-12T19:55:13+05:30 narration re-cut at line starts ['0.0', '7.6', '12.1', '15.8', '22.2', '27.7', '32.8', '40.7', '45.8', '50.7']"
   ]
 }
