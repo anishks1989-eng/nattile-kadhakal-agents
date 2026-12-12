@@ -1,6 +1,6 @@
 {
   "job_id": "20261213-1300",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-13T13:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -43,7 +43,8 @@
         "Appam batter mix",
         "appam palappam mix"
       ]
-    ]
+    ],
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "അയൽക്കാരിയുടെ അപ്പം കണ്ട് അമ്മ ഞെട്ടി!",
@@ -539,13 +540,56 @@
     "caption_full": "അപ്പച്ചട്ടി യുദ്ധം 🥞 The Appam Pan War\n\nഅമ്മയുടെ പഴയ അപ്പച്ചട്ടി vs അയൽക്കാരിയുടെ പുതിയ നോൺസ്റ്റിക്ക്… ആര് ജയിക്കും? 🥞😂\n\n👉 നിങ്ങളുടെ വീട്ടിൽ അപ്പം ഒട്ടാറുണ്ടോ, അതോ സൂപ്പർ ആണോ? 🥞👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
     "yt_description": "അമ്മയുടെ പഴയ അപ്പച്ചട്ടി vs അയൽക്കാരിയുടെ പുതിയ നോൺസ്റ്റിക്ക്… ആര് ജയിക്കും? 🥞😂\n\n👉 നിങ്ങളുടെ വീട്ടിൽ അപ്പം ഒട്ടാറുണ്ടോ, അതോ സൂപ്പർ ആണോ? 🥞👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 4.828
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 4.065
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 3.797
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 4.909
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 4.12
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 6.585
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 5.614
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 5.683
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 4.78
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 6.267
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
   "checks": [],
   "blocked": "",
   "log": [
-    "2026-12-13T13:00 shop-the-story cartoon written (v2, 10 beats)"
+    "2026-12-13T13:00 shop-the-story cartoon written (v2, 10 beats)",
+    "2026-12-12T19:49:34+05:30 stage -> voiced",
+    "2026-12-12T19:51:01+05:30 narration re-cut at line starts ['0.0', '5.1', '9.9', '13.7', '19.1', '23.8', '30.5', '36.7', '43.1', '47.8']"
   ]
 }
