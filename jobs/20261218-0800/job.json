@@ -1,0 +1,505 @@
+{
+  "job_id": "20261218-0800",
+  "stage": "script_ok",
+  "publish_at": "2026-12-18T08:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "version": 2,
+    "kind": "shop",
+    "title_en": "The Snooze Champion",
+    "title_ml": "സ്നൂസ് ചാമ്പ്യൻ",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      },
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      }
+    },
+    "products": [
+      [
+        "Extra loud alarm clock",
+        "extra loud alarm clock"
+      ],
+      [
+        "Twin bell alarm clock",
+        "twin bell alarm clock"
+      ],
+      [
+        "Sunrise alarm lamp",
+        "sunrise alarm clock light"
+      ]
+    ]
+  },
+  "script": {
+    "hook_text": "അലാറം ഓടിപ്പോകുന്നു!",
+    "scenes": [
+      {
+        "id": "S1",
+        "line_ml": "രാവിലെ ആറു മണി. അലാറം അടിച്ചു. അപ്പു കൈ നീട്ടി. പക്ഷേ അലാറം അവിടെ ഇല്ല!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.35,
+              "pose": "point",
+              "face": "sleep"
+            }
+          ],
+          "props": [
+            {
+              "kind": "alarm_clock",
+              "x": 0.75,
+              "y": 0.65,
+              "s": 0.5,
+              "label": "ring",
+              "anim": "shake"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ട്രിണിം!!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 1.4,
+              "col": "red",
+              "sound": "ring",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "അപ്പുവിന് ഒരു റെക്കോർഡ് ഉണ്ട്. ഫോണിൽ പത്ത് അലാറം. പത്തും സ്നൂസ്!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "stand",
+              "face": "sleep",
+              "anim": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "phone",
+              "x": 0.78,
+              "y": 0.62,
+              "s": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "x10 സ്നൂസ്",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "white",
+              "sound": "pop",
+              "size": 96
+            }
+          ],
+          "fx": [
+            "zzz:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0.0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "ഉറക്കത്തിൽ തന്നെ അവൻ സ്നൂസ് അമർത്തും. കണ്ണ് തുറക്കില്ല. ഇതൊരു കലയാണ്!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "point",
+              "face": "sleep",
+              "anim": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "phone",
+              "hold": "appu",
+              "s": 0.4,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "കല!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "yellow",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "zzz:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "അമ്മ ബക്കറ്റ് വെള്ളം നോക്കി. അച്ഛൻ ചെണ്ട ആലോചിച്ചു. ഒന്നും നടന്നില്ല!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.3,
+              "pose": "think",
+              "face": "angry"
+            },
+            {
+              "who": "achan",
+              "x": 0.7,
+              "pose": "think",
+              "face": "neutral",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "പ്ലാൻ ബി?",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "white",
+              "sound": "drumroll",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "അന്ന് അപ്പു സ്കൂളിൽ എത്തിയത് പത്ത് മണിക്ക്. ടീച്ചർ ചോദിച്ചു, ഉച്ചയൂണിന് വന്നതാണോ?",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "stand",
+              "face": "sad"
+            },
+            {
+              "who": "amma",
+              "x": 0.72,
+              "pose": "hips",
+              "face": "sly",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "10 മണി!",
+              "x": 0.3,
+              "y": 0.47,
+              "at": 1.6,
+              "col": "red",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "അന്ന് രാത്രി അമ്മ ഒരു രഹസ്യ പദ്ധതി തയ്യാറാക്കി. ഒരു പെട്ടി ഒളിപ്പിച്ചു.",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "night",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.45,
+              "pose": "sneak",
+              "face": "sly",
+              "anim": "tiptoe"
+            }
+          ],
+          "props": [
+            {
+              "kind": "box",
+              "hold": "amma",
+              "s": 0.5,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "രഹസ്യം!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "white",
+              "sound": "scratch",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "എക്സ്ട്രാ ലൗഡ് ട്വിൻ ബെൽ അലാറം ക്ലോക്ക്. അത് അമ്മ വെച്ചത് മുറിയുടെ അങ്ങേ മൂലയിൽ!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "night",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.3,
+              "pose": "point",
+              "face": "sly"
+            }
+          ],
+          "props": [
+            {
+              "kind": "alarm_clock",
+              "x": 0.72,
+              "y": 0.5,
+              "s": 0.7,
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ലൗഡ് അലാറം!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 100
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "ആറു മണി. ട്രിണിണിണിം! ശബ്ദം കേട്ട് അപ്പു ചാടി എഴുന്നേറ്റു. അലാറം നിർത്താൻ നടക്കണം!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.4,
+              "pose": "shock",
+              "face": "shock",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "alarm_clock",
+              "x": 0.82,
+              "y": 0.62,
+              "s": 0.55,
+              "label": "ring",
+              "anim": "shake"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ട്രിണിണിണിം!",
+              "x": 0.6,
+              "y": 0.47,
+              "at": 1.2,
+              "col": "red",
+              "sound": "ring",
+              "size": 96
+            }
+          ],
+          "fx": [],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "ഒരു മാസം കഴിഞ്ഞു. അപ്പു എല്ലാ ദിവസവും ആറു മണിക്ക് റെഡി. സ്കൂളിൽ ആദ്യം എത്തുന്നത് അപ്പു!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "hips",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "alarm_clock",
+              "x": 0.82,
+              "y": 0.62,
+              "s": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "നമ്പർ 1!",
+              "x": 0.45,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "green",
+              "sound": "ding",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "പക്ഷേ ഒരു പ്രശ്നം. ആ അലാറം കേട്ട് ഇപ്പോൾ ഉണരുന്നത് അയൽപക്കത്തെ കോഴികളും നായ്ക്കളും അച്ഛനും!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "shock",
+              "face": "angry",
+              "anim": "squash"
+            }
+          ],
+          "props": [
+            {
+              "kind": "alarm_clock",
+              "x": 0.82,
+              "y": 0.62,
+              "s": 0.45,
+              "label": "ring"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.4,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "സ്നൂസ് ചാമ്പ്യൻ ⏰",
+    "yt_full_title": "സ്നൂസ് ചാമ്പ്യൻ ⏰ The Snooze Champion | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "പത്ത് അലാറം, പത്ത് സ്നൂസ്… അപ്പുവിനെ ഉണർത്താൻ അമ്മ കണ്ടെത്തിയ വഴി! ⏰😂",
+    "question_ml": "നിങ്ങൾ ഒരു ദിവസം എത്ര തവണ സ്നൂസ് അടിക്കും? സത്യം പറ ⏰👇",
+    "hashtags": [
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#90skids",
+      "#nostalgia",
+      "#kerala",
+      "#middleclass",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "90skids",
+      "nostalgia",
+      "kerala",
+      "middleclass",
+      "nattilekadhakal"
+    ],
+    "caption_full": "സ്നൂസ് ചാമ്പ്യൻ ⏰ The Snooze Champion\n\nപത്ത് അലാറം, പത്ത് സ്നൂസ്… അപ്പുവിനെ ഉണർത്താൻ അമ്മ കണ്ടെത്തിയ വഴി! ⏰😂\n\n👉 നിങ്ങൾ ഒരു ദിവസം എത്ര തവണ സ്നൂസ് അടിക്കും? സത്യം പറ ⏰👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
+    "yt_description": "പത്ത് അലാറം, പത്ത് സ്നൂസ്… അപ്പുവിനെ ഉണർത്താൻ അമ്മ കണ്ടെത്തിയ വഴി! ⏰😂\n\n👉 നിങ്ങൾ ഒരു ദിവസം എത്ര തവണ സ്നൂസ് അടിക്കും? സത്യം പറ ⏰👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-18T08:00 shop-the-story cartoon written (v2, 10 beats)"
+  ]
+}

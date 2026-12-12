@@ -1,0 +1,533 @@
+{
+  "job_id": "20261218-1300",
+  "stage": "script_ok",
+  "publish_at": "2026-12-18T13:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "version": 2,
+    "kind": "shop",
+    "title_en": "The Midnight Noodles Mission",
+    "title_ml": "അർദ്ധരാത്രി നൂഡിൽസ് മിഷൻ",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      },
+      "chechi": {
+        "type": "girl",
+        "shirt": "#9b59b6"
+      }
+    },
+    "products": [
+      [
+        "Electric kettle",
+        "electric kettle 1.5 litre"
+      ],
+      [
+        "Multi-cook electric kettle",
+        "electric cooking kettle multi"
+      ],
+      [
+        "Noodle bowl with lid",
+        "noodle bowl with lid"
+      ]
+    ]
+  },
+  "script": {
+    "hook_text": "രാത്രി 12 മണി! അടുക്കളയിൽ ഒരു നിഴൽ!",
+    "scenes": [
+      {
+        "id": "S1",
+        "line_ml": "രാത്രി പന്ത്രണ്ട് മണി. അടുക്കളയിൽ ഒരു നിഴൽ. അപ്പു. കയ്യിൽ ഒരു പാക്കറ്റ് നൂഡിൽസ്!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "sneak",
+              "face": "sly",
+              "anim": "tiptoe"
+            }
+          ],
+          "props": [
+            {
+              "kind": "noodles",
+              "hold": "appu",
+              "s": 0.45,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "12:00",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 1.4,
+              "col": "white",
+              "sound": "tick",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "എല്ലാം തുടങ്ങിയത് പരീക്ഷാക്കാലത്ത്. രാത്രി പഠിക്കുമ്പോൾ വിശപ്പ് ഒരു വില്ലൻ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "sad"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "appu",
+              "s": 0.5,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "വിശപ്പ്!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0.0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "ഗ്യാസ് ലൈറ്റർ. ടിക്. ടിക്. ടിക്. രാത്രിയിൽ ആ ശബ്ദം ഇടി പോലെ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "shock",
+              "anim": "tremble"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ടിക്! ടിക്!",
+              "x": 0.6,
+              "y": 0.47,
+              "at": 1.4,
+              "col": "white",
+              "sound": "tick",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "ലൈറ്റ് ഓൺ! അമ്മ വാതിൽക്കൽ. \"രാത്രി പന്ത്രണ്ടിന് അടുക്കളയിൽ എന്ത് പരീക്ഷണം?\"",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.75,
+              "pose": "hips",
+              "face": "angry",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "noodles",
+              "hold": "appu",
+              "s": 0.4,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "പിടിച്ചു!",
+              "x": 0.3,
+              "y": 0.47,
+              "at": 1.0,
+              "col": "red",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "cam": "shake",
+          "sounds": [],
+          "speaker": "amma"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "പിറ്റേന്ന് മുതൽ ചേച്ചി ഗ്യാസിന്റെ കാവൽക്കാരി. അപ്പുവിന്റെ മിഷൻ പരാജയം!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "chechi",
+              "x": 0.5,
+              "pose": "hips",
+              "face": "sly"
+            },
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "stand",
+              "face": "sad"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഗ്യാസ് സെക്യൂരിറ്റി",
+              "x": 0.5,
+              "y": 0.52,
+              "at": 1.0,
+              "style": "label"
+            },
+            {
+              "text": "ഫെയിൽ!",
+              "x": 0.2,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "red",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "അപ്പോഴാണ് അപ്പു ഒരു ഇലക്ട്രിക് കെറ്റിൽ കണ്ടത്. ശബ്ദമില്ല, തീയില്ല, ഗ്യാസ് വേണ്ട!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "point",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "kettle",
+              "x": 0.65,
+              "y": 0.42,
+              "s": 0.65,
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഇലക്ട്രിക് കെറ്റിൽ!",
+              "x": 0.65,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 96
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "രാത്രി പന്ത്രണ്ട്. സ്വിച്ച് ഓൺ. അഞ്ചു മിനിറ്റിൽ വെള്ളം തിളച്ചു. നൂഡിൽസ് റെഡി. ആരും അറിഞ്ഞില്ല!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.35,
+              "pose": "hold",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "kettle",
+              "x": 0.72,
+              "y": 0.62,
+              "s": 0.5,
+              "label": "on"
+            },
+            {
+              "kind": "noodles",
+              "hold": "appu",
+              "s": 0.4,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "5 മിനിറ്റ്!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "green",
+              "sound": "ding",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "മൂന്നാമത്തെ രാത്രി. അപ്പു നൂഡിൽസ് ഉണ്ടാക്കുമ്പോൾ, വാതിൽ മെല്ലെ തുറന്നു.",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.35,
+              "pose": "hold",
+              "face": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "kettle",
+              "x": 0.72,
+              "y": 0.62,
+              "s": 0.5,
+              "label": "on"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ക്രീ…",
+              "x": 0.8,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "white",
+              "sound": "scratch",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "ചേച്ചി! കയ്യിൽ ഒരു ബൗൾ. \"എനിക്കും ഒന്ന്. അല്ലെങ്കിൽ ഞാൻ അമ്മയോട് പറയും!\"",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "night",
+          "chars": [
+            {
+              "who": "chechi",
+              "x": 0.72,
+              "pose": "hold",
+              "face": "sly",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "plate",
+              "hold": "chechi",
+              "s": 0.4,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "ബ്ലാക്ക്മെയിൽ!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "chechi"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "ഇപ്പോൾ എല്ലാ രാത്രിയും നൂഡിൽസ് പാർട്ടി. ഇന്നലെ വന്ന മൂന്നാമത്തെ അതിഥി, അമ്മ!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "hold",
+              "face": "happy"
+            },
+            {
+              "who": "chechi",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "happy"
+            },
+            {
+              "who": "amma",
+              "x": 0.8,
+              "pose": "hold",
+              "face": "sly",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "kettle",
+              "x": 0.5,
+              "y": 0.38,
+              "s": 0.4,
+              "label": "on"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.0,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "അർദ്ധരാത്രി നൂഡിൽസ് മിഷൻ 🍜",
+    "yt_full_title": "അർദ്ധരാത്രി നൂഡിൽസ് മിഷൻ 🍜 The Midnight Noodles Mission | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "രാത്രി പന്ത്രണ്ട് മണിക്ക് അപ്പുവിന്റെ രഹസ്യ നൂഡിൽസ് മിഷൻ… ഗ്യാസ് ലൈറ്ററിന്റെ ടിക് ശബ്ദം എല്ലാം തുലച്ചു! 🍜😂",
+    "question_ml": "രാത്രി വിശക്കുമ്പോൾ നിങ്ങൾ എന്താ ഉണ്ടാക്കാറ്? 🍜👇",
+    "hashtags": [
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#90skids",
+      "#nostalgia",
+      "#kerala",
+      "#middleclass",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "90skids",
+      "nostalgia",
+      "kerala",
+      "middleclass",
+      "nattilekadhakal"
+    ],
+    "caption_full": "അർദ്ധരാത്രി നൂഡിൽസ് മിഷൻ 🍜 The Midnight Noodles Mission\n\nരാത്രി പന്ത്രണ്ട് മണിക്ക് അപ്പുവിന്റെ രഹസ്യ നൂഡിൽസ് മിഷൻ… ഗ്യാസ് ലൈറ്ററിന്റെ ടിക് ശബ്ദം എല്ലാം തുലച്ചു! 🍜😂\n\n👉 രാത്രി വിശക്കുമ്പോൾ നിങ്ങൾ എന്താ ഉണ്ടാക്കാറ്? 🍜👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
+    "yt_description": "രാത്രി പന്ത്രണ്ട് മണിക്ക് അപ്പുവിന്റെ രഹസ്യ നൂഡിൽസ് മിഷൻ… ഗ്യാസ് ലൈറ്ററിന്റെ ടിക് ശബ്ദം എല്ലാം തുലച്ചു! 🍜😂\n\n👉 രാത്രി വിശക്കുമ്പോൾ നിങ്ങൾ എന്താ ഉണ്ടാക്കാറ്? 🍜👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-18T13:00 shop-the-story cartoon written (v2, 10 beats)"
+  ]
+}

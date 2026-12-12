@@ -1,0 +1,551 @@
+{
+  "job_id": "20261213-1300",
+  "stage": "script_ok",
+  "publish_at": "2026-12-13T13:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "version": 2,
+    "kind": "shop",
+    "title_en": "The Appam Pan War",
+    "title_ml": "അപ്പച്ചട്ടി യുദ്ധം",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      },
+      "neighbour": {
+        "type": "woman",
+        "shirt": "#e84393",
+        "lower": "saree"
+      },
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      }
+    },
+    "products": [
+      [
+        "Non-stick appam pan",
+        "non stick appam pan"
+      ],
+      [
+        "Cast iron appachatti",
+        "cast iron appachatti"
+      ],
+      [
+        "Appam batter mix",
+        "appam palappam mix"
+      ]
+    ]
+  },
+  "script": {
+    "hook_text": "അയൽക്കാരിയുടെ അപ്പം കണ്ട് അമ്മ ഞെട്ടി!",
+    "scenes": [
+      {
+        "id": "S1",
+        "line_ml": "അമ്മയുടെ അപ്പച്ചട്ടിയിൽ നിന്ന് അപ്പം ഇളക്കി. കിട്ടിയത് അപ്പമല്ല, അപ്പത്തിന്റെ കഷണങ്ങൾ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.35,
+              "pose": "shock",
+              "face": "shock",
+              "anim": "tremble"
+            },
+            {
+              "who": "appu",
+              "x": 0.75,
+              "pose": "stand",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "appam_pan",
+              "x": 0.55,
+              "y": 0.58,
+              "s": 0.75,
+              "label": "stuck"
+            }
+          ],
+          "pop": [
+            {
+              "text": "പൊട്ടി!",
+              "x": 0.55,
+              "y": 0.47,
+              "at": 2.8,
+              "col": "red",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "എല്ലാ ഞായറാഴ്ചയും ഇതുതന്നെ. അമ്മയുടെ ഇരുപത് വർഷം പഴക്കമുള്ള അപ്പച്ചട്ടി.",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "sad"
+            }
+          ],
+          "props": [
+            {
+              "kind": "appam_pan",
+              "hold": "amma",
+              "s": 0.6,
+              "at": 0.45,
+              "label": "stuck"
+            }
+          ],
+          "pop": [
+            {
+              "text": "1999",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.0,
+              "col": "white",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0.0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "അച്ഛൻ പ്ലേറ്റിൽ നോക്കി പറഞ്ഞു, ഇത് അപ്പമല്ല, അപ്പം പസിൽ!",
+        "cartoon": {
+          "bg": "dining",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "point",
+              "face": "sly",
+              "pose2": "shrug"
+            }
+          ],
+          "props": [
+            {
+              "kind": "plate",
+              "x": 0.5,
+              "y": 0.62,
+              "s": 0.6
+            }
+          ],
+          "pop": [
+            {
+              "text": "പസിൽ!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "yellow",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "achan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "അപ്പോഴാണ് അയൽക്കാരി സുധ ചേച്ചി വന്നത്. കയ്യിൽ ഒരു പ്ലേറ്റ് നിറയെ വട്ടത്തിൽ മിനുസമുള്ള അപ്പം!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "neighbour",
+              "x": 0.7,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left"
+            },
+            {
+              "who": "amma",
+              "x": 0.3,
+              "pose": "stand",
+              "face": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "plate",
+              "hold": "neighbour",
+              "s": 0.55,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "സുധ ചേച്ചി",
+              "x": 0.7,
+              "y": 0.52,
+              "at": 0.8,
+              "style": "label"
+            },
+            {
+              "text": "വട്ടം!",
+              "x": 0.3,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "white",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "\"പുതിയ നോൺസ്റ്റിക്ക് അപ്പച്ചട്ടിയാ, ഒരു തുള്ളി എണ്ണ പോലും വേണ്ട!\" ചേച്ചി ചിരിച്ചു.",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "neighbour",
+              "x": 0.65,
+              "pose": "hips",
+              "face": "sly",
+              "look": "left"
+            },
+            {
+              "who": "amma",
+              "x": 0.3,
+              "pose": "stand",
+              "face": "angry"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഹ്മ്മ്!",
+              "x": 0.3,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "red",
+              "sound": "scratch",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "neighbour"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "അമ്മ അന്ന് രാത്രി ഉറങ്ങിയില്ല. പഴയ ചട്ടി ഉരച്ചു, എണ്ണ തേച്ചു, പ്രാർത്ഥിച്ചു… അപ്പം വീണ്ടും പൊട്ടി!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "night",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "angry",
+              "anim": "shake"
+            }
+          ],
+          "props": [
+            {
+              "kind": "appam_pan",
+              "x": 0.7,
+              "y": 0.6,
+              "s": 0.6,
+              "label": "stuck"
+            }
+          ],
+          "pop": [
+            {
+              "text": "വീണ്ടും!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 4.0,
+              "col": "red",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sweat:amma"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "പിറ്റേന്ന് അപ്പു ഒരു പെട്ടി കൊണ്ടുവന്നു. തുറന്നപ്പോൾ, തിളങ്ങുന്ന ചുവന്ന നോൺസ്റ്റിക്ക് അപ്പച്ചട്ടി!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "happy"
+            },
+            {
+              "who": "amma",
+              "x": 0.72,
+              "pose": "shock",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "appam_pan",
+              "x": 0.5,
+              "y": 0.42,
+              "s": 0.75,
+              "label": "nonstick",
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "നോൺസ്റ്റിക്ക്!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 104
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "ആദ്യത്തെ അപ്പം. ചട്ടി ഒന്ന് ചെരിച്ചു. അപ്പം സ്വയം ഇറങ്ങി വന്നു, ലേസ് പോലെ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.4,
+              "pose": "hold",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "appam_pan",
+              "hold": "amma",
+              "s": 0.65,
+              "at": 0.45,
+              "label": "good"
+            }
+          ],
+          "pop": [
+            {
+              "text": "വൗ!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "green",
+              "sound": "ding",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:amma"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "അമ്മ ഒരു പ്ലേറ്റ് അപ്പവുമായി നേരെ സുധ ചേച്ചിയുടെ വീട്ടിലേക്ക്. എന്റെ അപ്പം നോക്ക്!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.35,
+              "pose": "hold",
+              "face": "sly",
+              "to_x": 0.45
+            },
+            {
+              "who": "neighbour",
+              "x": 0.75,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "plate",
+              "hold": "amma",
+              "s": 0.55,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഡിഷും!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "red",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "ഇപ്പോൾ എല്ലാ ഞായറാഴ്ചയും അപ്പം മത്സരം. ജഡ്ജി അച്ഛൻ. മാർക്ക് കൊടുക്കുന്നത് മുപ്പത് അപ്പം തിന്ന ശേഷം!",
+        "cartoon": {
+          "bg": "dining",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "happy",
+              "anim": "nod"
+            },
+            {
+              "who": "appu",
+              "x": 0.18,
+              "pose": "stand",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "plate",
+              "x": 0.5,
+              "y": 0.62,
+              "s": 0.6
+            }
+          ],
+          "pop": [
+            {
+              "text": "x30",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 4.0,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "അപ്പച്ചട്ടി യുദ്ധം 🥞",
+    "yt_full_title": "അപ്പച്ചട്ടി യുദ്ധം 🥞 The Appam Pan War | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "അമ്മയുടെ പഴയ അപ്പച്ചട്ടി vs അയൽക്കാരിയുടെ പുതിയ നോൺസ്റ്റിക്ക്… ആര് ജയിക്കും? 🥞😂",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിൽ അപ്പം ഒട്ടാറുണ്ടോ, അതോ സൂപ്പർ ആണോ? 🥞👇",
+    "hashtags": [
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#90skids",
+      "#nostalgia",
+      "#kerala",
+      "#middleclass",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "90skids",
+      "nostalgia",
+      "kerala",
+      "middleclass",
+      "nattilekadhakal"
+    ],
+    "caption_full": "അപ്പച്ചട്ടി യുദ്ധം 🥞 The Appam Pan War\n\nഅമ്മയുടെ പഴയ അപ്പച്ചട്ടി vs അയൽക്കാരിയുടെ പുതിയ നോൺസ്റ്റിക്ക്… ആര് ജയിക്കും? 🥞😂\n\n👉 നിങ്ങളുടെ വീട്ടിൽ അപ്പം ഒട്ടാറുണ്ടോ, അതോ സൂപ്പർ ആണോ? 🥞👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
+    "yt_description": "അമ്മയുടെ പഴയ അപ്പച്ചട്ടി vs അയൽക്കാരിയുടെ പുതിയ നോൺസ്റ്റിക്ക്… ആര് ജയിക്കും? 🥞😂\n\n👉 നിങ്ങളുടെ വീട്ടിൽ അപ്പം ഒട്ടാറുണ്ടോ, അതോ സൂപ്പർ ആണോ? 🥞👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-13T13:00 shop-the-story cartoon written (v2, 10 beats)"
+  ]
+}

@@ -1,0 +1,548 @@
+{
+  "job_id": "20261214-1300",
+  "stage": "script_ok",
+  "publish_at": "2026-12-14T13:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "version": 2,
+    "kind": "shop",
+    "title_en": "The Cooker Whistle Count",
+    "title_ml": "കുക്കർ വിസിൽ എണ്ണൽ",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      },
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      }
+    },
+    "products": [
+      [
+        "Stainless steel pressure cooker",
+        "stainless steel pressure cooker"
+      ],
+      [
+        "Kitchen timer",
+        "digital kitchen timer"
+      ],
+      [
+        "Electric rice cooker",
+        "electric rice cooker"
+      ]
+    ]
+  },
+  "script": {
+    "hook_text": "പതിനൊന്നാമത്തെ വിസിൽ!",
+    "scenes": [
+      {
+        "id": "S1",
+        "line_ml": "കുക്കർ കരയുന്നു. ശ്ശ്ശ്ശ്! ഇത് പതിനൊന്നാമത്തെ വിസിൽ! പരിപ്പ് പായസം ആയി!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cooker",
+              "x": 0.68,
+              "y": 0.62,
+              "s": 0.75,
+              "label": "whistle",
+              "anim": "shake"
+            }
+          ],
+          "pop": [
+            {
+              "text": "x11!",
+              "x": 0.68,
+              "y": 0.47,
+              "at": 2.4,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "അര മണിക്കൂർ മുമ്പ്. അമ്മ കുളിക്കാൻ പോകുമ്പോൾ അപ്പുവിനെ ഏൽപ്പിച്ചു, മൂന്ന് വിസിൽ എണ്ണണം!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.62,
+              "pose": "point",
+              "face": "neutral",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "stand",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cooker",
+              "x": 0.85,
+              "y": 0.65,
+              "s": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "3!",
+              "x": 0.62,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0.0"
+          ],
+          "tag": "FLASHBACK",
+          "speaker": "amma"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "ഒന്നാമത്തെ വിസിൽ. അപ്പു ഉറക്കെ എണ്ണി, ഒന്ന്!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.4,
+              "pose": "point",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cooker",
+              "x": 0.72,
+              "y": 0.62,
+              "s": 0.6,
+              "label": "whistle"
+            }
+          ],
+          "pop": [
+            {
+              "text": "1",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 1.4,
+              "col": "white",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "അപ്പോഴാണ് അച്ഛൻ വിളിച്ചത്. അപ്പൂ, വാടാ, കോഹ്ലി ബാറ്റിംഗ്!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.6,
+              "pose": "wave",
+              "face": "happy",
+              "look": "left",
+              "anim": "wave"
+            },
+            {
+              "who": "appu",
+              "x": 0.2,
+              "pose": "stand",
+              "face": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tv",
+              "x": 0.82,
+              "y": 0.62,
+              "s": 0.6
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഫോർ!",
+              "x": 0.82,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "achan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "ഫോർ! സിക്സ്! വിസിൽ രണ്ട്… അല്ല, അത് അമ്പയറുടെ വിസിൽ ആണോ? അപ്പുവിന്റെ എണ്ണം പോയി!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.4,
+              "pose": "think",
+              "face": "shock"
+            },
+            {
+              "who": "achan",
+              "x": 0.7,
+              "pose": "arms_up",
+              "face": "happy",
+              "look": "left",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tv",
+              "x": 0.88,
+              "y": 0.62,
+              "s": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "?!",
+              "x": 0.4,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "red",
+              "sound": "scratch",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "question:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "അമ്മ കുളി കഴിഞ്ഞ് വന്നു. അടുക്കള മുഴുവൻ പരിപ്പ്. സീലിംഗിൽ വരെ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.45,
+              "pose": "shock",
+              "face": "angry",
+              "anim": "squash"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cooker",
+              "x": 0.78,
+              "y": 0.62,
+              "s": 0.6,
+              "label": "whistle"
+            }
+          ],
+          "pop": [
+            {
+              "text": "അപ്പൂ!!",
+              "x": 0.45,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "red",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "അടുത്ത ആഴ്ച അച്ഛൻ ഒരു പരിഹാരം കൊണ്ടുവന്നു. പുതിയ സ്റ്റീൽ കുക്കർ, കൂടെ ഒരു കിച്ചൺ ടൈമർ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.35,
+              "pose": "hold",
+              "face": "happy"
+            },
+            {
+              "who": "amma",
+              "x": 0.75,
+              "pose": "think",
+              "face": "neutral",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cooker",
+              "x": 0.55,
+              "y": 0.42,
+              "s": 0.65,
+              "anim": "float"
+            },
+            {
+              "kind": "alarm_clock",
+              "x": 0.82,
+              "y": 0.42,
+              "s": 0.4
+            }
+          ],
+          "pop": [
+            {
+              "text": "ടൈമർ!",
+              "x": 0.55,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "ഇനി എണ്ണേണ്ട. ടൈമർ വെച്ചാൽ മതി. സമയം ആകുമ്പോൾ ബീപ് ബീപ്!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.4,
+              "pose": "hold",
+              "face": "happy",
+              "anim": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "alarm_clock",
+              "hold": "amma",
+              "s": 0.45,
+              "at": 0.45,
+              "label": "ring"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ബീപ്!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 2.2,
+              "col": "green",
+              "sound": "ring",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:amma"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "പക്ഷേ അന്ന് വൈകുന്നേരം വീണ്ടും മാച്ച്. ടൈമർ ബീപ് അടിച്ചു. ആരും കേട്ടില്ല!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.4,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            },
+            {
+              "who": "appu",
+              "x": 0.7,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tv",
+              "x": 0.88,
+              "y": 0.62,
+              "s": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "സിക്സർ!",
+              "x": 0.55,
+              "y": 0.47,
+              "at": 3.2,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "ഇപ്പോൾ മാച്ച് ഉള്ള ദിവസം അടുക്കളയിൽ ഒരു റൂൾ. ടിവി ഓഫ്, അല്ലെങ്കിൽ പരിപ്പ് സീലിംഗിൽ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "point",
+              "face": "angry",
+              "pose2": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "cooker",
+              "x": 0.82,
+              "y": 0.65,
+              "s": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.0,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
+          "speaker": "amma"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "കുക്കർ വിസിൽ എണ്ണൽ 🍚",
+    "yt_full_title": "കുക്കർ വിസിൽ എണ്ണൽ 🍚 The Cooker Whistle Count | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "മൂന്ന് വിസിൽ എണ്ണാൻ അപ്പുവിനെ ഏൽപ്പിച്ചു… ക്രിക്കറ്റ് കണ്ട് എണ്ണം തെറ്റി! 🍚😂",
+    "question_ml": "കുക്കർ വിസിൽ എണ്ണൽ നിങ്ങളുടെ വീട്ടിൽ ആരുടെ ഡ്യൂട്ടിയാ? 🍚👇",
+    "hashtags": [
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#90skids",
+      "#nostalgia",
+      "#kerala",
+      "#middleclass",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "90skids",
+      "nostalgia",
+      "kerala",
+      "middleclass",
+      "nattilekadhakal"
+    ],
+    "caption_full": "കുക്കർ വിസിൽ എണ്ണൽ 🍚 The Cooker Whistle Count\n\nമൂന്ന് വിസിൽ എണ്ണാൻ അപ്പുവിനെ ഏൽപ്പിച്ചു… ക്രിക്കറ്റ് കണ്ട് എണ്ണം തെറ്റി! 🍚😂\n\n👉 കുക്കർ വിസിൽ എണ്ണൽ നിങ്ങളുടെ വീട്ടിൽ ആരുടെ ഡ്യൂട്ടിയാ? 🍚👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
+    "yt_description": "മൂന്ന് വിസിൽ എണ്ണാൻ അപ്പുവിനെ ഏൽപ്പിച്ചു… ക്രിക്കറ്റ് കണ്ട് എണ്ണം തെറ്റി! 🍚😂\n\n👉 കുക്കർ വിസിൽ എണ്ണൽ നിങ്ങളുടെ വീട്ടിൽ ആരുടെ ഡ്യൂട്ടിയാ? 🍚👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-14T13:00 shop-the-story cartoon written (v2, 10 beats)"
+  ]
+}

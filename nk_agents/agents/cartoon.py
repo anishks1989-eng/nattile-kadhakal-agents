@@ -717,6 +717,145 @@ def draw_prop(kind: str, s: float, label: str = "", t: float = 0.0) -> Image.Ima
         d.rounded_rectangle([40 * u, 240 * u, 380 * u, 320 * u], int(20 * u), fill="#138d75")
         d.rectangle([60 * u, 320 * u, 80 * u, 410 * u], fill="#7f8c8d")
         d.rectangle([340 * u, 320 * u, 360 * u, 410 * u], fill="#7f8c8d")
+    elif kind == "emergency_light":   # rechargeable LED light; label "on" glows
+        on = label == "on"
+        if on:
+            d.ellipse([10 * u, 60 * u, 410 * u, 400 * u], fill=(255, 244, 179, 90))
+        d.rounded_rectangle([70 * u, 150 * u, 350 * u, 330 * u], int(26 * u), fill="#ecf0f1", outline="#95a5a6", width=int(5 * u))
+        d.rounded_rectangle([95 * u, 175 * u, 325 * u, 270 * u], int(14 * u), fill="#fff7c2" if on else "#bdc3c7")
+        for i in range(6):
+            for j in range(2):
+                d.ellipse([(112 + i * 35) * u, (190 + j * 40) * u, (132 + i * 35) * u, (210 + j * 40) * u],
+                          fill="#ffffff" if on else "#95a5a6")
+        d.rounded_rectangle([150 * u, 100 * u, 270 * u, 160 * u], int(20 * u), outline="#95a5a6", width=int(12 * u))
+        d.ellipse([290 * u, 290 * u, 315 * u, 315 * u], fill="#2ecc71" if on else "#e74c3c")
+    elif kind == "candle":
+        d.rectangle([185 * u, 200 * u, 235 * u, 380 * u], fill="#fdfdfd", outline="#dfe6e9", width=int(3 * u))
+        fl = 1 + 0.12 * math.sin(t * 20)
+        d.ellipse([195 * u, (200 - 70 * fl) * u, 225 * u, 205 * u], fill="#f9ca24")
+        d.ellipse([202 * u, (200 - 40 * fl) * u, 218 * u, 200 * u], fill="#e67e22")
+    elif kind == "torch":
+        d.rounded_rectangle([100 * u, 180 * u, 300 * u, 250 * u], int(20 * u), fill="#2c3e50")
+        d.polygon([(300 * u, 165 * u), (360 * u, 140 * u), (360 * u, 290 * u), (300 * u, 265 * u)], fill="#7f8c8d")
+        d.ellipse([340 * u, 150 * u, 375 * u, 280 * u], fill="#f9ca24" if label == "on" else "#4a4a4a")
+    elif kind == "appam_pan":   # label "stuck" = broken appam, "good" = lacy appam
+        d.ellipse([40 * u, 170 * u, 380 * u, 330 * u], fill="#2d3436")
+        d.rectangle([0, 235 * u, 50 * u, 260 * u], fill="#2d3436")
+        d.rectangle([370 * u, 235 * u, 420 * u, 260 * u], fill="#2d3436")
+        d.ellipse([70 * u, 185 * u, 350 * u, 310 * u], fill="#3d4448" if label != "nonstick" else "#c0392b")
+        if label in ("good", "nonstick"):
+            d.ellipse([90 * u, 195 * u, 330 * u, 300 * u], fill="#fdf6e3")
+            d.ellipse([160 * u, 220 * u, 260 * u, 275 * u], fill="#f5deb3")
+        elif label == "stuck":
+            for i in range(6):
+                x0 = (100 + i * 38) * u
+                d.polygon([(x0, 230 * u), (x0 + 30 * u, 215 * u), (x0 + 25 * u, 270 * u)], fill="#e1d5b5")
+    elif kind == "chirava":   # traditional coconut scraper stool
+        d.rectangle([60 * u, 280 * u, 330 * u, 320 * u], fill="#8b5a2b")
+        d.rectangle([80 * u, 320 * u, 110 * u, 400 * u], fill="#6b4426")
+        d.rectangle([280 * u, 320 * u, 310 * u, 400 * u], fill="#6b4426")
+        d.polygon([(300 * u, 285 * u), (360 * u, 200 * u), (380 * u, 210 * u), (325 * u, 290 * u)], fill="#95a5a6")
+        for i in range(5):
+            d.line([(355 * u + i * 4 * u, 205 * u + i * 2 * u), (375 * u, 195 * u + i * 6 * u)], fill="#636e72", width=int(3 * u))
+    elif kind == "scraper_machine":   # electric coconut scraper
+        d.rounded_rectangle([90 * u, 220 * u, 330 * u, 380 * u], int(30 * u), fill="#fdfdfd", outline="#b2bec3", width=int(5 * u))
+        d.ellipse([140 * u, 120 * u, 280 * u, 240 * u], fill="#dfe6e9")
+        d.ellipse([175 * u, 150 * u, 245 * u, 210 * u], fill="#95a5a6")
+        d.ellipse([120 * u, 290 * u, 300 * u, 360 * u], fill="#fdfdfd", outline="#dfe6e9", width=int(4 * u))
+        for i in range(9):
+            d.ellipse([(140 + i * 17) * u, 305 * u, (152 + i * 17) * u, 317 * u], fill="#ffffff", outline="#ecf0f1")
+        d.ellipse([280 * u, 240 * u, 305 * u, 265 * u], fill="#e74c3c")
+    elif kind == "onion":
+        d.ellipse([130 * u, 170 * u, 290 * u, 340 * u], fill="#8e44ad")
+        d.polygon([(195 * u, 175 * u), (210 * u, 110 * u), (225 * u, 175 * u)], fill="#27ae60")
+        d.arc([150 * u, 180 * u, 270 * u, 330 * u], 120, 240, fill="#c39bd3", width=int(5 * u))
+    elif kind == "chopper":   # pull-cord vegetable chopper
+        d.rounded_rectangle([110 * u, 190 * u, 310 * u, 370 * u], int(36 * u), fill=(220, 240, 255, 200), outline="#74b9ff", width=int(5 * u))
+        d.rounded_rectangle([100 * u, 150 * u, 320 * u, 200 * u], int(20 * u), fill="#27ae60")
+        d.line([(320 * u, 175 * u), (380 * u, 150 * u)], fill="#2d3436", width=int(5 * u))
+        d.ellipse([370 * u, 135 * u, 405 * u, 165 * u], fill="#27ae60")
+        for i in range(10):
+            x, y = (135 + (i * 37) % 150) * u, (280 + (i * 23) % 70) * u
+            d.rectangle([x, y, x + 18 * u, y + 14 * u], fill="#a569bd" if i % 2 else "#e74c3c")
+    elif kind == "cooker":   # pressure cooker; label "whistle" shows steam
+        d.ellipse([80 * u, 330 * u, 320 * u, 380 * u], fill="#95a5a6")
+        d.rectangle([80 * u, 200 * u, 320 * u, 355 * u], fill="#bdc3c7")
+        d.ellipse([75 * u, 175 * u, 325 * u, 230 * u], fill="#d5dbdb")
+        d.rounded_rectangle([300 * u, 190 * u, 410 * u, 215 * u], int(10 * u), fill="#2d3436")
+        d.rectangle([190 * u, 140 * u, 230 * u, 185 * u], fill="#2d3436")
+        if label == "whistle":
+            for i in range(3):
+                d.ellipse([(170 + i * 25) * u, (40 + i * 30) * u, (250 + i * 25) * u, (100 + i * 30) * u], fill=(255, 255, 255, 170))
+    elif kind == "tiffin":   # 3-tier steel tiffin carrier
+        for i in range(3):
+            y = 170 + i * 65
+            d.rounded_rectangle([130 * u, y * u, 290 * u, (y + 60) * u], int(12 * u), fill="#c9d1d6" if i % 2 == 0 else "#b2bec3")
+        d.rectangle([115 * u, 160 * u, 135 * u, 360 * u], fill="#95a5a6")
+        d.rectangle([285 * u, 160 * u, 305 * u, 360 * u], fill="#95a5a6")
+        d.arc([150 * u, 90 * u, 270 * u, 200 * u], 180, 360, fill="#636e72", width=int(10 * u))
+    elif kind == "lunchbox":   # insulated lunch box; label "hot" shows steam
+        d.rounded_rectangle([90 * u, 200 * u, 330 * u, 360 * u], int(30 * u), fill="#0984e3")
+        d.rounded_rectangle([90 * u, 180 * u, 330 * u, 230 * u], int(20 * u), fill="#74b9ff")
+        d.rectangle([180 * u, 205 * u, 240 * u, 255 * u], fill="#dfe6e9")
+        if label == "hot":
+            for i in range(3):
+                x = (150 + i * 55) * u
+                d.arc([x, 80 * u, x + 40 * u, 170 * u], 90, 270, fill=(255, 255, 255, 200), width=int(8 * u))
+    elif kind == "idiyappam":   # idiyappam press
+        d.rounded_rectangle([160 * u, 150 * u, 260 * u, 330 * u], int(14 * u), fill="#c9d1d6")
+        d.rectangle([140 * u, 140 * u, 280 * u, 160 * u], fill="#95a5a6")
+        d.rectangle([200 * u, 40 * u, 220 * u, 145 * u], fill="#636e72")
+        d.rounded_rectangle([130 * u, 30 * u, 290 * u, 55 * u], int(10 * u), fill="#e67e22" if label == "easy" else "#636e72")
+        for i in range(6):
+            d.line([((172 + i * 15) * u, 330 * u), ((168 + i * 15) * u, 400 * u)], fill="#fdfdfd", width=int(4 * u))
+    elif kind == "powerbank":
+        d.rounded_rectangle([140 * u, 110 * u, 280 * u, 360 * u], int(22 * u), fill="#2d3436")
+        for i in range(4):
+            d.ellipse([(165 + i * 25) * u, 320 * u, (180 + i * 25) * u, 335 * u], fill="#00b894")
+        d.rectangle([195 * u, 95 * u, 225 * u, 112 * u], fill="#636e72")
+    elif kind == "specs":
+        for x0 in (90, 230):
+            d.ellipse([x0 * u, 180 * u, (x0 + 100) * u, 260 * u], outline="#2d3436", width=int(10 * u), fill=(200, 230, 255, 120))
+        d.arc([185 * u, 195 * u, 235 * u, 235 * u], 200, 340, fill="#2d3436", width=int(8 * u))
+        if label == "chain":
+            d.arc([60 * u, 150 * u, 360 * u, 420 * u], 20, 160, fill="#f1c40f", width=int(5 * u))
+    elif kind == "alarm_clock":
+        sh = math.sin(t * 40) * 8 * u if label == "ring" else 0
+        d.ellipse([(100 * u + sh), 140 * u, (320 * u + sh), 360 * u], fill="#e74c3c")
+        d.ellipse([(125 * u + sh), 165 * u, (295 * u + sh), 335 * u], fill="#fdfdfd")
+        d.ellipse([(95 * u + sh), 100 * u, (165 * u + sh), 160 * u], fill="#f1c40f")
+        d.ellipse([(255 * u + sh), 100 * u, (325 * u + sh), 160 * u], fill="#f1c40f")
+        d.line([(210 * u + sh, 250 * u), (210 * u + sh, 190 * u)], fill="#2d3436", width=int(7 * u))
+        d.line([(210 * u + sh, 250 * u), (255 * u + sh, 250 * u)], fill="#2d3436", width=int(7 * u))
+        d.line([(140 * u, 360 * u), (120 * u, 395 * u)], fill="#2d3436", width=int(8 * u))
+        d.line([(280 * u, 360 * u), (300 * u, 395 * u)], fill="#2d3436", width=int(8 * u))
+    elif kind == "kettle":
+        d.rounded_rectangle([110 * u, 340 * u, 310 * u, 380 * u], int(10 * u), fill="#2d3436")
+        d.polygon([(130 * u, 340 * u), (290 * u, 340 * u), (270 * u, 150 * u), (150 * u, 150 * u)], fill="#fdfdfd", outline="#b2bec3")
+        d.ellipse([150 * u, 130 * u, 270 * u, 170 * u], fill="#dfe6e9")
+        d.polygon([(140 * u, 170 * u), (90 * u, 140 * u), (100 * u, 190 * u)], fill="#fdfdfd", outline="#b2bec3")
+        d.arc([250 * u, 170 * u, 340 * u, 320 * u], 270, 90, fill="#2d3436", width=int(16 * u))
+        d.ellipse([200 * u, 300 * u, 220 * u, 320 * u], fill="#0984e3" if label == "on" else "#b2bec3")
+    elif kind == "noodles":
+        d.rounded_rectangle([110 * u, 150 * u, 310 * u, 350 * u], int(10 * u), fill="#f1c40f")
+        d.rectangle([110 * u, 230 * u, 310 * u, 280 * u], fill="#e74c3c")
+        for i in range(4):
+            d.arc([(130 + i * 40) * u, 170 * u, (170 + i * 40) * u, 220 * u], 0, 180, fill="#d35400", width=int(5 * u))
+    elif kind == "bottle_leak":   # school water bottle; label "leak" drips
+        d.rounded_rectangle([150 * u, 130 * u, 270 * u, 380 * u], int(30 * u), fill="#00cec9")
+        d.rounded_rectangle([165 * u, 90 * u, 255 * u, 135 * u], int(10 * u), fill="#e17055")
+        d.rectangle([150 * u, 220 * u, 270 * u, 260 * u], fill="#81ecec")
+        if label == "leak":
+            for i in range(3):
+                y = (300 + ((t * 300 + i * 60) % 120)) * u
+                d.ellipse([(180 + i * 25) * u, y, (196 + i * 25) * u, y + 24 * u], fill="#74b9ff")
+    elif kind == "diary":
+        d.rounded_rectangle([110 * u, 90 * u, 310 * u, 380 * u], int(12 * u), fill="#6c2a1a")
+        d.rectangle([110 * u, 90 * u, 135 * u, 380 * u], fill="#4a1c11")
+        f = font(int(56 * u))
+        tl = label or "2027"
+        d.text((222 * u - f.getlength(tl) / 2, 200 * u), tl, font=f, fill="#f1c40f")
+        return im.resize((sz // S, sz // S), Image.LANCZOS)
     elif kind == "board":   # card with a title bar and text lines: label "TITLE|line 1|line 2"
         parts = (label or "").split("|")
         d.rounded_rectangle([20 * u, 30 * u, 400 * u, 400 * u], int(16 * u), fill="#fdfdfd", outline="#b2bec3",
@@ -733,7 +872,7 @@ def draw_prop(kind: str, s: float, label: str = "", t: float = 0.0) -> Image.Ima
         return im.resize((sz // S, sz // S), Image.LANCZOS)
     else:  # unknown -> small parcel
         d.rounded_rectangle([120 * u, 180 * u, 300 * u, 340 * u], int(14 * u), fill="#d4a373")
-    if label and not label.startswith("#") and label not in ("on", "off", "tennis") and kind not in ("sign", "tv", "ac", "remote", "bag", "carry_bag"):
+    if label and not label.startswith("#") and label not in ("on", "off", "tennis", "good", "stuck", "nonstick", "whistle", "hot", "easy", "chain", "ring", "leak") and kind not in ("sign", "tv", "ac", "remote", "bag", "carry_bag"):
         f = font(int(44 * u))
         tw_ = f.getlength(label)
         d.text((c - tw_ / 2, 360 * u), label, font=f, fill="white", stroke_width=int(5 * u), stroke_fill="#222")

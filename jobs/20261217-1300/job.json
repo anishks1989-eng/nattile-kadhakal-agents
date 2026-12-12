@@ -1,0 +1,558 @@
+{
+  "job_id": "20261217-1300",
+  "stage": "script_ok",
+  "publish_at": "2026-12-17T13:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "version": 2,
+    "kind": "shop",
+    "title_en": "Gulf Mama's Perfume",
+    "title_ml": "ഗൾഫ് മാമന്റെ അത്തർ",
+    "cast": {
+      "mama": {
+        "type": "man",
+        "shirt": "#ecf0f1",
+        "lower": "mundu"
+      },
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      },
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      }
+    },
+    "products": [
+      [
+        "Perfume gift set",
+        "perfume gift set men"
+      ],
+      [
+        "Attar oil set",
+        "attar perfume oil set"
+      ],
+      [
+        "Travel perfume atomiser",
+        "refillable perfume atomizer"
+      ]
+    ]
+  },
+  "script": {
+    "hook_text": "വീട് മുഴുവൻ അത്തറിന്റെ മണം!",
+    "scenes": [
+      {
+        "id": "S1",
+        "line_ml": "മാമൻ കുപ്പി കുലുക്കി. സ്പ്രേ ചെയ്തു. പുറത്ത് വന്നത് കാറ്റ് മാത്രം! അത്തർ മുഴുവൻ തീർന്നു!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "mama",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "shock",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "perfume",
+              "hold": "mama",
+              "s": 0.55,
+              "at": 0.45,
+              "anim": "shake"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഫ്ഫ്ഫ്…",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "white",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "ഒരാഴ്ച മുമ്പ് മാമൻ ഗൾഫിൽ നിന്ന് വന്നു. പെട്ടിയിൽ ഒരു വിലകൂടിയ അത്തർ കുപ്പി.",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "mama",
+              "x": 0.55,
+              "pose": "hold",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "perfume",
+              "hold": "mama",
+              "s": 0.5,
+              "at": 0.45
+            },
+            {
+              "kind": "suitcase",
+              "x": 0.85,
+              "y": 0.72,
+              "s": 0.6,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "ദുബായ്!",
+              "x": 0.25,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0.0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "മാമൻ പറഞ്ഞു, ഇത് കല്യാണത്തിന് മാത്രം. ആരും തൊടരുത്!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "mama",
+              "x": 0.5,
+              "pose": "point",
+              "face": "angry",
+              "pose2": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "perfume",
+              "x": 0.8,
+              "y": 0.55,
+              "s": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "തൊടരുത്!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 2.0,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "mama"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "രാവിലെ അച്ഛൻ ഓഫീസിൽ പോകുന്നതിന് മുമ്പ്, ഒരു സ്പ്രേ. ആരും കണ്ടില്ല.",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "sneak",
+              "face": "sly",
+              "anim": "tiptoe"
+            }
+          ],
+          "props": [
+            {
+              "kind": "perfume",
+              "hold": "achan",
+              "s": 0.45,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "ശ്ശ്!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.4,
+              "col": "white",
+              "sound": "zip",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "ഉച്ചയ്ക്ക് അമ്മ, കുടുംബശ്രീ മീറ്റിംഗിന് മുമ്പ്, രണ്ട് സ്പ്രേ.",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "sneak",
+              "face": "sly",
+              "anim": "tiptoe"
+            }
+          ],
+          "props": [
+            {
+              "kind": "perfume",
+              "hold": "amma",
+              "s": 0.45,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "x2",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.4,
+              "col": "white",
+              "sound": "zip",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "വൈകുന്നേരം അപ്പു, ട്യൂഷന് പോകുന്നതിന് മുമ്പ്, അഞ്ച് സ്പ്രേ! അതും ക്ലാസിലെ ഒരു കുട്ടിയെ ഇംപ്രസ് ചെയ്യാൻ!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.5,
+              "pose": "hips",
+              "face": "sly",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "perfume",
+              "hold": "appu",
+              "s": 0.45,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "x5!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.4,
+              "col": "red",
+              "sound": "zip",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "hearts:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "കല്യാണ ദിവസം. മാമൻ കുപ്പി എടുത്തു. ശൂന്യം! മാമന്റെ മുഖം മാത്രം കല്യാണ വീട്ടിൽ ചുവന്നു.",
+        "cartoon": {
+          "bg": "hall",
+          "time": "day",
+          "chars": [
+            {
+              "who": "mama",
+              "x": 0.5,
+              "pose": "shock",
+              "face": "angry",
+              "anim": "squash"
+            }
+          ],
+          "props": [
+            {
+              "kind": "perfume",
+              "hold": "mama",
+              "s": 0.5,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "ശൂന്യം!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "red",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "അടുത്ത തവണ മാമൻ ബുദ്ധിപൂർവ്വം കൊണ്ടുവന്നു. ഒരു പെർഫ്യൂം ഗിഫ്റ്റ് സെറ്റ്. എല്ലാവർക്കും ഓരോ കുപ്പി!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "mama",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "perfume",
+              "x": 0.25,
+              "y": 0.5,
+              "s": 0.45,
+              "anim": "float"
+            },
+            {
+              "kind": "perfume",
+              "x": 0.5,
+              "y": 0.42,
+              "s": 0.5,
+              "anim": "float"
+            },
+            {
+              "kind": "perfume",
+              "x": 0.75,
+              "y": 0.5,
+              "s": 0.45,
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഗിഫ്റ്റ് സെറ്റ്!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 100
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "അച്ഛന് ഒന്ന്, അമ്മയ്ക്ക് ഒന്ന്, അപ്പുവിന് ഒന്ന്. എല്ലാവരും ഹാപ്പി. മാമന്റെ കുപ്പി സുരക്ഷിതം!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.2,
+              "pose": "hold",
+              "face": "happy"
+            },
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "happy"
+            },
+            {
+              "who": "appu",
+              "x": 0.8,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "perfume",
+              "hold": "achan",
+              "s": 0.35,
+              "at": 0.45
+            },
+            {
+              "kind": "perfume",
+              "hold": "amma",
+              "s": 0.35,
+              "at": 0.45
+            },
+            {
+              "kind": "perfume",
+              "hold": "appu",
+              "s": 0.35,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹാപ്പി!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "green",
+              "sound": "ding",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:amma"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "പക്ഷേ ഒരു ആഴ്ച കഴിഞ്ഞ് മാമൻ കണ്ടു. അപ്പുവിന്റെ കുപ്പി തീർന്നു. ഇപ്പോൾ അവൻ ഉപയോഗിക്കുന്നത്, മാമന്റെ കുപ്പി!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "mama",
+              "x": 0.65,
+              "pose": "point",
+              "face": "angry",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "sneak",
+              "face": "sly"
+            }
+          ],
+          "props": [
+            {
+              "kind": "perfume",
+              "hold": "appu",
+              "s": 0.45,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.6,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "ഗൾഫ് മാമന്റെ അത്തർ 🌸",
+    "yt_full_title": "ഗൾഫ് മാമന്റെ അത്തർ 🌸 Gulf Mama's Perfume | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "മാമൻ കൊണ്ടുവന്ന അത്തർ കുപ്പി… വീട്ടുകാർ മുഴുവൻ അടിച്ചു, മാമന് ബാക്കി കിട്ടിയത്? 🌸😂",
+    "question_ml": "ഗൾഫിൽ നിന്ന് വരുന്നവർ നിങ്ങൾക്ക് കൊണ്ടുവരുന്ന ഫേവറിറ്റ് സാധനം എന്താ? 🌸👇",
+    "hashtags": [
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#90skids",
+      "#nostalgia",
+      "#kerala",
+      "#middleclass",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "90skids",
+      "nostalgia",
+      "kerala",
+      "middleclass",
+      "nattilekadhakal"
+    ],
+    "caption_full": "ഗൾഫ് മാമന്റെ അത്തർ 🌸 Gulf Mama's Perfume\n\nമാമൻ കൊണ്ടുവന്ന അത്തർ കുപ്പി… വീട്ടുകാർ മുഴുവൻ അടിച്ചു, മാമന് ബാക്കി കിട്ടിയത്? 🌸😂\n\n👉 ഗൾഫിൽ നിന്ന് വരുന്നവർ നിങ്ങൾക്ക് കൊണ്ടുവരുന്ന ഫേവറിറ്റ് സാധനം എന്താ? 🌸👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
+    "yt_description": "മാമൻ കൊണ്ടുവന്ന അത്തർ കുപ്പി… വീട്ടുകാർ മുഴുവൻ അടിച്ചു, മാമന് ബാക്കി കിട്ടിയത്? 🌸😂\n\n👉 ഗൾഫിൽ നിന്ന് വരുന്നവർ നിങ്ങൾക്ക് കൊണ്ടുവരുന്ന ഫേവറിറ്റ് സാധനം എന്താ? 🌸👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-17T13:00 shop-the-story cartoon written (v2, 10 beats)"
+  ]
+}

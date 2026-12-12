@@ -1,0 +1,530 @@
+{
+  "job_id": "20261214-0800",
+  "stage": "script_ok",
+  "publish_at": "2026-12-14T08:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "version": 2,
+    "kind": "shop",
+    "title_en": "The Onion Tears Drama",
+    "title_ml": "ഉള്ളി കരച്ചിൽ",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      },
+      "neighbour": {
+        "type": "woman",
+        "shirt": "#e84393",
+        "lower": "saree"
+      },
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      }
+    },
+    "products": [
+      [
+        "Vegetable chopper",
+        "pull vegetable chopper"
+      ],
+      [
+        "Onion chopper with container",
+        "onion chopper"
+      ],
+      [
+        "Kitchen knife set",
+        "kitchen knife set"
+      ]
+    ]
+  },
+  "script": {
+    "hook_text": "അമ്മ കരയുന്നു! വീട്ടിൽ എന്ത് പറ്റി?",
+    "scenes": [
+      {
+        "id": "S1",
+        "line_ml": "അടുക്കളയിൽ അമ്മ പൊട്ടിക്കരയുന്നു. കണ്ണിൽ നിന്ന് വെള്ളം ഒഴുകുന്നു!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "sad",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "onion",
+              "x": 0.75,
+              "y": 0.62,
+              "s": 0.6
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹൂഹൂ!",
+              "x": 0.45,
+              "y": 0.47,
+              "at": 2.4,
+              "col": "blue",
+              "sound": "splash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "അന്ന് വീട്ടിൽ ബിരിയാണി. ഉള്ളി രണ്ടു കിലോ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "neutral"
+            }
+          ],
+          "props": [
+            {
+              "kind": "onion",
+              "x": 0.75,
+              "y": 0.62,
+              "s": 0.6
+            },
+            {
+              "kind": "onion",
+              "x": 0.85,
+              "y": 0.65,
+              "s": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "2 കിലോ!",
+              "x": 0.25,
+              "y": 0.47,
+              "at": 1.6,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0.0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "പത്താമത്തെ ഉള്ളി ആയപ്പോഴേക്കും അമ്മയുടെ കണ്ണ് ചുവന്നു, മൂക്ക് ചുവന്നു, ശബ്ദം ഇടറി!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "sad",
+              "anim": "shake"
+            }
+          ],
+          "props": [
+            {
+              "kind": "onion",
+              "hold": "amma",
+              "s": 0.45,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹൂഹൂഹൂ!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "blue",
+              "sound": "splash",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sweat:amma"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "ആ കരച്ചിൽ കേട്ട് അയൽക്കാരി ഓടി വന്നു. \"എന്ത് പറ്റി? അച്ഛനുമായി വഴക്കാണോ?\"",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "neighbour",
+              "x": 0.65,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left",
+              "to_x": 0.55
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "വഴക്ക്?!",
+              "x": 0.55,
+              "y": 0.47,
+              "at": 2.8,
+              "col": "red",
+              "sound": "scratch",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "shake",
+          "sounds": [],
+          "speaker": "neighbour"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "അരമണിക്കൂറിനുള്ളിൽ വാർത്ത നാട് മുഴുവൻ. അച്ഛന് മൂന്ന് ഫോൺ കോൾ, ഒരു ഉപദേശ സമിതി!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "shock",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "phone",
+              "hold": "achan",
+              "s": 0.5,
+              "at": 0.4,
+              "anim": "shake"
+            }
+          ],
+          "pop": [
+            {
+              "text": "റിംഗ് റിംഗ്!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 2.0,
+              "col": "white",
+              "sound": "ring",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "question:achan"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "അച്ഛൻ അടുക്കളയിൽ ഓടിയെത്തി. അമ്മ കരഞ്ഞുകൊണ്ട് ഉള്ളി കാണിച്ചു!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.7,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left"
+            },
+            {
+              "who": "amma",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "sad"
+            }
+          ],
+          "props": [
+            {
+              "kind": "onion",
+              "hold": "amma",
+              "s": 0.5,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഉള്ളി!",
+              "x": 0.3,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "yellow",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "അടുത്ത ആഴ്ച അപ്പു അമ്മയ്ക്ക് ഒരു സമ്മാനം കൊടുത്തു. പുൾ വെജിറ്റബിൾ ചോപ്പർ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "happy"
+            },
+            {
+              "who": "amma",
+              "x": 0.72,
+              "pose": "stand",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "chopper",
+              "x": 0.5,
+              "y": 0.42,
+              "s": 0.75,
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ചോപ്പർ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "ഉള്ളി അകത്തിട്ടു. ചരട് അഞ്ചു വട്ടം വലിച്ചു. സർ സർ സർ! ഉള്ളി കുഞ്ഞു കുഞ്ഞു കഷണം!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.4,
+              "pose": "hold",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "chopper",
+              "hold": "amma",
+              "s": 0.6,
+              "at": 0.45,
+              "anim": "shake"
+            }
+          ],
+          "pop": [
+            {
+              "text": "സർ സർ!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "green",
+              "sound": "zip",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:amma"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "രണ്ടു കിലോ ഉള്ളി, പത്തു മിനിറ്റ്. ഒരു തുള്ളി കണ്ണീർ പോലും ഇല്ല!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.45,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "chopper",
+              "x": 0.78,
+              "y": 0.65,
+              "s": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "0 കണ്ണീർ!",
+              "x": 0.45,
+              "y": 0.47,
+              "at": 2.8,
+              "col": "yellow",
+              "sound": "ding",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "ഇപ്പോൾ അയൽക്കാരി വീണ്ടും വന്നു. ഇത്തവണ കരഞ്ഞുകൊണ്ട്, കയ്യിൽ ഉള്ളിയുമായി. ആ ചോപ്പർ ഒന്ന് തരുമോ?",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "neighbour",
+              "x": 0.65,
+              "pose": "hold",
+              "face": "sad",
+              "look": "left"
+            },
+            {
+              "who": "amma",
+              "x": 0.3,
+              "pose": "hips",
+              "face": "sly"
+            }
+          ],
+          "props": [
+            {
+              "kind": "onion",
+              "hold": "neighbour",
+              "s": 0.45,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.3,
+              "y": 0.47,
+              "at": 4.4,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
+          "speaker": "neighbour"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "ഉള്ളി കരച്ചിൽ 🧅",
+    "yt_full_title": "ഉള്ളി കരച്ചിൽ 🧅 The Onion Tears Drama | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "അമ്മ കരയുന്നത് കണ്ട് അയൽക്കാർ ഓടി വന്നു… കാരണം അറിഞ്ഞപ്പോൾ? 🧅😂",
+    "question_ml": "ഉള്ളി അരിയുമ്പോൾ നിങ്ങളും കരയാറുണ്ടോ? 🧅👇",
+    "hashtags": [
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#90skids",
+      "#nostalgia",
+      "#kerala",
+      "#middleclass",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "90skids",
+      "nostalgia",
+      "kerala",
+      "middleclass",
+      "nattilekadhakal"
+    ],
+    "caption_full": "ഉള്ളി കരച്ചിൽ 🧅 The Onion Tears Drama\n\nഅമ്മ കരയുന്നത് കണ്ട് അയൽക്കാർ ഓടി വന്നു… കാരണം അറിഞ്ഞപ്പോൾ? 🧅😂\n\n👉 ഉള്ളി അരിയുമ്പോൾ നിങ്ങളും കരയാറുണ്ടോ? 🧅👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
+    "yt_description": "അമ്മ കരയുന്നത് കണ്ട് അയൽക്കാർ ഓടി വന്നു… കാരണം അറിഞ്ഞപ്പോൾ? 🧅😂\n\n👉 ഉള്ളി അരിയുമ്പോൾ നിങ്ങളും കരയാറുണ്ടോ? 🧅👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-14T08:00 shop-the-story cartoon written (v2, 10 beats)"
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "job_id": "20261213-0800",
+  "stage": "script_ok",
+  "publish_at": "2026-12-13T08:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "version": 2,
+    "kind": "shop",
+    "title_en": "Power Cut Hero",
+    "title_ml": "പവർ കട്ട് ഹീറോ",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      },
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      },
+      "friend": {
+        "type": "boy",
+        "shirt": "#3498db",
+        "lower": "#7f8c8d"
+      }
+    },
+    "products": [
+      [
+        "Rechargeable emergency light",
+        "rechargeable emergency light led"
+      ],
+      [
+        "Rechargeable LED torch",
+        "rechargeable led torch"
+      ],
+      [
+        "Rechargeable LED bulb",
+        "rechargeable inverter led bulb"
+      ]
+    ]
+  },
+  "script": {
+    "hook_text": "തെരുവിൽ ഇരുട്ട്, ഞങ്ങളുടെ വീട്ടിൽ മാത്രം വെളിച്ചം!",
+    "scenes": [
+      {
+        "id": "S1",
+        "line_ml": "കറന്റ് പോയി. തെരുവ് മുഴുവൻ ഇരുട്ട്. പക്ഷേ ഞങ്ങളുടെ വീട്ടിൽ മാത്രം പകൽ പോലെ വെളിച്ചം!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.4,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "emergency_light",
+              "x": 0.72,
+              "y": 0.5,
+              "s": 0.8,
+              "label": "on",
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ലൈറ്റ്!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 2.4,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "പക്ഷേ ഒരാഴ്ച മുമ്പ് വരെ ഞങ്ങളുടെ പവർ കട്ട് ഇങ്ങനെ ആയിരുന്നില്ല.",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock"
+            },
+            {
+              "who": "amma",
+              "x": 0.55,
+              "pose": "shock",
+              "face": "shock"
+            },
+            {
+              "who": "achan",
+              "x": 0.8,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഠപ്പ്!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 0.6,
+              "col": "white",
+              "sound": "crash",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "lights_off"
+          ],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0.0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "അച്ഛൻ ധൈര്യത്തോടെ ടോർച്ച് എടുത്തു. ഞെക്കി, ഞെക്കി… ബാറ്ററി ചത്തിട്ട് മൂന്ന് മാസം!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "angry",
+              "anim": "shake"
+            }
+          ],
+          "props": [
+            {
+              "kind": "torch",
+              "hold": "achan",
+              "s": 0.6,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "ചത്ത ബാറ്ററി!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "red",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sweat:achan"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "അമ്മ ഇരുട്ടിൽ തീപ്പെട്ടി തപ്പി. കയ്യിൽ കിട്ടിയത് അച്ഛന്റെ മൂക്ക്!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "night",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.35,
+              "pose": "point",
+              "face": "neutral"
+            },
+            {
+              "who": "achan",
+              "x": 0.62,
+              "pose": "shock",
+              "face": "angry",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ആഹ്!!",
+              "x": 0.62,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "lights_off"
+          ],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "ഒടുവിൽ ഒരു മെഴുകുതിരി കത്തി. ചുറ്റും ഞങ്ങൾ നാലു പേർ. കൂടെ കൊതുകുകൾ നാനൂറ്!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "stand",
+              "face": "sad"
+            },
+            {
+              "who": "amma",
+              "x": 0.75,
+              "pose": "stand",
+              "face": "sad",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "candle",
+              "x": 0.5,
+              "y": 0.62,
+              "s": 0.7
+            }
+          ],
+          "pop": [
+            {
+              "text": "x400",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.2,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sweat:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "അപ്പുവിന്റെ ഹോംവർക്ക് മെഴുകുതിരി വെളിച്ചത്തിൽ. ബുക്കിൽ മുഴുവൻ മെഴുക് ഒലിച്ചു!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.4,
+              "pose": "hold",
+              "face": "sad",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "appu",
+              "s": 0.6,
+              "at": 0.45
+            },
+            {
+              "kind": "candle",
+              "x": 0.75,
+              "y": 0.62,
+              "s": 0.6
+            }
+          ],
+          "pop": [
+            {
+              "text": "മെഴുക്!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "red",
+              "sound": "splash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "പിറ്റേന്ന് അപ്പു അച്ഛനെ കടയിൽ കൊണ്ടുപോയി. ചൂണ്ടിക്കാണിച്ചു, റീചാർജബിൾ എമർജൻസി ലൈറ്റ്!",
+        "cartoon": {
+          "bg": "shop",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "point",
+              "face": "happy"
+            },
+            {
+              "who": "achan",
+              "x": 0.72,
+              "pose": "think",
+              "face": "neutral",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "emergency_light",
+              "x": 0.5,
+              "y": 0.42,
+              "s": 0.8,
+              "label": "on",
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "എമർജൻസി ലൈറ്റ്!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 100
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "അടുത്ത പവർ കട്ട്. ഒരൊറ്റ ബട്ടൺ. ക്ലിക്ക്! വീട് മുഴുവൻ പകൽ പോലെ!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "night",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            },
+            {
+              "who": "amma",
+              "x": 0.78,
+              "pose": "shock",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "emergency_light",
+              "x": 0.55,
+              "y": 0.52,
+              "s": 0.75,
+              "label": "on"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ക്ലിക്ക്!",
+              "x": 0.55,
+              "y": 0.47,
+              "at": 1.6,
+              "col": "white",
+              "sound": "ding",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:appu",
+            "flash"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "പത്തു മിനിറ്റിനുള്ളിൽ അയൽപക്കത്തെ കുട്ടികൾ മുഴുവൻ ഹോംവർക്കുമായി ഞങ്ങളുടെ വരാന്തയിൽ!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "night",
+          "chars": [
+            {
+              "who": "friend",
+              "x": 0.25,
+              "pose": "hold",
+              "face": "happy",
+              "talk": false
+            },
+            {
+              "who": "appu",
+              "x": 0.5,
+              "pose": "hips",
+              "face": "happy"
+            },
+            {
+              "who": "achan",
+              "x": 0.8,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "emergency_light",
+              "x": 0.5,
+              "y": 0.38,
+              "s": 0.55,
+              "label": "on"
+            },
+            {
+              "kind": "book",
+              "hold": "friend",
+              "s": 0.45,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "ട്യൂഷൻ സെന്റർ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.2,
+              "col": "yellow",
+              "sound": "boing",
+              "size": 96
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "അച്ഛൻ ആലോചനയിലാണ്, ഫീസ് വാങ്ങിയാലോ? അമ്മയുടെ ഓർഡർ, ഒരെണ്ണം കൂടി വാങ്ങ്, അടുക്കളയിലേക്ക്!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "night",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.35,
+              "pose": "think",
+              "face": "sly"
+            },
+            {
+              "who": "amma",
+              "x": 0.7,
+              "pose": "point",
+              "face": "angry",
+              "look": "left",
+              "pose2": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "emergency_light",
+              "x": 0.52,
+              "y": 0.38,
+              "s": 0.5,
+              "label": "on"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.0,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
+          "speaker": "amma"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "പവർ കട്ട് ഹീറോ 💡",
+    "yt_full_title": "പവർ കട്ട് ഹീറോ 💡 Power Cut Hero | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "ടോർച്ചിന്റെ ബാറ്ററി ചത്തു, തീപ്പെട്ടി കാണാനില്ല… പവർ കട്ടിൽ അപ്പുവിന്റെ ഐഡിയ! 💡😂",
+    "question_ml": "പവർ കട്ട് ആകുമ്പോൾ നിങ്ങൾ ആദ്യം തപ്പുന്നത് എന്താ? 💡👇",
+    "hashtags": [
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#90skids",
+      "#nostalgia",
+      "#kerala",
+      "#middleclass",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "90skids",
+      "nostalgia",
+      "kerala",
+      "middleclass",
+      "nattilekadhakal"
+    ],
+    "caption_full": "പവർ കട്ട് ഹീറോ 💡 Power Cut Hero\n\nടോർച്ചിന്റെ ബാറ്ററി ചത്തു, തീപ്പെട്ടി കാണാനില്ല… പവർ കട്ടിൽ അപ്പുവിന്റെ ഐഡിയ! 💡😂\n\n👉 പവർ കട്ട് ആകുമ്പോൾ നിങ്ങൾ ആദ്യം തപ്പുന്നത് എന്താ? 💡👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
+    "yt_description": "ടോർച്ചിന്റെ ബാറ്ററി ചത്തു, തീപ്പെട്ടി കാണാനില്ല… പവർ കട്ടിൽ അപ്പുവിന്റെ ഐഡിയ! 💡😂\n\n👉 പവർ കട്ട് ആകുമ്പോൾ നിങ്ങൾ ആദ്യം തപ്പുന്നത് എന്താ? 💡👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-13T08:00 shop-the-story cartoon written (v2, 10 beats)"
+  ]
+}

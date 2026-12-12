@@ -1,0 +1,514 @@
+{
+  "job_id": "20261215-0800",
+  "stage": "script_ok",
+  "publish_at": "2026-12-15T08:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "version": 2,
+    "kind": "shop",
+    "title_en": "The Chirava Championship",
+    "title_ml": "ചിരവ ചാമ്പ്യൻഷിപ്പ്",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      }
+    },
+    "products": [
+      [
+        "Electric coconut scraper",
+        "electric coconut scraper"
+      ],
+      [
+        "Traditional chirava",
+        "coconut scraper chirava wooden"
+      ],
+      [
+        "Coconut opener tool",
+        "coconut opener tool"
+      ]
+    ]
+  },
+  "script": {
+    "hook_text": "അച്ഛൻ vs മെഷീൻ! ആര് ജയിക്കും?",
+    "scenes": [
+      {
+        "id": "S1",
+        "line_ml": "അടുക്കളയിൽ ഒരു മത്സരം! ഒരു വശത്ത് അച്ഛനും ചിരവയും. മറുവശത്ത് അപ്പുവും ഒരു മെഷീനും!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.25,
+              "pose": "hips",
+              "face": "angry"
+            },
+            {
+              "who": "appu",
+              "x": 0.75,
+              "pose": "hips",
+              "face": "sly",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "chirava",
+              "x": 0.28,
+              "y": 0.8,
+              "s": 0.7,
+              "front": true
+            },
+            {
+              "kind": "scraper_machine",
+              "x": 0.72,
+              "y": 0.72,
+              "s": 0.6,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "VS",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "red",
+              "sound": "drumroll",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "എല്ലാം തുടങ്ങിയത് ഓണസദ്യ പോലെ ഒരു ഞായറാഴ്ച. അമ്മ ഓർഡർ ഇട്ടു, ആറ് തേങ്ങ വേണം!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.55,
+              "pose": "point",
+              "face": "neutral",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "x6",
+              "x": 0.25,
+              "y": 0.47,
+              "at": 2.8,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0.0"
+          ],
+          "tag": "FLASHBACK",
+          "speaker": "amma"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "അച്ഛൻ ചിരവയിൽ ഇരുന്നു. ശ്ര്… ശ്ര്… ശ്ര്… ഒരു തേങ്ങയ്ക്ക് അര മണിക്കൂർ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.4,
+              "pose": "hold",
+              "face": "neutral",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "chirava",
+              "x": 0.45,
+              "y": 0.8,
+              "s": 0.7,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "30 മിനിറ്റ്!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "white",
+              "sound": "tick",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sweat:achan"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "രണ്ടാമത്തെ തേങ്ങയിൽ അച്ഛന്റെ കൈ കുഴഞ്ഞു. മൂന്നാമത്തേതിൽ ഉറക്കം വന്നു!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.4,
+              "pose": "hold",
+              "face": "sleep",
+              "anim": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "chirava",
+              "x": 0.45,
+              "y": 0.8,
+              "s": 0.7,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "Zzz",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "white",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "zzz:achan"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "അമ്മ പറഞ്ഞു, ഈ സ്പീഡിൽ സദ്യ അടുത്ത ഓണത്തിന് റെഡിയാകും!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.62,
+              "pose": "hips",
+              "face": "angry",
+              "look": "left"
+            },
+            {
+              "who": "achan",
+              "x": 0.3,
+              "pose": "stand",
+              "face": "sad"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.62,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "yellow",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "amma"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "അപ്പോൾ അപ്പു ഒരു പെട്ടി തുറന്നു. ഇലക്ട്രിക് കോക്കനട്ട് സ്ക്രേപ്പർ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "scraper_machine",
+              "x": 0.62,
+              "y": 0.45,
+              "s": 0.75,
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഇലക്ട്രിക് ചിരവ!",
+              "x": 0.62,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 100
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "അച്ഛൻ ചിരിച്ചു. \"മെഷീൻ ഒക്കെ എന്ത്! ചിരവയുടെ രുചി വരില്ല!\"",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.35,
+              "pose": "point",
+              "face": "sly",
+              "pose2": "hips"
+            },
+            {
+              "who": "appu",
+              "x": 0.75,
+              "pose": "stand",
+              "face": "neutral",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "achan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "അപ്പു തേങ്ങ മുറി വെച്ചു. സ്വിച്ച് ഓൺ. പത്ത് സെക്കന്റ്! പാത്രം നിറയെ മഞ്ഞു പോലെ തേങ്ങ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.35,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            },
+            {
+              "who": "amma",
+              "x": 0.78,
+              "pose": "shock",
+              "face": "happy",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "scraper_machine",
+              "x": 0.6,
+              "y": 0.72,
+              "s": 0.65,
+              "front": true,
+              "anim": "shake"
+            }
+          ],
+          "pop": [
+            {
+              "text": "10 സെക്കന്റ്!",
+              "x": 0.6,
+              "y": 0.47,
+              "at": 2.8,
+              "col": "green",
+              "sound": "zip",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "അമ്മ ഉടനെ പ്രഖ്യാപിച്ചു. ഇനി മുതൽ തേങ്ങ ചിരകൽ അപ്പുവിന്റെ ഡ്യൂട്ടി!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.62,
+              "pose": "point",
+              "face": "happy",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "shock",
+              "face": "shock"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഡ്യൂട്ടി!",
+              "x": 0.28,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "red",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "amma"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "പിറ്റേന്ന് രാവിലെ മെഷീന്റെ മുന്നിൽ ഒരാൾ. രഹസ്യമായി തേങ്ങ ചിരകുന്നു. അച്ഛൻ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "sneak",
+              "face": "sly",
+              "anim": "tiptoe"
+            }
+          ],
+          "props": [
+            {
+              "kind": "scraper_machine",
+              "x": 0.75,
+              "y": 0.72,
+              "s": 0.55,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.3,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "ചിരവ ചാമ്പ്യൻഷിപ്പ് 🥥",
+    "yt_full_title": "ചിരവ ചാമ്പ്യൻഷിപ്പ് 🥥 The Chirava Championship | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "ഒരു തേങ്ങ ചിരകാൻ അച്ഛന് അര മണിക്കൂർ… അപ്പുവിന്റെ മെഷീന് പത്ത് സെക്കന്റ്! 🥥😂",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിൽ തേങ്ങ ചിരകുന്നത് ആരാ? 🥥👇",
+    "hashtags": [
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#90skids",
+      "#nostalgia",
+      "#kerala",
+      "#middleclass",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "90skids",
+      "nostalgia",
+      "kerala",
+      "middleclass",
+      "nattilekadhakal"
+    ],
+    "caption_full": "ചിരവ ചാമ്പ്യൻഷിപ്പ് 🥥 The Chirava Championship\n\nഒരു തേങ്ങ ചിരകാൻ അച്ഛന് അര മണിക്കൂർ… അപ്പുവിന്റെ മെഷീന് പത്ത് സെക്കന്റ്! 🥥😂\n\n👉 നിങ്ങളുടെ വീട്ടിൽ തേങ്ങ ചിരകുന്നത് ആരാ? 🥥👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
+    "yt_description": "ഒരു തേങ്ങ ചിരകാൻ അച്ഛന് അര മണിക്കൂർ… അപ്പുവിന്റെ മെഷീന് പത്ത് സെക്കന്റ്! 🥥😂\n\n👉 നിങ്ങളുടെ വീട്ടിൽ തേങ്ങ ചിരകുന്നത് ആരാ? 🥥👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-15T08:00 shop-the-story cartoon written (v2, 10 beats)"
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "job_id": "20261215-1300",
+  "stage": "script_ok",
+  "publish_at": "2026-12-15T13:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "version": 2,
+    "kind": "shop",
+    "title_en": "The Cold Lunch Mystery",
+    "title_ml": "തണുത്ത ചോറിന്റെ രഹസ്യം",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "friend": {
+        "type": "boy",
+        "shirt": "#3498db",
+        "lower": "#7f8c8d"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      }
+    },
+    "products": [
+      [
+        "Insulated lunch box",
+        "insulated lunch box for kids"
+      ],
+      [
+        "Steel tiffin carrier",
+        "stainless steel tiffin box"
+      ],
+      [
+        "Electric lunch box",
+        "electric lunch box"
+      ]
+    ]
+  },
+  "script": {
+    "hook_text": "ഉച്ചയ്ക്ക് ആവി പറക്കുന്ന ചോറ്!",
+    "scenes": [
+      {
+        "id": "S1",
+        "line_ml": "ഉച്ചയ്ക്ക് ബെൽ അടിച്ചു. ക്ലാസിൽ ഒരു ചോറ്റുപാത്രം തുറന്നു. ആവി പറക്കുന്നു! എല്ലാവരും ഞെട്ടി!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "friend",
+              "x": 0.7,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "lunchbox",
+              "hold": "friend",
+              "s": 0.55,
+              "at": 0.45,
+              "label": "hot"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ആവി!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "white",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "അപ്പുവിന്റെ പാത്രം പഴയ സ്റ്റീൽ ടിഫിൻ. ഉച്ചയ്ക്ക് ചോറ് തണുത്ത് കല്ല് പോലെ.",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "sad"
+            }
+          ],
+          "props": [
+            {
+              "kind": "tiffin",
+              "hold": "appu",
+              "s": 0.55,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "കല്ല്!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "blue",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0.0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "സാമ്പാർ കട്ടിയായി ജെല്ലി ആയി. പപ്പടം നനഞ്ഞ് തുണി ആയി!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "sad",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "plate",
+              "x": 0.75,
+              "y": 0.62,
+              "s": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "ജെല്ലി!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 1.8,
+              "col": "yellow",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "അപ്പോഴാണ് ബിനു വന്നത്. പുതിയ ഇൻസുലേറ്റഡ് ലഞ്ച് ബോക്സ്. അഞ്ചു മണിക്കൂർ കഴിഞ്ഞിട്ടും ചോറ് ചൂട്!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "friend",
+              "x": 0.6,
+              "pose": "hips",
+              "face": "sly",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "stand",
+              "face": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "lunchbox",
+              "x": 0.82,
+              "y": 0.62,
+              "s": 0.5,
+              "label": "hot"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ബിനു",
+              "x": 0.6,
+              "y": 0.52,
+              "at": 0.6,
+              "style": "label"
+            },
+            {
+              "text": "ചൂട്!",
+              "x": 0.82,
+              "y": 0.47,
+              "at": 3.8,
+              "col": "red",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "ബിനു ക്ലാസ് മുഴുവൻ ചുറ്റി നടന്നു, ആവി കാണിച്ചു. ഓരോരുത്തരും ഒരു പിടി ചോറ് ചോദിച്ചു!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "friend",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "happy",
+              "to_x": 0.6,
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "lunchbox",
+              "hold": "friend",
+              "s": 0.5,
+              "at": 0.45,
+              "label": "hot"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഒരു പിടി!",
+              "x": 0.3,
+              "y": 0.47,
+              "at": 3.2,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "വീട്ടിൽ വന്ന് അപ്പു അമ്മയോട് ചോദിച്ചു. അമ്മേ, എനിക്കും ആവി പറക്കുന്ന ചോറ് വേണം!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "point",
+              "face": "sad"
+            },
+            {
+              "who": "amma",
+              "x": 0.7,
+              "pose": "hips",
+              "face": "neutral",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "appu"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "പിറ്റേന്ന് രാവിലെ അമ്മ ഒരു പുതിയ ലഞ്ച് ബോക്സ് നിറച്ചു. ചൂട് ചോറ്, ചൂട് സാമ്പാർ, ക്രിസ്പി പപ്പടം വേറെ അറയിൽ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "lunchbox",
+              "hold": "amma",
+              "s": 0.6,
+              "at": 0.45,
+              "label": "hot"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഇൻസുലേറ്റഡ്!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 100
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "ഉച്ചയ്ക്ക് അപ്പു പാത്രം തുറന്നു. ആവി! ക്ലാസ് മുഴുവൻ തിരിഞ്ഞു നോക്കി!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.4,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "lunchbox",
+              "x": 0.62,
+              "y": 0.5,
+              "s": 0.6,
+              "label": "hot"
+            }
+          ],
+          "pop": [
+            {
+              "text": "വൗ!",
+              "x": 0.62,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "green",
+              "sound": "ding",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "പക്ഷേ ട്വിസ്റ്റ്. ആ മണം കേട്ട് ആദ്യം വന്നത് കുട്ടികളല്ല, ഹെഡ്മാസ്റ്റർ!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock"
+            },
+            {
+              "who": "achan",
+              "x": 0.72,
+              "pose": "hips",
+              "face": "sly",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "lunchbox",
+              "hold": "appu",
+              "s": 0.5,
+              "at": 0.45,
+              "label": "hot"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹെഡ്മാസ്റ്റർ",
+              "x": 0.72,
+              "y": 0.52,
+              "at": 2.0,
+              "style": "label"
+            },
+            {
+              "text": "?!",
+              "x": 0.3,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "red",
+              "sound": "scratch",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "ഇപ്പോൾ എല്ലാ ദിവസവും ഹെഡ്മാസ്റ്റർക്ക് ഒരു പപ്പടം. അപ്പുവിന് ക്ലാസിൽ ഫുൾ മാർക്ക് പെരുമാറ്റം!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "hips",
+              "face": "sly"
+            },
+            {
+              "who": "achan",
+              "x": 0.7,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left",
+              "anim": "nod"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.0,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "തണുത്ത ചോറിന്റെ രഹസ്യം 🍱",
+    "yt_full_title": "തണുത്ത ചോറിന്റെ രഹസ്യം 🍱 The Cold Lunch Mystery | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "ഉച്ചയ്ക്ക് അപ്പുവിന്റെ ചോറ് തണുത്ത് കല്ല് പോലെ… ക്ലാസിലെ ഒരുത്തന്റേത് മാത്രം ആവി പറക്കുന്നു! 🍱😂",
+    "question_ml": "സ്കൂളിൽ നിങ്ങളുടെ ചോറ്റുപാത്രം ഏതായിരുന്നു? 🍱👇",
+    "hashtags": [
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#90skids",
+      "#nostalgia",
+      "#kerala",
+      "#middleclass",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "90skids",
+      "nostalgia",
+      "kerala",
+      "middleclass",
+      "nattilekadhakal"
+    ],
+    "caption_full": "തണുത്ത ചോറിന്റെ രഹസ്യം 🍱 The Cold Lunch Mystery\n\nഉച്ചയ്ക്ക് അപ്പുവിന്റെ ചോറ് തണുത്ത് കല്ല് പോലെ… ക്ലാസിലെ ഒരുത്തന്റേത് മാത്രം ആവി പറക്കുന്നു! 🍱😂\n\n👉 സ്കൂളിൽ നിങ്ങളുടെ ചോറ്റുപാത്രം ഏതായിരുന്നു? 🍱👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
+    "yt_description": "ഉച്ചയ്ക്ക് അപ്പുവിന്റെ ചോറ് തണുത്ത് കല്ല് പോലെ… ക്ലാസിലെ ഒരുത്തന്റേത് മാത്രം ആവി പറക്കുന്നു! 🍱😂\n\n👉 സ്കൂളിൽ നിങ്ങളുടെ ചോറ്റുപാത്രം ഏതായിരുന്നു? 🍱👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-15T13:00 shop-the-story cartoon written (v2, 10 beats)"
+  ]
+}

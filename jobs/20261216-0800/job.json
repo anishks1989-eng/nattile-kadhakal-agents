@@ -1,0 +1,509 @@
+{
+  "job_id": "20261216-0800",
+  "stage": "script_ok",
+  "publish_at": "2026-12-16T08:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "version": 2,
+    "kind": "shop",
+    "title_en": "The Idiyappam Gym",
+    "title_ml": "ഇടിയപ്പം ജിം",
+    "cast": {
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      },
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "friend": {
+        "type": "boy",
+        "shirt": "#3498db",
+        "lower": "#7f8c8d"
+      }
+    },
+    "products": [
+      [
+        "Easy-press idiyappam maker",
+        "idiyappam maker easy press"
+      ],
+      [
+        "Stainless steel sevanazhi",
+        "stainless steel sevanazhi"
+      ],
+      [
+        "Idiyappam plates steamer",
+        "idiyappam steamer plates"
+      ]
+    ]
+  },
+  "script": {
+    "hook_text": "അച്ഛന്റെ ഒറ്റക്കൈ മസിൽ!",
+    "scenes": [
+      {
+        "id": "S1",
+        "line_ml": "നാട്ടിൽ എല്ലാവരും അച്ഛന്റെ വലതു കൈ നോക്കുന്നു. മസിൽ! പക്ഷേ ഇടതു കൈ സാധാരണ!",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "hips",
+              "face": "sly",
+              "anim": "bounce"
+            },
+            {
+              "who": "friend",
+              "x": 0.2,
+              "pose": "shock",
+              "face": "shock"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "മസിൽ!",
+              "x": 0.62,
+              "y": 0.47,
+              "at": 2.4,
+              "col": "yellow",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "രഹസ്യം ഇതാണ്. എല്ലാ ഞായറാഴ്ചയും രാവിലെ ഇടിയപ്പം. പിഴിയുന്നത് അച്ഛൻ.",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "neutral"
+            }
+          ],
+          "props": [
+            {
+              "kind": "idiyappam",
+              "hold": "achan",
+              "s": 0.6,
+              "at": 0.4
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഞായർ!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.0,
+              "col": "white",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0.0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "പഴയ സേവനാഴി. മാവ് കട്ടിയായാൽ പിഴിയാൻ ഒരു ഗുസ്തിക്കാരന്റെ ശക്തി വേണം!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "angry",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "idiyappam",
+              "hold": "achan",
+              "s": 0.6,
+              "at": 0.4
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ്ംംംം!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.8,
+              "col": "red",
+              "sound": "drumroll",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sweat:achan"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "ഇരുപത് ഇടിയപ്പം കഴിഞ്ഞപ്പോൾ അച്ഛൻ നിലത്ത് ഇരുന്നു. കൈ വിറയ്ക്കുന്നു!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "stand",
+              "face": "sad",
+              "anim": "sit"
+            }
+          ],
+          "props": [
+            {
+              "kind": "idiyappam",
+              "x": 0.75,
+              "y": 0.62,
+              "s": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "x20",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "yellow",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sweat:achan"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "അമ്മ പറഞ്ഞു, ഇനിയും പത്തെണ്ണം കൂടി വേണം. മാമനും കുടുംബവും വരുന്നുണ്ട്!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.62,
+              "pose": "point",
+              "face": "neutral",
+              "look": "left"
+            },
+            {
+              "who": "achan",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock",
+              "anim": "sit"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "+10!",
+              "x": 0.62,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "amma"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "അപ്പോൾ അപ്പു ഒരു പുതിയ സാധനം കൊണ്ടുവന്നു. ഈസി പ്രസ്സ് ഇടിയപ്പം മേക്കർ! കറക്കിയാൽ മതി!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "happy"
+            },
+            {
+              "who": "achan",
+              "x": 0.72,
+              "pose": "think",
+              "face": "neutral",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "idiyappam",
+              "x": 0.5,
+              "y": 0.42,
+              "s": 0.7,
+              "label": "easy",
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഈസി പ്രസ്സ്!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.2,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 100
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "അമ്മ ഒരു കൈ കൊണ്ട് കറക്കി. സർ സർ! ഇടിയപ്പം നൂല് പോലെ, ഒരു മിനിറ്റിൽ അഞ്ചെണ്ണം!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "idiyappam",
+              "hold": "amma",
+              "s": 0.6,
+              "at": 0.4,
+              "label": "easy"
+            }
+          ],
+          "pop": [
+            {
+              "text": "x5!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 3.2,
+              "col": "green",
+              "sound": "zip",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:amma"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "അച്ഛൻ സന്തോഷിച്ചു. ഇനി ഞായറാഴ്ച വിശ്രമം!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഫ്രീ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 1.8,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "പക്ഷേ ഒരു മാസം കഴിഞ്ഞ് അച്ഛന്റെ മസിൽ പോയി. നാട്ടുകാരുടെ ചോദ്യം, ചേട്ടാ ജിം നിർത്തിയോ?",
+        "cartoon": {
+          "bg": "veranda",
+          "time": "day",
+          "chars": [
+            {
+              "who": "friend",
+              "x": 0.7,
+              "pose": "point",
+              "face": "sly",
+              "look": "left"
+            },
+            {
+              "who": "achan",
+              "x": 0.3,
+              "pose": "stand",
+              "face": "sad"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ജിം?!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "red",
+              "sound": "scratch",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "friend"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "ഇപ്പോൾ അച്ഛൻ രഹസ്യമായി പഴയ സേവനാഴിയിൽ വർക്കൗട്ട് ചെയ്യുന്നു. ഇടിയപ്പം ഇല്ലാതെ, വെറുതെ!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "angry",
+              "anim": "shake"
+            }
+          ],
+          "props": [
+            {
+              "kind": "idiyappam",
+              "hold": "achan",
+              "s": 0.6,
+              "at": 0.4
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 4.0,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "ഇടിയപ്പം ജിം 💪",
+    "yt_full_title": "ഇടിയപ്പം ജിം 💪 The Idiyappam Gym | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "ഇടിയപ്പം പിഴിഞ്ഞ് അച്ഛന് മസിൽ… പക്ഷേ അപ്പുവിന്റെ പുതിയ സേവനാഴി കണ്ടപ്പോൾ? 💪😂",
+    "question_ml": "നിങ്ങളുടെ വീട്ടിൽ ഇടിയപ്പം പിഴിയുന്നത് ആരാ? 💪👇",
+    "hashtags": [
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#90skids",
+      "#nostalgia",
+      "#kerala",
+      "#middleclass",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "90skids",
+      "nostalgia",
+      "kerala",
+      "middleclass",
+      "nattilekadhakal"
+    ],
+    "caption_full": "ഇടിയപ്പം ജിം 💪 The Idiyappam Gym\n\nഇടിയപ്പം പിഴിഞ്ഞ് അച്ഛന് മസിൽ… പക്ഷേ അപ്പുവിന്റെ പുതിയ സേവനാഴി കണ്ടപ്പോൾ? 💪😂\n\n👉 നിങ്ങളുടെ വീട്ടിൽ ഇടിയപ്പം പിഴിയുന്നത് ആരാ? 💪👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
+    "yt_description": "ഇടിയപ്പം പിഴിഞ്ഞ് അച്ഛന് മസിൽ… പക്ഷേ അപ്പുവിന്റെ പുതിയ സേവനാഴി കണ്ടപ്പോൾ? 💪😂\n\n👉 നിങ്ങളുടെ വീട്ടിൽ ഇടിയപ്പം പിഴിയുന്നത് ആരാ? 💪👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-16T08:00 shop-the-story cartoon written (v2, 10 beats)"
+  ]
+}

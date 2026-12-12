@@ -1,0 +1,521 @@
+{
+  "job_id": "20261219-0800",
+  "stage": "script_ok",
+  "publish_at": "2026-12-19T08:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "version": 2,
+    "kind": "shop",
+    "title_en": "The Leaky Water Bottle",
+    "title_ml": "ചോരുന്ന വാട്ടർ ബോട്ടിൽ",
+    "cast": {
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      },
+      "friend": {
+        "type": "boy",
+        "shirt": "#3498db",
+        "lower": "#7f8c8d"
+      }
+    },
+    "products": [
+      [
+        "Leak-proof water bottle",
+        "leak proof water bottle kids"
+      ],
+      [
+        "Steel insulated bottle",
+        "stainless steel insulated water bottle"
+      ],
+      [
+        "Waterproof school bag",
+        "waterproof school bag"
+      ]
+    ]
+  },
+  "script": {
+    "hook_text": "ബുക്ക് തുറന്നപ്പോൾ വെള്ളച്ചാട്ടം!",
+    "scenes": [
+      {
+        "id": "S1",
+        "line_ml": "ടീച്ചർ പറഞ്ഞു, ഹോംവർക്ക് ബുക്ക് കാണിക്ക്. അപ്പു ബുക്ക് തുറന്നു. ഉള്ളിൽ നിന്ന് വെള്ളം ഒഴുകി!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.35,
+              "pose": "hold",
+              "face": "shock",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "appu",
+              "s": 0.55,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "ശ്ശ്ശ്!",
+              "x": 0.35,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "blue",
+              "sound": "splash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "കുറ്റവാളി: അപ്പുവിന്റെ പഴയ വാട്ടർ ബോട്ടിൽ. അടപ്പ് എത്ര മുറുക്കിയാലും ചോരും!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "angry"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bottle_leak",
+              "hold": "appu",
+              "s": 0.5,
+              "at": 0.45,
+              "label": "leak"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ചോർച്ച!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "red",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0.0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "ബാഗിൽ കണക്ക് ബുക്ക് നനഞ്ഞു. ഇംഗ്ലീഷ് ബുക്ക് നനഞ്ഞു. ഉച്ചയ്ക്കുള്ള ബിസ്കറ്റ് പായസം ആയി!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "shrug",
+              "face": "sad"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book_stack",
+              "x": 0.78,
+              "y": 0.8,
+              "s": 0.8,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "പായസം!",
+              "x": 0.45,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "yellow",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "അമ്മയുടെ പരിഹാരം: ബോട്ടിൽ ഒരു പ്ലാസ്റ്റിക് കവറിൽ കെട്ടി. അതും ചോർന്നു!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "neutral"
+            }
+          ],
+          "props": [
+            {
+              "kind": "carry_bag",
+              "hold": "amma",
+              "s": 0.5,
+              "at": 0.45,
+              "label": "#bdc3c7"
+            }
+          ],
+          "pop": [
+            {
+              "text": "വീണ്ടും!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "red",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "ക്ലാസിൽ അപ്പുവിന് ഒരു പേര് വീണു. \"നനഞ്ഞ അപ്പു\". ബിനു ആണ് പേരിട്ടത്!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "friend",
+              "x": 0.7,
+              "pose": "point",
+              "face": "sly",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "stand",
+              "face": "sad"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "നനഞ്ഞ അപ്പു",
+              "x": 0.3,
+              "y": 0.52,
+              "at": 1.6,
+              "style": "label"
+            },
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "yellow",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "ശനിയാഴ്ച അമ്മ ഒരു പുതിയ ബോട്ടിൽ കൊണ്ടുവന്നു. ലീക്ക് പ്രൂഫ് ബോട്ടിൽ. ലോക്ക് ഉള്ള അടപ്പ്!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.35,
+              "pose": "hold",
+              "face": "happy"
+            },
+            {
+              "who": "appu",
+              "x": 0.75,
+              "pose": "stand",
+              "face": "shock",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bottle_leak",
+              "x": 0.55,
+              "y": 0.42,
+              "s": 0.6,
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ലീക്ക് പ്രൂഫ്!",
+              "x": 0.55,
+              "y": 0.47,
+              "at": 3.2,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 100
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "അപ്പു ഒരു ടെസ്റ്റ് നടത്തി. ബോട്ടിൽ തലകീഴായി തൂക്കി, കുലുക്കി, ചാടി. ഒരു തുള്ളി പോലും ഇല്ല!",
+        "cartoon": {
+          "bg": "kitchen",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "arms_up",
+              "face": "happy",
+              "anim": "jump"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bottle_leak",
+              "hold": "appu",
+              "s": 0.45,
+              "at": 0.3,
+              "anim": "shake"
+            }
+          ],
+          "pop": [
+            {
+              "text": "0 തുള്ളി!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "green",
+              "sound": "ding",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:appu"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "തിങ്കളാഴ്ച ബുക്ക് തുറന്നു. ഉണങ്ങിയ പേജുകൾ! ടീച്ചർ ആദ്യമായി ഗുഡ് പറഞ്ഞു!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.35,
+              "pose": "hold",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book",
+              "hold": "appu",
+              "s": 0.5,
+              "at": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഗുഡ്!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "green",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "പക്ഷേ ഉച്ചയ്ക്ക് ബിനു വന്നു. അവന്റെ ബാഗിൽ നിന്ന് വെള്ളം ഒഴുകുന്നു!",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "friend",
+              "x": 0.62,
+              "pose": "hold",
+              "face": "shock",
+              "look": "left",
+              "anim": "tremble"
+            },
+            {
+              "who": "appu",
+              "x": 0.28,
+              "pose": "hips",
+              "face": "sly"
+            }
+          ],
+          "props": [
+            {
+              "kind": "bottle_leak",
+              "hold": "friend",
+              "s": 0.45,
+              "at": 0.45,
+              "label": "leak"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ശ്ശ്ശ്!",
+              "x": 0.62,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "blue",
+              "sound": "splash",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "അപ്പു സ്നേഹത്തോടെ പറഞ്ഞു, \"ഇനി നീയാണ് നനഞ്ഞ ബിനു!\" ക്ലാസ് മുഴുവൻ ചിരിച്ചു.",
+        "cartoon": {
+          "bg": "classroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "point",
+              "face": "sly",
+              "pose2": "hips"
+            },
+            {
+              "who": "friend",
+              "x": 0.68,
+              "pose": "stand",
+              "face": "sad",
+              "look": "left"
+            }
+          ],
+          "props": [],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9,
+          "speaker": "appu"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "ചോരുന്ന വാട്ടർ ബോട്ടിൽ 💧",
+    "yt_full_title": "ചോരുന്ന വാട്ടർ ബോട്ടിൽ 💧 The Leaky Water Bottle | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "അപ്പുവിന്റെ ബാഗിൽ എല്ലാ ദിവസവും ഒരു മിനി വെള്ളപ്പൊക്കം… ടീച്ചറുടെ മുന്നിൽ ബുക്ക് തുറന്നപ്പോൾ! 💧😂",
+    "question_ml": "നിങ്ങളുടെ സ്കൂൾ ബാഗിലും ഇങ്ങനെ ഒരു വെള്ളപ്പൊക്കം ഉണ്ടായിട്ടുണ്ടോ? 💧👇",
+    "hashtags": [
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#90skids",
+      "#nostalgia",
+      "#kerala",
+      "#middleclass",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "90skids",
+      "nostalgia",
+      "kerala",
+      "middleclass",
+      "nattilekadhakal"
+    ],
+    "caption_full": "ചോരുന്ന വാട്ടർ ബോട്ടിൽ 💧 The Leaky Water Bottle\n\nഅപ്പുവിന്റെ ബാഗിൽ എല്ലാ ദിവസവും ഒരു മിനി വെള്ളപ്പൊക്കം… ടീച്ചറുടെ മുന്നിൽ ബുക്ക് തുറന്നപ്പോൾ! 💧😂\n\n👉 നിങ്ങളുടെ സ്കൂൾ ബാഗിലും ഇങ്ങനെ ഒരു വെള്ളപ്പൊക്കം ഉണ്ടായിട്ടുണ്ടോ? 💧👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
+    "yt_description": "അപ്പുവിന്റെ ബാഗിൽ എല്ലാ ദിവസവും ഒരു മിനി വെള്ളപ്പൊക്കം… ടീച്ചറുടെ മുന്നിൽ ബുക്ക് തുറന്നപ്പോൾ! 💧😂\n\n👉 നിങ്ങളുടെ സ്കൂൾ ബാഗിലും ഇങ്ങനെ ഒരു വെള്ളപ്പൊക്കം ഉണ്ടായിട്ടുണ്ടോ? 💧👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-19T08:00 shop-the-story cartoon written (v2, 10 beats)"
+  ]
+}

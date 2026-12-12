@@ -1,0 +1,557 @@
+{
+  "job_id": "20261216-1300",
+  "stage": "script_ok",
+  "publish_at": "2026-12-16T13:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "version": 2,
+    "kind": "shop",
+    "title_en": "The 1% Battery Panic",
+    "title_ml": "ഒരു ശതമാനം ബാറ്ററി",
+    "cast": {
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      },
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      },
+      "mama": {
+        "type": "man",
+        "shirt": "#ecf0f1",
+        "lower": "mundu"
+      }
+    },
+    "products": [
+      [
+        "Power bank 20000mAh",
+        "power bank 20000mah fast charging"
+      ],
+      [
+        "Fast charger",
+        "fast charger type c"
+      ],
+      [
+        "Long charging cable",
+        "long charging cable 2 metre"
+      ]
+    ]
+  },
+  "script": {
+    "hook_text": "1% ബാറ്ററി! മാമന്റെ കോൾ!",
+    "scenes": [
+      {
+        "id": "S1",
+        "line_ml": "അച്ഛന്റെ ഫോൺ: ഒരു ശതമാനം ബാറ്ററി. അതേ നിമിഷം, ഗൾഫിൽ നിന്ന് മാമന്റെ വീഡിയോ കോൾ!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "shock",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "phone",
+              "hold": "achan",
+              "s": 0.55,
+              "at": 0.4,
+              "anim": "shake"
+            }
+          ],
+          "pop": [
+            {
+              "text": "1%!!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 1.2,
+              "col": "red",
+              "sound": "ring",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "ഞങ്ങളുടെ വീട്ടിൽ ഒരു ചാർജർ മാത്രം. അതും കേബിൾ ഒടിഞ്ഞ്, ഒരു പ്രത്യേക ആംഗിളിൽ വെച്ചാലേ ചാർജ് ആകൂ.",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.45,
+              "pose": "think",
+              "face": "neutral"
+            }
+          ],
+          "props": [
+            {
+              "kind": "phone",
+              "x": 0.75,
+              "y": 0.62,
+              "s": 0.45
+            }
+          ],
+          "pop": [
+            {
+              "text": "ആംഗിൾ!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "yellow",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0.0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "അച്ഛൻ കോൾ എടുത്തു. ചാർജർ കുത്തി. കേബിൾ നേരെയാക്കാൻ അപ്പു തറയിൽ കിടന്നു!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.55,
+              "pose": "hold",
+              "face": "happy"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "sneak",
+              "face": "shock",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "phone",
+              "hold": "achan",
+              "s": 0.5,
+              "at": 0.4
+            }
+          ],
+          "pop": [
+            {
+              "text": "പിടിക്ക്!",
+              "x": 0.25,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "red",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "മാമൻ ചോദിച്ചു, എല്ലാവരും എവിടെ? അമ്മ വന്നു, അമ്മൂമ്മ വന്നു. എല്ലാവരും ഫോണിന് മുന്നിൽ ഒരു ചരട് പോലെ!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.5,
+              "pose": "wave",
+              "face": "happy",
+              "anim": "wave"
+            },
+            {
+              "who": "achan",
+              "x": 0.75,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.22,
+              "pose": "sneak",
+              "face": "sad"
+            }
+          ],
+          "props": [
+            {
+              "kind": "phone",
+              "hold": "achan",
+              "s": 0.5,
+              "at": 0.4
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹലോ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "white",
+              "sound": "pop",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "അപ്പു അനങ്ങി. കേബിൾ ഇളകി. ബാറ്ററി വീണ്ടും ഒന്ന്. മാമന്റെ മുഖം ഫ്രീസ്!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "shock",
+              "face": "shock"
+            },
+            {
+              "who": "achan",
+              "x": 0.65,
+              "pose": "shock",
+              "face": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "phone",
+              "hold": "achan",
+              "s": 0.5,
+              "at": 0.4
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഫ്രീസ്!",
+              "x": 0.65,
+              "y": 0.47,
+              "at": 3.2,
+              "col": "blue",
+              "sound": "scratch",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "shake",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "ഫോൺ ഓഫ്. അച്ഛൻ ദേഷ്യത്തോടെ അപ്പുവിനെ നോക്കി. മാമൻ വിചാരിച്ചു, ഞങ്ങൾ കോൾ കട്ട് ചെയ്തെന്ന്!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.6,
+              "pose": "point",
+              "face": "angry",
+              "look": "left"
+            },
+            {
+              "who": "appu",
+              "x": 0.25,
+              "pose": "stand",
+              "face": "sad"
+            }
+          ],
+          "props": [
+            {
+              "kind": "phone",
+              "hold": "achan",
+              "s": 0.5,
+              "at": 0.4
+            }
+          ],
+          "pop": [
+            {
+              "text": "കട്ട്!",
+              "x": 0.6,
+              "y": 0.47,
+              "at": 1.6,
+              "col": "red",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "achan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "പിറ്റേ ആഴ്ച മാമൻ നാട്ടിൽ വന്നു. പെട്ടിയിൽ നിന്ന് ആദ്യം എടുത്തത്, ഒരു വലിയ പവർ ബാങ്ക്!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "mama",
+              "x": 0.62,
+              "pose": "hold",
+              "face": "happy",
+              "look": "left"
+            },
+            {
+              "who": "achan",
+              "x": 0.25,
+              "pose": "stand",
+              "face": "shock"
+            }
+          ],
+          "props": [
+            {
+              "kind": "powerbank",
+              "x": 0.45,
+              "y": 0.42,
+              "s": 0.6,
+              "anim": "float"
+            },
+            {
+              "kind": "suitcase",
+              "x": 0.85,
+              "y": 0.72,
+              "s": 0.6,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "പവർ ബാങ്ക്!",
+              "x": 0.45,
+              "y": 0.47,
+              "at": 3.6,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "\"ഇരുപതിനായിരം എംഎഎച്ച്! നിങ്ങളുടെ ഫോൺ അഞ്ചു വട്ടം ഫുൾ ആക്കാം!\" മാമൻ അഭിമാനത്തോടെ.",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "mama",
+              "x": 0.55,
+              "pose": "hips",
+              "face": "happy",
+              "pose2": "point"
+            }
+          ],
+          "props": [
+            {
+              "kind": "powerbank",
+              "x": 0.25,
+              "y": 0.5,
+              "s": 0.5
+            }
+          ],
+          "pop": [
+            {
+              "text": "x5!",
+              "x": 0.25,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "green",
+              "sound": "ding",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:mama"
+          ],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "mama"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "ഇപ്പോൾ അച്ഛന്റെ ഫോൺ എപ്പോഴും നൂറ് ശതമാനം. പക്ഷേ പ്രശ്നം വേറെ!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "phone",
+              "hold": "achan",
+              "s": 0.5,
+              "at": 0.4
+            }
+          ],
+          "pop": [
+            {
+              "text": "100%",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.0,
+              "col": "green",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "മാമൻ ഇപ്പോൾ ദിവസവും മൂന്ന് മണിക്കൂർ വീഡിയോ കോൾ ചെയ്യുന്നു. ബാറ്ററി തീരില്ല, അച്ഛന്റെ ക്ഷമ തീർന്നു!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "sleep",
+              "anim": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "phone",
+              "hold": "achan",
+              "s": 0.5,
+              "at": 0.4
+            },
+            {
+              "kind": "powerbank",
+              "x": 0.78,
+              "y": 0.65,
+              "s": 0.4
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.4,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "zzz:achan"
+          ],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "ഒരു ശതമാനം ബാറ്ററി 🔋",
+    "yt_full_title": "ഒരു ശതമാനം ബാറ്ററി 🔋 The 1% Battery Panic | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "ഗൾഫിൽ നിന്ന് മാമന്റെ വീഡിയോ കോൾ… അച്ഛന്റെ ഫോണിൽ 1% ബാറ്ററി! 🔋😂",
+    "question_ml": "നിങ്ങളുടെ ഫോൺ ബാറ്ററി എപ്പോഴും എത്ര ശതമാനം ആയിരിക്കും? 🔋👇",
+    "hashtags": [
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#90skids",
+      "#nostalgia",
+      "#kerala",
+      "#middleclass",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "90skids",
+      "nostalgia",
+      "kerala",
+      "middleclass",
+      "nattilekadhakal"
+    ],
+    "caption_full": "ഒരു ശതമാനം ബാറ്ററി 🔋 The 1% Battery Panic\n\nഗൾഫിൽ നിന്ന് മാമന്റെ വീഡിയോ കോൾ… അച്ഛന്റെ ഫോണിൽ 1% ബാറ്ററി! 🔋😂\n\n👉 നിങ്ങളുടെ ഫോൺ ബാറ്ററി എപ്പോഴും എത്ര ശതമാനം ആയിരിക്കും? 🔋👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
+    "yt_description": "ഗൾഫിൽ നിന്ന് മാമന്റെ വീഡിയോ കോൾ… അച്ഛന്റെ ഫോണിൽ 1% ബാറ്ററി! 🔋😂\n\n👉 നിങ്ങളുടെ ഫോൺ ബാറ്ററി എപ്പോഴും എത്ര ശതമാനം ആയിരിക്കും? 🔋👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-16T13:00 shop-the-story cartoon written (v2, 10 beats)"
+  ]
+}

@@ -1,0 +1,548 @@
+{
+  "job_id": "20261219-1300",
+  "stage": "script_ok",
+  "publish_at": "2026-12-19T13:00:00+05:30",
+  "story": {
+    "format": "cartoon",
+    "version": 2,
+    "kind": "shop",
+    "title_en": "The New Year Diary",
+    "title_ml": "ന്യൂ ഇയർ ഡയറി",
+    "cast": {
+      "achan": {
+        "type": "man",
+        "shirt": "#2c3e7a",
+        "lower": "mundu"
+      },
+      "appu": {
+        "type": "boy",
+        "shirt": "#f1c40f",
+        "lower": "#2c3e50"
+      },
+      "amma": {
+        "type": "woman",
+        "shirt": "#27ae60",
+        "lower": "saree"
+      }
+    },
+    "products": [
+      [
+        "2027 diary / planner",
+        "2027 diary planner"
+      ],
+      [
+        "Habit tracker journal",
+        "habit tracker journal"
+      ],
+      [
+        "Gel pen set",
+        "gel pen set"
+      ]
+    ]
+  },
+  "script": {
+    "hook_text": "അച്ഛന്റെ അലമാരയിൽ പത്ത് ഡയറി!",
+    "scenes": [
+      {
+        "id": "S1",
+        "line_ml": "അലമാര തുറന്നപ്പോൾ അപ്പു ഞെട്ടി. പത്ത് ഡയറി! എല്ലാത്തിലും എഴുതിയിരിക്കുന്നത് ഒരേയൊരു പേജ്!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "shock",
+              "face": "shock",
+              "anim": "tremble"
+            }
+          ],
+          "props": [
+            {
+              "kind": "almirah",
+              "x": 0.72,
+              "y": 0.72,
+              "s": 1.4
+            },
+            {
+              "kind": "book_stack",
+              "x": 0.72,
+              "y": 0.6,
+              "s": 0.7
+            }
+          ],
+          "pop": [
+            {
+              "text": "x10!",
+              "x": 0.72,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "yellow",
+              "sound": "drumroll",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S2",
+        "line_ml": "എല്ലാ വർഷവും ഡിസംബർ അവസാനം അച്ഛൻ ഒരു പുതിയ ഡയറി വാങ്ങും. വലിയ പ്രഖ്യാപനത്തോടെ!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "hold",
+              "face": "happy",
+              "anim": "bounce"
+            }
+          ],
+          "props": [
+            {
+              "kind": "diary",
+              "hold": "achan",
+              "s": 0.5,
+              "at": 0.42,
+              "label": "2016"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ന്യൂ ഇയർ!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 3.0,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [
+            "slide_down@0.0"
+          ],
+          "tag": "FLASHBACK"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S3",
+        "line_ml": "\"ഈ വർഷം ഞാൻ എല്ലാ ദിവസവും എഴുതും. വരവ്, ചെലവ്, വ്യായാമം, എല്ലാം!\"",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.5,
+              "pose": "point",
+              "face": "happy",
+              "pose2": "hips"
+            }
+          ],
+          "props": [
+            {
+              "kind": "diary",
+              "x": 0.8,
+              "y": 0.55,
+              "s": 0.4,
+              "label": "2016"
+            }
+          ],
+          "pop": [
+            {
+              "text": "എല്ലാ ദിവസവും!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 2.6,
+              "col": "white",
+              "sound": "pop",
+              "size": 96
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": [],
+          "speaker": "achan"
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S4",
+        "line_ml": "ജനുവരി ഒന്ന്. അച്ഛൻ മനോഹരമായി എഴുതി. ഇന്ന് മുതൽ പുതിയ ഞാൻ!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "diary",
+              "hold": "achan",
+              "s": 0.5,
+              "at": 0.45,
+              "label": "2016"
+            },
+            {
+              "kind": "pen",
+              "x": 0.78,
+              "y": 0.55,
+              "s": 0.4
+            }
+          ],
+          "pop": [
+            {
+              "text": "ജനു 1",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.0,
+              "col": "green",
+              "sound": "ding",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S5",
+        "line_ml": "ജനുവരി രണ്ട്. ഡയറി എവിടെ? ജനുവരി മൂന്ന്. അതിന് മുകളിൽ ചായ ഗ്ലാസ്!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "sleep",
+              "anim": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "diary",
+              "x": 0.75,
+              "y": 0.65,
+              "s": 0.45,
+              "label": "2016"
+            },
+            {
+              "kind": "cup",
+              "x": 0.75,
+              "y": 0.52,
+              "s": 0.35
+            }
+          ],
+          "pop": [
+            {
+              "text": "ചായ!",
+              "x": 0.75,
+              "y": 0.4,
+              "at": 3.0,
+              "col": "yellow",
+              "sound": "sad_trombone",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "zzz:achan"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S6",
+        "line_ml": "ഇത് പത്ത് വർഷം ആവർത്തിച്ചു. പത്ത് ഡയറി, പത്ത് പേജ്, ആയിരം വെളുത്ത പേജുകൾ!",
+        "cartoon": {
+          "bg": "bedroom",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "think",
+              "face": "sly"
+            }
+          ],
+          "props": [
+            {
+              "kind": "book_stack",
+              "x": 0.7,
+              "y": 0.75,
+              "s": 0.9,
+              "front": true
+            }
+          ],
+          "pop": [
+            {
+              "text": "1000 പേജ്!",
+              "x": 0.7,
+              "y": 0.47,
+              "at": 3.2,
+              "col": "white",
+              "sound": "boing",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S7",
+        "line_ml": "ഈ വർഷം അപ്പു ഒരു ഐഡിയ കൊണ്ടുവന്നു. സാധാരണ ഡയറി വേണ്ട. ദിവസവും ടിക്ക് ചെയ്യാവുന്ന ഹാബിറ്റ് ട്രാക്കർ പ്ലാനർ!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "appu",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "happy"
+            },
+            {
+              "who": "achan",
+              "x": 0.72,
+              "pose": "think",
+              "face": "neutral",
+              "look": "left"
+            }
+          ],
+          "props": [
+            {
+              "kind": "diary",
+              "x": 0.5,
+              "y": 0.42,
+              "s": 0.6,
+              "label": "2027",
+              "anim": "float"
+            }
+          ],
+          "pop": [
+            {
+              "text": "2027 പ്ലാനർ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 4.4,
+              "col": "yellow",
+              "sound": "tada",
+              "size": 100
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S8",
+        "line_ml": "ഒരു ദിവസം ഒരു ടിക്ക് മതി. പേജ് മുഴുവൻ എഴുതേണ്ട. അച്ഛന് ഇഷ്ടപ്പെട്ടു!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "achan",
+              "x": 0.45,
+              "pose": "hold",
+              "face": "happy",
+              "anim": "nod"
+            }
+          ],
+          "props": [
+            {
+              "kind": "diary",
+              "hold": "achan",
+              "s": 0.5,
+              "at": 0.45,
+              "label": "2027"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ടിക്ക്!",
+              "x": 0.75,
+              "y": 0.47,
+              "at": 2.0,
+              "col": "green",
+              "sound": "ding",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "sparkle:achan"
+          ],
+          "cam": "zoom_in",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S9",
+        "line_ml": "ഫെബ്രുവരി ആയി. അത്ഭുതം! അച്ഛൻ ഇപ്പോഴും ടിക്ക് ചെയ്യുന്നു. മുപ്പത്തൊന്ന് ദിവസം!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.7,
+              "pose": "shock",
+              "face": "shock",
+              "look": "left"
+            },
+            {
+              "who": "achan",
+              "x": 0.3,
+              "pose": "hips",
+              "face": "happy"
+            }
+          ],
+          "props": [
+            {
+              "kind": "diary",
+              "x": 0.5,
+              "y": 0.5,
+              "s": 0.45,
+              "label": "2027"
+            }
+          ],
+          "pop": [
+            {
+              "text": "31 ദിവസം!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.4,
+              "col": "green",
+              "sound": "tada",
+              "size": 118
+            }
+          ],
+          "fx": [],
+          "cam": "punch",
+          "sounds": []
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      },
+      {
+        "id": "S10",
+        "line_ml": "പക്ഷേ അമ്മ ഡയറി തുറന്നു നോക്കി. ഓരോ ടിക്കും ഒരേ കാര്യത്തിന്. ഉച്ചയുറക്കം!",
+        "cartoon": {
+          "bg": "living_room",
+          "time": "day",
+          "chars": [
+            {
+              "who": "amma",
+              "x": 0.62,
+              "pose": "hold",
+              "face": "angry",
+              "look": "left"
+            },
+            {
+              "who": "achan",
+              "x": 0.25,
+              "pose": "stand",
+              "face": "sly"
+            }
+          ],
+          "props": [
+            {
+              "kind": "diary",
+              "hold": "amma",
+              "s": 0.45,
+              "at": 0.45,
+              "label": "2027"
+            }
+          ],
+          "pop": [
+            {
+              "text": "ഹ ഹ!",
+              "x": 0.5,
+              "y": 0.47,
+              "at": 3.8,
+              "col": "yellow",
+              "sound": "rimshot",
+              "size": 118
+            }
+          ],
+          "fx": [
+            "zzz:achan"
+          ],
+          "cam": "zoom_in",
+          "sounds": [],
+          "hold": 0.9
+        },
+        "image_prompt": "",
+        "video_prompt": ""
+      }
+    ],
+    "yt_title": "ന്യൂ ഇയർ ഡയറി 📔",
+    "yt_full_title": "ന്യൂ ഇയർ ഡയറി 📔 The New Year Diary | Malayalam Animated Comedy Story #shorts",
+    "caption_ml": "എല്ലാ വർഷവും അച്ഛൻ പുതിയ ഡയറി വാങ്ങും… എഴുതുന്നത് ജനുവരി ഒന്നിന് മാത്രം! 📔😂",
+    "question_ml": "നിങ്ങളുടെ ന്യൂ ഇയർ റെസല്യൂഷൻ എത്ര ദിവസം നീണ്ടുനിൽക്കും? 📔👇",
+    "hashtags": [
+      "#malayalam",
+      "#malayalamcomedy",
+      "#malayalamcartoon",
+      "#90skids",
+      "#nostalgia",
+      "#kerala",
+      "#middleclass",
+      "#nattilekadhakal"
+    ],
+    "tags": [
+      "malayalam",
+      "malayalamcomedy",
+      "malayalamcartoon",
+      "90skids",
+      "nostalgia",
+      "kerala",
+      "middleclass",
+      "nattilekadhakal"
+    ],
+    "caption_full": "ന്യൂ ഇയർ ഡയറി 📔 The New Year Diary\n\nഎല്ലാ വർഷവും അച്ഛൻ പുതിയ ഡയറി വാങ്ങും… എഴുതുന്നത് ജനുവരി ഒന്നിന് മാത്രം! 📔😂\n\n👉 നിങ്ങളുടെ ന്യൂ ഇയർ റെസല്യൂഷൻ എത്ര ദിവസം നീണ്ടുനിൽക്കും? 📔👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
+    "yt_description": "എല്ലാ വർഷവും അച്ഛൻ പുതിയ ഡയറി വാങ്ങും… എഴുതുന്നത് ജനുവരി ഒന്നിന് മാത്രം! 📔😂\n\n👉 നിങ്ങളുടെ ന്യൂ ഇയർ റെസല്യൂഷൻ എത്ര ദിവസം നീണ്ടുനിൽക്കും? 📔👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
+  },
+  "voice": {},
+  "clips": [],
+  "final": "",
+  "published": {},
+  "checks": [],
+  "blocked": "",
+  "log": [
+    "2026-12-19T13:00 shop-the-story cartoon written (v2, 10 beats)"
+  ]
+}
