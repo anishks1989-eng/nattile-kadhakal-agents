@@ -1,6 +1,6 @@
 {
   "job_id": "20261216-0800",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-16T08:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -43,7 +43,8 @@
         "Idiyappam plates steamer",
         "idiyappam steamer plates"
       ]
-    ]
+    ],
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "അച്ഛന്റെ ഒറ്റക്കൈ മസിൽ!",
@@ -497,13 +498,56 @@
     "caption_full": "ഇടിയപ്പം ജിം 💪 The Idiyappam Gym\n\nഇടിയപ്പം പിഴിഞ്ഞ് അച്ഛന് മസിൽ… പക്ഷേ അപ്പുവിന്റെ പുതിയ സേവനാഴി കണ്ടപ്പോൾ? 💪😂\n\n👉 നിങ്ങളുടെ വീട്ടിൽ ഇടിയപ്പം പിഴിയുന്നത് ആരാ? 💪👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
     "yt_description": "ഇടിയപ്പം പിഴിഞ്ഞ് അച്ഛന് മസിൽ… പക്ഷേ അപ്പുവിന്റെ പുതിയ സേവനാഴി കണ്ടപ്പോൾ? 💪😂\n\n👉 നിങ്ങളുടെ വീട്ടിൽ ഇടിയപ്പം പിഴിയുന്നത് ആരാ? 💪👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 5.597
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 5.676
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 5.224
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 3.136
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 4.547
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 5.075
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 5.742
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 2.512
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 5.621
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 4.861
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
   "checks": [],
   "blocked": "",
   "log": [
-    "2026-12-16T08:00 shop-the-story cartoon written (v2, 10 beats)"
+    "2026-12-16T08:00 shop-the-story cartoon written (v2, 10 beats)",
+    "2026-12-12T19:55:30+05:30 stage -> voiced",
+    "2026-12-12T19:56:24+05:30 narration re-cut at line starts ['0.0', '6.1', '12.7', '18.2', '22.0', '26.9', '32.4', '38.9', '41.9', '48.0']"
   ]
 }
