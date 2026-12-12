@@ -1,6 +1,6 @@
 {
   "job_id": "20261213-0800",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-13T08:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -43,7 +43,8 @@
         "Rechargeable LED bulb",
         "rechargeable inverter led bulb"
       ]
-    ]
+    ],
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "തെരുവിൽ ഇരുട്ട്, ഞങ്ങളുടെ വീട്ടിൽ മാത്രം വെളിച്ചം!",
@@ -564,13 +565,56 @@
     "caption_full": "പവർ കട്ട് ഹീറോ 💡 Power Cut Hero\n\nടോർച്ചിന്റെ ബാറ്ററി ചത്തു, തീപ്പെട്ടി കാണാനില്ല… പവർ കട്ടിൽ അപ്പുവിന്റെ ഐഡിയ! 💡😂\n\n👉 പവർ കട്ട് ആകുമ്പോൾ നിങ്ങൾ ആദ്യം തപ്പുന്നത് എന്താ? 💡👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
     "yt_description": "ടോർച്ചിന്റെ ബാറ്ററി ചത്തു, തീപ്പെട്ടി കാണാനില്ല… പവർ കട്ടിൽ അപ്പുവിന്റെ ഐഡിയ! 💡😂\n\n👉 പവർ കട്ട് ആകുമ്പോൾ നിങ്ങൾ ആദ്യം തപ്പുന്നത് എന്താ? 💡👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 7.259
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 3.421
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 6.538
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 4.434
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 6.029
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 4.756
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 5.155
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 5.746
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 4.376
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 6.451
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
   "checks": [],
   "blocked": "",
   "log": [
-    "2026-12-13T08:00 shop-the-story cartoon written (v2, 10 beats)"
+    "2026-12-13T08:00 shop-the-story cartoon written (v2, 10 beats)",
+    "2026-12-12T19:48:28+05:30 stage -> voiced",
+    "2026-12-12T19:49:17+05:30 narration re-cut at line starts ['0.0', '7.6', '11.8', '18.4', '23.2', '29.6', '34.4', '40.1', '45.8', '50.9']"
   ]
 }
