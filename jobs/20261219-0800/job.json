@@ -1,6 +1,6 @@
 {
   "job_id": "20261219-0800",
-  "stage": "voiced",
+  "stage": "scheduled",
   "publish_at": "2026-12-19T08:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -554,12 +554,17 @@
   },
   "clips": [],
   "final": "",
-  "published": {},
+  "published": {
+    "youtube": "scheduled 2026-12-19T08:00",
+    "facebook": "scheduled 2026-12-19T08:00",
+    "instagram": "scheduled 2026-12-19T08:00"
+  },
   "checks": [],
   "blocked": "",
   "log": [
     "2026-12-19T08:00 shop-the-story cartoon written (v2, 10 beats)",
     "2026-12-12T20:01:49+05:30 stage -> voiced",
-    "2026-12-12T20:02:30+05:30 narration re-cut at line starts ['0.0', '6.3', '11.3', '17.1', '21.1', '25.9', '30.9', '36.9', '42.2', '45.7']"
+    "2026-12-12T20:02:30+05:30 narration re-cut at line starts ['0.0', '6.3', '11.3', '17.1', '21.1', '25.9', '30.9', '36.9', '42.2', '45.7']",
+    "2026-12-12T23:00:00+05:30 scheduled from Chrome on YouTube/Facebook/Instagram"
   ]
 }
