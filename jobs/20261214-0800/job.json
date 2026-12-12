@@ -1,6 +1,6 @@
 {
   "job_id": "20261214-0800",
-  "stage": "script_ok",
+  "stage": "voiced",
   "publish_at": "2026-12-14T08:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -43,7 +43,8 @@
         "Kitchen knife set",
         "kitchen knife set"
       ]
-    ]
+    ],
+    "voice_aligned": true
   },
   "script": {
     "hook_text": "അമ്മ കരയുന്നു! വീട്ടിൽ എന്ത് പറ്റി?",
@@ -518,13 +519,56 @@
     "caption_full": "ഉള്ളി കരച്ചിൽ 🧅 The Onion Tears Drama\n\nഅമ്മ കരയുന്നത് കണ്ട് അയൽക്കാർ ഓടി വന്നു… കാരണം അറിഞ്ഞപ്പോൾ? 🧅😂\n\n👉 ഉള്ളി അരിയുമ്പോൾ നിങ്ങളും കരയാറുണ്ടോ? 🧅👇\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio\n🔔 Follow Nattile Kadhakal for a new Malayalam story every day.\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #reels",
     "yt_description": "അമ്മ കരയുന്നത് കണ്ട് അയൽക്കാർ ഓടി വന്നു… കാരണം അറിഞ്ഞപ്പോൾ? 🧅😂\n\n👉 ഉള്ളി അരിയുമ്പോൾ നിങ്ങളും കരയാറുണ്ടോ? 🧅👇\n\n🛒 ഈ കഥയിലെ സാധനങ്ങൾ → link in bio (channel page)\nAs an Amazon Associate I earn from qualifying purchases.\n\nSubscribe to Nattile Kadhakal for more Malayalam stories 🔔\nAI-generated visuals and narration. Story is fiction.\n\n#malayalam #malayalamcomedy #malayalamcartoon #90skids #nostalgia #kerala #middleclass #nattilekadhakal #shorts"
   },
-  "voice": {},
+  "voice": {
+    "S1": {
+      "file": "vo/S1.wav",
+      "duration": 4.63
+    },
+    "S2": {
+      "file": "vo/S2.wav",
+      "duration": 2.724
+    },
+    "S3": {
+      "file": "vo/S3.wav",
+      "duration": 5.798
+    },
+    "S4": {
+      "file": "vo/S4.wav",
+      "duration": 5.252
+    },
+    "S5": {
+      "file": "vo/S5.wav",
+      "duration": 6.308
+    },
+    "S6": {
+      "file": "vo/S6.wav",
+      "duration": 3.212
+    },
+    "S7": {
+      "file": "vo/S7.wav",
+      "duration": 5.265
+    },
+    "S8": {
+      "file": "vo/S8.wav",
+      "duration": 4.708
+    },
+    "S9": {
+      "file": "vo/S9.wav",
+      "duration": 4.514
+    },
+    "S10": {
+      "file": "vo/S10.wav",
+      "duration": 5.026
+    }
+  },
   "clips": [],
   "final": "",
   "published": {},
   "checks": [],
   "blocked": "",
   "log": [
-    "2026-12-14T08:00 shop-the-story cartoon written (v2, 10 beats)"
+    "2026-12-14T08:00 shop-the-story cartoon written (v2, 10 beats)",
+    "2026-12-12T19:51:18+05:30 stage -> voiced",
+    "2026-12-12T19:51:52+05:30 narration re-cut at line starts ['0.0', '4.7', '8.1', '14.8', '20.3', '26.7', '30.8', '36.4', '41.8', '46.4']"
   ]
 }
