@@ -1,7 +1,7 @@
 {
   "job_id": "20261218-2130",
   "stage": "voiced",
-  "publish_at": "2026-12-18T21:30:00+05:30",
+  "publish_at": "2026-12-21T13:00:00+05:30",
   "story": {
     "format": "cartoon",
     "title_en": "Sunday Oil Bath",
@@ -529,9 +529,9 @@
   "clips": [],
   "final": "",
   "published": {
-    "youtube": "scheduled 2026-12-18T21:30",
-    "facebook": "scheduled 2026-12-18T21:30",
-    "instagram": "scheduled 2026-12-18T21:30"
+    "youtube": "scheduled 2026-12-21T13:00",
+    "facebook": "scheduled 2026-12-21T13:00",
+    "instagram": "scheduled 2026-12-21T13:00"
   },
   "checks": [],
   "blocked": "",
@@ -541,6 +541,7 @@
     "rewritten as a 10-beat comic cartoon (v2)",
     "2026-12-11T14:54:19+05:30 stage -> voiced",
     "2026-12-11T15:26:03+05:30 narration re-cut at line starts ['0.0', '8.0', '14.7', '24.6', '30.7', '37.8', '45.4', '53.0', '60.0', '64.9']",
-    "2026-12-11T21:50:00+05:30 scheduled from Chrome on YouTube/Facebook/Instagram"
+    "2026-12-11T21:50:00+05:30 scheduled from Chrome on YouTube/Facebook/Instagram",
+    "2026-12-12T21:00:00+05:30 re-timed to 2026-12-21T13:00 (3-a-day schedule 8 AM / 1 PM / 8 PM)"
   ]
 }

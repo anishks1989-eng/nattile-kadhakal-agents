@@ -1,6 +1,6 @@
 {
   "job_id": "20261213-0800",
-  "stage": "voiced",
+  "stage": "scheduled",
   "publish_at": "2026-12-13T08:00:00+05:30",
   "story": {
     "format": "cartoon",
@@ -609,7 +609,11 @@
   },
   "clips": [],
   "final": "",
-  "published": {},
+  "published": {
+    "youtube": "scheduled 2026-12-13T08:00",
+    "facebook": "scheduled 2026-12-13T08:00",
+    "instagram": "scheduled 2026-12-13T08:00"
+  },
   "checks": [],
   "blocked": "",
   "log": [

@@ -1,7 +1,7 @@
 {
   "job_id": "20261220-1900",
   "stage": "voiced",
-  "publish_at": "2026-12-20T19:00:00+05:30",
+  "publish_at": "2026-12-22T13:00:00+05:30",
   "story": {
     "format": "cartoon",
     "title_en": "The Jam Bottle Secret",
@@ -519,9 +519,9 @@
   "clips": [],
   "final": "",
   "published": {
-    "youtube": "scheduled 2026-12-20T19:00",
-    "facebook": "scheduled 2026-12-20T19:00",
-    "instagram": "scheduled 2026-12-20T19:00"
+    "youtube": "scheduled 2026-12-22T13:00",
+    "facebook": "scheduled 2026-12-22T13:00",
+    "instagram": "scheduled 2026-12-22T13:00"
   },
   "checks": [],
   "blocked": "",
@@ -530,6 +530,7 @@
     "rewritten as a 10-beat comic cartoon (v2)",
     "2026-12-11T15:07:44+05:30 stage -> voiced",
     "2026-12-11T15:26:35+05:30 narration re-cut at line starts ['0.0', '9.0', '16.5', '24.3', '31.6', '38.6', '46.5', '53.6', '58.7', '66.5']",
-    "2026-12-11T21:50:00+05:30 scheduled from Chrome on YouTube/Facebook/Instagram"
+    "2026-12-11T21:50:00+05:30 scheduled from Chrome on YouTube/Facebook/Instagram",
+    "2026-12-12T21:00:00+05:30 re-timed to 2026-12-22T13:00 (3-a-day schedule 8 AM / 1 PM / 8 PM)"
   ]
 }

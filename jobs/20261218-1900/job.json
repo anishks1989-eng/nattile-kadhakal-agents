@@ -1,7 +1,7 @@
 {
   "job_id": "20261218-1900",
   "stage": "voiced",
-  "publish_at": "2026-12-18T19:00:00+05:30",
+  "publish_at": "2026-12-21T08:00:00+05:30",
   "story": {
     "format": "cartoon",
     "title_en": "The Last Piece of Fish",
@@ -664,9 +664,9 @@
   "clips": [],
   "final": "",
   "published": {
-    "youtube": "scheduled 2026-12-18T19:00",
-    "facebook": "scheduled 2026-12-18T19:00",
-    "instagram": "scheduled 2026-12-18T19:00"
+    "youtube": "scheduled 2026-12-21T08:00",
+    "facebook": "scheduled 2026-12-21T08:00",
+    "instagram": "scheduled 2026-12-21T08:00"
   },
   "checks": [],
   "blocked": "",
@@ -677,6 +677,7 @@
     "2026-12-11T14:49:55+05:30 stage -> voiced",
     "2026-12-11T15:25:45+05:30 align failed, will retry: could not convert string to float: 'N/A'",
     "2026-12-11T20:13:10+05:30 narration re-cut at line starts ['0.0', '11.1', '20.5', '29.4', '35.5', '45.3', '52.3', '58.7', '63.3', '72.1']",
-    "2026-12-11T21:50:00+05:30 scheduled from Chrome on YouTube/Facebook/Instagram"
+    "2026-12-11T21:50:00+05:30 scheduled from Chrome on YouTube/Facebook/Instagram",
+    "2026-12-12T21:00:00+05:30 re-timed to 2026-12-21T08:00 (3-a-day schedule 8 AM / 1 PM / 8 PM)"
   ]
 }
